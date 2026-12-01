@@ -1,0 +1,60 @@
+.footer {
+  background: var(--color-navy-deep);
+  color: var(--color-on-navy-soft);
+  padding-block: 48px;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.wordmark {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-bold);
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  color: var(--color-on-navy);
+}
+
+.email {
+  color: var(--color-on-navy-soft);
+  font-size: 15px;
+}
+
+.social {
+  display: flex;
+  gap: 10px;
+}
+
+.socialLink {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-navy-line);
+  border-radius: var(--radius-pill);
+  color: var(--color-on-navy);
+}
+
+.socialLink:hover {
+  color: var(--color-teal);
+  border-color: var(--color-teal);
+}
+
+.signoff {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}

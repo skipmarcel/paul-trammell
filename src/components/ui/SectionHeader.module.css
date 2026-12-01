@@ -1,0 +1,52 @@
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.red {
+  color: var(--color-red);
+}
+.teal {
+  color: var(--color-teal);
+}
+.muted {
+  color: var(--color-ink-soft);
+}
+.white {
+  color: #fff;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 680px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-bold);
+  font-size: var(--text-h2);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.intro {
+  max-width: 420px;
+  font-size: 17px;
+  color: var(--color-ink-muted);
+}
+
+.introDark {
+  color: var(--color-on-navy-muted);
+}

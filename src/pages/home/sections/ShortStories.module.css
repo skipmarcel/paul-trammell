@@ -1,0 +1,136 @@
+.section {
+  padding-block: var(--section-y);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-bold);
+  font-size: var(--text-h2);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  max-width: 560px;
+  font-size: 18px;
+  color: var(--color-ink-muted);
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 540px;
+  padding-top: 6px;
+}
+
+.input {
+  flex: 1 1 260px;
+  min-width: 0;
+  height: 54px;
+  padding: 0 20px;
+  border: 1.5px solid var(--color-line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-size: 16px;
+}
+
+.input:focus {
+  border-color: var(--color-navy);
+  outline: none;
+}
+
+.submit {
+  height: 54px;
+  padding: 0 26px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--color-red);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background: var(--color-red-dark);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 24px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  text-decoration: none;
+  color: var(--color-ink);
+}
+
+.card:hover {
+  border-color: var(--color-line-strong);
+  color: var(--color-ink);
+}
+
+.iconBox {
+  flex: 0 0 auto;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+}
+
+.iconTeal {
+  background: var(--color-teal-tint);
+  color: var(--color-teal-dark);
+}
+
+.iconRed {
+  background: var(--color-red-tint);
+  color: var(--color-red-dark);
+}
+
+.cardText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cardTitle {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.cardMeta {
+  font-size: var(--text-small);
+  color: var(--color-ink-soft);
+}
+
+@media (max-width: 900px) {
+  .inner {
+    grid-template-columns: 1fr;
+  }
+}

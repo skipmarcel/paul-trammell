@@ -1,0 +1,61 @@
+.section {
+  padding-block: var(--section-y);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 24px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 32px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+}
+
+.avatar,
+.iconCircle {
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-pill);
+}
+
+.avatar {
+  object-fit: cover;
+}
+
+.iconCircle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.red {
+  background: var(--color-red-tint);
+  color: var(--color-red-dark);
+}
+
+.teal {
+  background: var(--color-teal-tint);
+  color: var(--color-teal-dark);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-semi);
+  font-size: 26px;
+}
+
+.text {
+  color: var(--color-ink-muted);
+}
+
+.cta {
+  margin-top: auto;
+  font-weight: 600;
+}

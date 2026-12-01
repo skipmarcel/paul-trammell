@@ -1,0 +1,69 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 1.5px solid transparent;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.md {
+  min-height: 48px;
+  padding: 12px 22px;
+  font-size: 16px;
+}
+
+.sm {
+  min-height: 44px;
+  padding: 9px 16px;
+  font-size: 14px;
+}
+
+.primary {
+  background: var(--color-red);
+  color: #fff;
+}
+.primary:hover {
+  background: var(--color-red-dark);
+  color: #fff;
+}
+
+.dark {
+  background: var(--color-navy);
+  color: #fff;
+}
+.dark:hover {
+  background: #1d3a50;
+  color: #fff;
+}
+
+.light {
+  background: #fff;
+  color: var(--color-navy);
+}
+.light:hover {
+  background: var(--color-paper);
+  color: var(--color-navy);
+}
+
+.outline {
+  border-color: var(--color-line-strong);
+  color: var(--color-navy);
+}
+.outline:hover {
+  border-color: var(--color-navy);
+  color: var(--color-navy);
+}
+
+.outlineOnDark {
+  border-color: var(--color-navy-border);
+  color: #fff;
+}
+.outlineOnDark:hover {
+  border-color: #fff;
+  color: #fff;
+}

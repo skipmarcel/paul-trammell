@@ -1,0 +1,129 @@
+.section {
+  padding-block: var(--section-y);
+  background: var(--color-navy);
+  color: var(--color-on-navy);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 64px;
+}
+
+.photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 52% center;
+}
+
+.photo::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 45%;
+  background: linear-gradient(180deg, rgba(10, 26, 39, 0) 0%, rgba(10, 26, 39, 0.72) 100%);
+  pointer-events: none;
+}
+
+.overlay {
+  position: absolute;
+  left: 28px;
+  right: 28px;
+  bottom: 26px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #fff;
+}
+
+.overlayLabel {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.overlayTitle {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-semi);
+  font-size: 34px;
+  line-height: 1.05;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-bold);
+  font-size: var(--text-h2);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.text {
+  font-size: 18px;
+  color: var(--color-on-navy-muted);
+}
+
+.inlineLink {
+  color: #fff;
+  font-weight: 600;
+}
+
+.inlineLink:hover {
+  color: var(--color-teal);
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border-left: 1.5px solid var(--color-navy-line);
+}
+
+.entry {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding-left: 24px;
+}
+
+.dot {
+  position: absolute;
+  left: -6px;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-teal);
+}
+
+.dotRed {
+  background: var(--color-red);
+}
+
+.year {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  color: var(--color-teal);
+}
+
+@media (max-width: 900px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

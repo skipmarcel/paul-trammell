@@ -1,0 +1,28 @@
+/** Site-wide links and contact details. Update here and every page follows. */
+export const site = {
+  name: 'Paul Trammell',
+  tagline: 'Author · Sailor · Podcaster',
+  email: 'paulwtrammell@hotmail.com',
+  substack: 'https://paultrammell.substack.com/',
+  bookshop: 'https://bookshop.org/shop/PaulTrammell',
+  amazonAuthor: 'https://www.amazon.com/Paul-Trammell/e/B07F5M72XB',
+  patreon: 'http://patreon.com/paultrammell',
+  social: {
+    youtube: 'https://www.youtube.com/channel/UCmeR3_HToyYxshN9lc3Jq4A',
+    instagram: 'https://www.instagram.com/trammell.paul/',
+    facebook: 'https://www.facebook.com/paul.w.trammell/',
+  },
+} as const;
+
+export interface NavItem {
+  label: string;
+  to: string;
+}
+
+export const mainNav: NavItem[] = [
+  { label: 'Podcasts', to: '/#podcasts' },
+  { label: 'Books', to: '/#books' },
+  { label: 'Short Stories', to: '/#stories' },
+  { label: 'Windflower', to: '/windflower' },
+  { label: 'Contact', to: '/#contact' },
+];

@@ -1,0 +1,70 @@
+/*
+ * Design tokens — the single source of truth for color, type and spacing.
+ * To try another font, change the --font-* variables here and update the
+ * Google Fonts <link> in index.html. Pairings explored in the mockup:
+ *   Headings: Bricolage Grotesque (current), Fraunces, Playfair Display,
+ *             DM Serif Display, Instrument Serif, Space Grotesk, Syne, Archivo, Oswald
+ *   Body:     Inter (current), DM Sans, Work Sans, IBM Plex Sans, Source Serif 4, Lora
+ *   Labels:   JetBrains Mono (current), IBM Plex Mono, Space Mono, Courier Prime
+ */
+:root {
+  /* Color */
+  --color-navy: #0f2536;
+  --color-navy-deep: #0a1a27;
+  --color-navy-line: #34536a;
+  --color-navy-border: #5d7a8c;
+  --color-red: #c7382a;
+  --color-red-dark: #a32d21;
+  --color-red-tint: #fbe7e4;
+  --color-teal: #7fd3cf;
+  --color-teal-dark: #0f6e6b;
+  --color-teal-tint: #e3f4f3;
+  --color-violet-dark: #4a2e8f;
+  --color-violet-tint: #eee8fb;
+  --color-paper: #f2f4f3;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8fafa;
+  --color-line: #dde3e6;
+  --color-line-strong: #c5cfd5;
+  --color-ink: #0f2536;
+  --color-ink-muted: #4e5d68;
+  --color-ink-soft: #5a6670;
+  --color-on-navy: #ffffff;
+  --color-on-navy-muted: #c9d6de;
+  --color-on-navy-soft: #a9bbc7;
+
+  /* Type */
+  --font-heading: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --weight-heading-bold: 800;
+  --weight-heading-semi: 700;
+
+  --text-display: clamp(44px, 6vw, 84px);
+  --text-h2: clamp(36px, 4vw, 56px);
+  --text-h3: 28px;
+  --text-lead: 20px;
+  --text-body: 16px;
+  --text-small: 14px;
+  --text-label: 13px;
+
+  /* Layout */
+  --container: 1280px;
+  --gutter: 24px;
+  --section-y: 96px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --shadow-book: 0 12px 28px rgba(15, 37, 54, 0.18);
+  --shadow-book-lg: 0 30px 60px rgba(0, 0, 0, 0.45);
+}
+
+@media (max-width: 640px) {
+  :root {
+    --section-y: 64px;
+    --gutter: 16px;
+  }
+}

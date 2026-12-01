@@ -1,0 +1,98 @@
+.section {
+  padding-block: 88px;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.leg {
+  display: grid;
+  grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+  gap: 32px 48px;
+  padding-top: 40px;
+  border-top: 1px solid #d5dde1;
+}
+
+.legHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.legNumber {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-red);
+}
+
+.legTitle {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-semi);
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+.legWhen {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  text-transform: uppercase;
+  color: var(--color-ink-soft);
+}
+
+.legNote {
+  color: var(--color-ink-muted);
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 20px;
+}
+
+.figure {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  background: var(--color-line);
+}
+
+.caption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 15px;
+}
+
+.place {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-soft);
+}
+
+@media (max-width: 900px) {
+  .leg {
+    grid-template-columns: 1fr;
+  }
+}
