@@ -1,5 +1,6 @@
 import { asset } from '@/lib/asset';
 import type { LinkItem, ShowConfig } from './types';
+import { ggrArchive } from './ggrArchive';
 
 const img = (name: string) => asset(`/images/episodes/offshore/${name}`);
 
@@ -31,7 +32,8 @@ export const offshoreShow: ShowConfig = {
   ],
   archiveUrl: 'https://offshoresailingandcruising.libsyn.com/',
   archiveLabel: 'Browse all 330+ episodes',
-  footerLinks: [{ label: 'Golden Globe Race interviews', url: 'https://www.paultrammell.com/ggr-interviews' }],
+  footerLinks: [{ label: 'Golden Globe Race interviews', topic: 'ggr' }],
+  archive: ggrArchive,
   episodes: [
     {
       number: 332,
@@ -149,6 +151,7 @@ export const offshoreShow: ShowConfig = {
     },
     {
       number: 327,
+      date: 'Oct 26, 2026',
       title: 'Sailing Solo on a Swan 40',
       guest: 'Duarte Champalimaud',
       subtitle: '1972 Swan 40',
@@ -162,9 +165,12 @@ export const offshoreShow: ShowConfig = {
         { label: 'Recommended book (Bookshop)', url: 'https://bookshop.org/a/99304/9781049293974' },
       ],
       photos: [{ caption: 'Duarte’s 1972 Swan 40' }, { caption: 'Crossing the Atlantic' }],
+      libsynId: '43434524',
+      url: 'https://paultrammell.libsyn.com/sailing-solo-on-a-swan-40-duarte-champalimaud',
     },
     {
       number: 326,
+      date: 'Oct 19, 2026',
       title: 'Bouncing Back from Losing a Boat',
       guest: 'Dave & Beth Mortell, Sailing Life Warriors',
       subtitle: 'Leopard 45',
@@ -175,9 +181,12 @@ export const offshoreShow: ShowConfig = {
       tags: ['cruising'],
       links: [{ label: 'sailinglifewarriors.com', url: 'https://sailinglifewarriors.com/' }],
       photos: [{ caption: 'The Mortell family' }, { caption: 'Their Leopard 45' }],
+      libsynId: '43340509',
+      url: 'https://paultrammell.libsyn.com/bouncing-back-from-losing-a-boat-dave-and-beth-mortell-sailing-life-warriors',
     },
     {
       number: 325,
+      date: 'Oct 12, 2026',
       title: 'Pacific Mexico to France: The Mental Side of Sailing Offshore',
       guest: 'Colm Walker',
       subtitle: 'Tayana 37',
@@ -192,6 +201,8 @@ export const offshoreShow: ShowConfig = {
         { label: 'Facebook', url: 'https://www.facebook.com/colm.walker' },
       ],
       photos: [{ caption: 'Colm’s Tayana 37' }, { caption: 'Pacific Mexico to France' }],
+      libsynId: '43207293',
+      url: 'https://paultrammell.libsyn.com/colm-walker-pacific-mexico-to-france-the-mental-components-of-sailing-offshore',
     },
   ],
 };

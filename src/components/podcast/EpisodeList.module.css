@@ -3,6 +3,8 @@
   flex-direction: column;
   gap: 24px;
   min-width: 0;
+  /* Clear the sticky header when scrolled to (GGR button, #episodes links). */
+  scroll-margin-top: 140px;
 }
 
 .header {
@@ -17,6 +19,11 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
+}
+
+.count {
+  font-size: var(--text-small);
+  color: var(--color-ink-muted);
 }
 
 .title {

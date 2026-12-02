@@ -76,18 +76,6 @@
   background: var(--color-navy-deep);
 }
 
-.caption {
-  position: absolute;
-  left: 20px;
-  bottom: 20px;
-  padding: 12px 16px;
-  border-radius: 10px;
-  background: rgba(15, 37, 54, 0.88);
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
 
 @media (max-width: 900px) {
   .inner {

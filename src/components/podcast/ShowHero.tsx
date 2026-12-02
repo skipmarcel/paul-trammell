@@ -44,7 +44,7 @@ export function ShowHero({ show }: ShowHeroProps) {
               </div>
               <p className={styles.latestTitle}>
                 {latest.title}
-                {latest.title.includes(latest.guest) ? '' : `: ${latest.guest}`}
+                {latest.guest && !latest.title.includes(latest.guest) ? `: ${latest.guest}` : ''}
               </p>
               <LibsynPlayer id={latest.libsynId} title={latest.title} fallbackUrl={latest.url ?? show.listen[0]?.url} />
             </div>

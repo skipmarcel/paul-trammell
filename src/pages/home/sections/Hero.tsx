@@ -68,7 +68,6 @@ export function Hero() {
               <source src={asset('/videos/paul-hero-roll.mp4')} type="video/mp4" />
             </video>
           )}
-          <figcaption className={styles.caption}>S/V Windflower · The Bahamas</figcaption>
         </figure>
       </Container>
     </section>

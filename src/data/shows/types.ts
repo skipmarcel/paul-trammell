@@ -17,13 +17,15 @@ export interface ShowEpisode {
   number: number;
   /** Display date, e.g. "Nov 30, 2026". Optional — leave blank when unknown. */
   date?: string;
+  /** Libsyn season. Older seasons restarted their episode numbers. */
+  season?: number;
   title: string;
-  guest: string;
+  guest?: string;
   /** Boat (Offshore) or role (Dream Chasers), shown after the guest name. */
-  subtitle: string;
+  subtitle?: string;
   /** One-line teaser shown on the collapsed card. */
   teaser: string;
-  /** Full "about the guest" show notes, shown when expanded. */
+  /** Full "about the guest" show notes, shown when expanded. Paragraphs separated by a blank line. */
   notes: string;
   /** "We talk about…" topics. */
   topics: string[];
@@ -37,6 +39,8 @@ export interface ShowEpisode {
   url?: string;
 }
 
+export type FooterLink = { label: string } & ({ url: string } | { topic: string });
+
 export interface ShowConfig {
   slug: string;
   name: string;
@@ -49,10 +53,13 @@ export interface ShowConfig {
   /** Support links in the hero (Patreon, PayPal…). The last renders as the red primary. */
   support: LinkItem[];
   filters: { id: string; label: string }[];
+  /** Most recent episodes, shown under "All topics". */
   episodes: ShowEpisode[];
+  /** Older episodes: only shown when a topic filter or search matches them. */
+  archive?: ShowEpisode[];
   /** Link for "search every episode" / empty-search state. */
   archiveUrl: string;
   archiveLabel: string;
-  /** Extra button(s) under the episode list. */
-  footerLinks: LinkItem[];
+  /** Extra button(s) under the episode list: a link, or a topic to switch the list to. */
+  footerLinks: FooterLink[];
 }
