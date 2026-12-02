@@ -68,12 +68,6 @@ export const HeadphonesIcon = (p: IconProps) => (
   </Stroke>
 );
 
-export const PlayIcon = ({ size = 16 }: IconProps) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-    <path d="M7 4.5v15l13-7.5z" />
-  </svg>
-);
-
 export const BookIcon = (p: IconProps) => (
   <Stroke {...p}>
     <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z" />

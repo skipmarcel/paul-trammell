@@ -7,3 +7,6 @@ dist
 !.env.example
 .vscode/*
 !.vscode/extensions.json
+
+# Claude Design exports — local reference only, never pushed
+design-refs/

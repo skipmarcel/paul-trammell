@@ -1,0 +1,58 @@
+/** Shared types for the podcast show pages (/podcasts/...). */
+
+export interface LinkItem {
+  label: string;
+  url: string;
+}
+
+export interface EpisodePhoto {
+  /** Path under /public. Leave undefined to render a "[Photo from Paul]" placeholder. */
+  src?: string;
+  caption: string;
+  /** "book" renders a 2:3 cover; default is a 4:3 photo. */
+  kind?: 'photo' | 'book';
+}
+
+export interface ShowEpisode {
+  number: number;
+  /** Display date, e.g. "Nov 30, 2026". Optional — leave blank when unknown. */
+  date?: string;
+  title: string;
+  guest: string;
+  /** Boat (Offshore) or role (Dream Chasers), shown after the guest name. */
+  subtitle: string;
+  /** One-line teaser shown on the collapsed card. */
+  teaser: string;
+  /** Full "about the guest" show notes, shown when expanded. */
+  notes: string;
+  /** "We talk about…" topics. */
+  topics: string[];
+  /** Topic-filter ids (must match ShowConfig.filters ids). */
+  tags: string[];
+  links: LinkItem[];
+  photos: EpisodePhoto[];
+  /** Libsyn episode id — when set, the real Libsyn HTML5 player is embedded. */
+  libsynId?: string;
+  /** Libsyn episode page, used as a fallback "listen" link. */
+  url?: string;
+}
+
+export interface ShowConfig {
+  slug: string;
+  name: string;
+  /** Eyebrow above the title, e.g. "The podcast · 330+ episodes · Weekly". */
+  eyebrow: string;
+  description: string;
+  artwork: string;
+  /** Pill links in the hero ("Listen on"). The first three render solid. */
+  listen: LinkItem[];
+  /** Support links in the hero (Patreon, PayPal…). The last renders as the red primary. */
+  support: LinkItem[];
+  filters: { id: string; label: string }[];
+  episodes: ShowEpisode[];
+  /** Link for "search every episode" / empty-search state. */
+  archiveUrl: string;
+  archiveLabel: string;
+  /** Extra button(s) under the episode list. */
+  footerLinks: LinkItem[];
+}

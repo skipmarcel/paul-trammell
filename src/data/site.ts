@@ -20,7 +20,8 @@ export interface NavItem {
 }
 
 export const mainNav: NavItem[] = [
-  { label: 'Podcasts', to: '/#podcasts' },
+  { label: 'Offshore Sailing', to: '/podcasts/offshore-sailing-and-cruising' },
+  { label: 'Dream Chasers', to: '/podcasts/dream-chasers-and-eccentrics' },
   { label: 'Books', to: '/#books' },
   { label: 'Short Stories', to: '/#stories' },
   { label: 'Windflower', to: '/windflower' },

@@ -1,8 +1,8 @@
+import { Link } from 'react-router-dom';
 import { shows } from '@/data/podcasts';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { SectionHeader } from '@/components/ui/SectionHeader';
-import { EpisodeFeed } from './EpisodeFeed';
 import styles from './Podcasts.module.css';
 
 export function Podcasts() {
@@ -32,13 +32,14 @@ export function Podcasts() {
                   <Button to={show.links.patreon} variant="outline" size="sm">
                     Support on Patreon
                   </Button>
+                  <Link to={show.page} className={styles.notesLink}>
+                    Episodes &amp; show notes →
+                  </Link>
                 </div>
               </div>
             </article>
           ))}
         </div>
-
-        <EpisodeFeed />
       </Container>
     </section>
   );

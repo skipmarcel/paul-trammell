@@ -58,3 +58,13 @@
   margin-top: auto;
   padding-top: 8px;
 }
+
+.notesLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 4px;
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--color-ink);
+}

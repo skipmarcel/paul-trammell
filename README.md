@@ -21,6 +21,8 @@ Requires Node 18+.
 | ------------- | ----------------------------------------- |
 | `/`           | `src/pages/home/HomePage.tsx`             |
 | `/windflower` | `src/pages/windflower/WindflowerPage.tsx` |
+| `/podcasts/offshore-sailing-and-cruising` | `src/pages/podcasts/OffshorePage.tsx` |
+| `/podcasts/dream-chasers-and-eccentrics` | `src/pages/podcasts/DreamChasersPage.tsx` |
 | `*` (404)     | `src/pages/NotFoundPage.tsx`              |
 
 ## Folder structure
@@ -53,7 +55,7 @@ src/
   pages/
     home/
       HomePage.tsx
-      sections/     Hero, Podcasts, EpisodeFeed, Books, ShortStories, LifeAboard, GetInvolved
+      sections/     Hero, Podcasts, Books, ShortStories, LifeAboard, GetInvolved
     windflower/
       WindflowerPage.tsx
       sections/     WindflowerHero, TheBoat, PortsOfCall, Logbook, FollowVoyage
@@ -68,9 +70,8 @@ Pairings tried in the mockup are listed at the top of `tokens.css`.
 
 ## Known TODOs
 
-- **Episodes** are hand-entered in `src/data/podcasts.ts`. Next step: fetch the Libsyn RSS feeds
-  (Offshore Sailing: `http://feeds.libsyn.com/283658/rss`) at build time or via a small serverless function.
-- **Play buttons** in the episode feed aren't wired to audio yet.
+- **Episodes** on the show pages are hand-entered in `src/data/shows/`. Next step: build them from the Libsyn
+  RSS feeds (Offshore `http://feeds.libsyn.com/283658/rss`, Dream Chasers `http://feeds.libsyn.com/482418/rss`).
 - **The Gold Box** needs a cover image (`public/images/books/`), and the "Also by Paul" titles need Amazon links.
 - **"Read the first five chapters"** needs a destination page.
 - **Logbook photos** were cropped from a screenshot of the old site and are low-res — swap in originals from Paul.
