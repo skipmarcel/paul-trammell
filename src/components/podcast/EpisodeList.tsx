@@ -1,9 +1,8 @@
-import { useMemo, useRef, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import type { ShowConfig } from '@/data/shows/types';
 import { SegmentedControl } from '@/components/ui/SegmentedControl';
 import { Button } from '@/components/ui/Button';
-import buttonStyles from '@/components/ui/Button.module.css';
 import { Eyebrow } from '@/components/ui/SectionHeader';
 import { EpisodeCard } from './EpisodeCard';
 import styles from './EpisodeList.module.css';
@@ -20,7 +19,6 @@ interface EpisodeListProps {
 export function EpisodeList({ show }: EpisodeListProps) {
   const location = useLocation();
   const navigate = useNavigate();
-  const listRef = useRef<HTMLDivElement>(null);
   const [query, setQuery] = useState('');
 
   const requested = new URLSearchParams(location.search).get('topic');
@@ -48,16 +46,15 @@ export function EpisodeList({ show }: EpisodeListProps) {
     });
   }, [show.episodes, show.archive, topic, q]);
 
-  const heading = q ? 'Search results' : topic === 'all' ? 'Recent episodes' : `${tagLabels[topic]} episodes`;
-
-  const showTopic = (id: string) => {
-    setTopic(id);
-    setQuery('');
-    listRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  };
+  const filter = show.filters.find((f) => f.id === topic);
+  const heading = q
+    ? 'Search results'
+    : topic === 'all'
+      ? 'Recent episodes'
+      : (filter?.heading ?? `${filter?.label} episodes`);
 
   return (
-    <div className={styles.list} ref={listRef} id="episodes">
+    <div className={styles.list} id="episodes">
       <div className={styles.header}>
         <div className={styles.heading}>
           <Eyebrow>Episodes &amp; show notes</Eyebrow>
@@ -127,22 +124,11 @@ export function EpisodeList({ show }: EpisodeListProps) {
         <Button to={show.archiveUrl} variant="dark">
           {show.archiveLabel}
         </Button>
-        {show.footerLinks.map((l) =>
-          'topic' in l ? (
-            <button
-              key={l.topic}
-              type="button"
-              className={[buttonStyles.button, buttonStyles.outline, buttonStyles.md].join(' ')}
-              onClick={() => showTopic(l.topic)}
-            >
-              {l.label}
-            </button>
-          ) : (
-            <Button key={l.url} to={l.url} variant="outline">
-              {l.label}
-            </Button>
-          ),
-        )}
+        {show.footerLinks.map((l) => (
+          <Button key={l.url} to={l.url} variant="outline">
+            {l.label}
+          </Button>
+        ))}
       </div>
     </div>
   );

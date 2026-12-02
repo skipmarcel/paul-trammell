@@ -70,6 +70,8 @@ Pairings tried in the mockup are listed at the top of `tokens.css`.
 
 ## Known TODOs
 
+- **GGR archive** (`src/data/shows/ggrArchive.ts`) ships in the main bundle on every page; load it only when the
+  Golden Globe Race topic or a search needs it.
 - **Episodes** on the show pages are hand-entered in `src/data/shows/`. Next step: build them from the Libsyn
   RSS feeds (Offshore `http://feeds.libsyn.com/283658/rss`, Dream Chasers `http://feeds.libsyn.com/482418/rss`).
 - **The Gold Box** needs a cover image (`public/images/books/`), and the "Also by Paul" titles need Amazon links.

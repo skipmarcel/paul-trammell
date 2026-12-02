@@ -39,8 +39,6 @@ export interface ShowEpisode {
   url?: string;
 }
 
-export type FooterLink = { label: string } & ({ url: string } | { topic: string });
-
 export interface ShowConfig {
   slug: string;
   name: string;
@@ -52,7 +50,8 @@ export interface ShowConfig {
   listen: LinkItem[];
   /** Support links in the hero (Patreon, PayPal…). The last renders as the red primary. */
   support: LinkItem[];
-  filters: { id: string; label: string }[];
+  /** Topic buttons. `heading` replaces the default "<label> episodes" list title when selected. */
+  filters: { id: string; label: string; heading?: string }[];
   /** Most recent episodes, shown under "All topics". */
   episodes: ShowEpisode[];
   /** Older episodes: only shown when a topic filter or search matches them. */
@@ -60,6 +59,6 @@ export interface ShowConfig {
   /** Link for "search every episode" / empty-search state. */
   archiveUrl: string;
   archiveLabel: string;
-  /** Extra button(s) under the episode list: a link, or a topic to switch the list to. */
-  footerLinks: FooterLink[];
+  /** Extra button(s) under the episode list. */
+  footerLinks: LinkItem[];
 }

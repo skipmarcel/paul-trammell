@@ -27,12 +27,12 @@ export const offshoreShow: ShowConfig = {
     { id: 'cruising', label: 'Cruising life' },
     { id: 'boatwork', label: 'Boat work' },
     { id: 'destinations', label: 'Destinations' },
-    { id: 'ggr', label: 'Golden Globe Race' },
+    { id: 'ggr', label: 'GGR Interviews', heading: 'Golden Globe Race interviews' },
     { id: 'books', label: 'Books' },
   ],
   archiveUrl: 'https://offshoresailingandcruising.libsyn.com/',
   archiveLabel: 'Browse all 330+ episodes',
-  footerLinks: [{ label: 'Golden Globe Race interviews', topic: 'ggr' }],
+  footerLinks: [],
   archive: ggrArchive,
   episodes: [
     {
