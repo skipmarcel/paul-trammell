@@ -6,6 +6,18 @@
   color: var(--color-on-navy);
 }
 
+/* Soft fade below the bar instead of a hard edge as content scrolls under it. */
+.header::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 28px;
+  background: linear-gradient(to bottom, var(--color-navy), transparent);
+  pointer-events: none;
+}
+
 .inner {
   display: flex;
   align-items: center;
@@ -85,6 +97,7 @@
     padding: 12px var(--gutter) 24px;
     background: var(--color-navy);
     border-top: 1px solid var(--color-navy-line);
+    z-index: 1; /* sit above the header's fade */
   }
 
   .nav[data-open='true'] {
