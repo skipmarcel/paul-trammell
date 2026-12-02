@@ -25,7 +25,7 @@ export const shows: Show[] = [
     shortName: 'Offshore Sailing',
     description:
       'Interviews with offshore sailors and people in the industry. Real stories and useful know-how to help you prepare for your own voyages.',
-    artwork: '/images/podcasts/offshore-sailing.jpg',
+    artwork: '/images/podcasts/offshore-sailing.svg',
     links: {
       apple: 'https://podcasts.apple.com/us/podcast/offshore-sailing-and-cruising-with-paul-trammell/id1521702830',
       spotify: 'https://open.spotify.com/show/43BRR4wQvubJgPs9NDwafH',

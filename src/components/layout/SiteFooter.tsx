@@ -1,5 +1,6 @@
 import { site } from '@/data/site';
 import { Container } from '@/components/ui/Container';
+import { SmartLink } from '@/components/ui/SmartLink';
 import { YouTubeIcon, InstagramIcon, FacebookIcon } from '@/components/ui/icons';
 import styles from './SiteFooter.module.css';
 
@@ -21,9 +22,9 @@ export function SiteFooter() {
         </div>
         <nav aria-label="Social" className={styles.social}>
           {socials.map(({ label, href, Icon }) => (
-            <a key={label} href={href} aria-label={label} className={styles.socialLink}>
+            <SmartLink key={label} to={href} aria-label={`${label} (opens in a new tab)`} className={styles.socialLink}>
               <Icon />
-            </a>
+            </SmartLink>
           ))}
         </nav>
         <p className={styles.signoff}>Written &amp; recorded aboard S/V Windflower</p>

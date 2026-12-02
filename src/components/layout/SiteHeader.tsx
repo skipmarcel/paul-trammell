@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { mainNav, site } from '@/data/site';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
-import { LogoMark, MenuIcon, CloseIcon } from '@/components/ui/icons';
+import { LogoMark, Signature, MenuIcon, CloseIcon } from '@/components/ui/icons';
 import styles from './SiteHeader.module.css';
 
 export function SiteHeader() {
@@ -20,7 +20,7 @@ export function SiteHeader() {
       <Container className={styles.inner}>
         <Link to="/" className={styles.brand} aria-label={`${site.name}, home`}>
           <LogoMark />
-          <span className={styles.wordmark}>{site.name.toUpperCase()}</span>
+          <Signature className={styles.signature} />
         </Link>
 
         <button

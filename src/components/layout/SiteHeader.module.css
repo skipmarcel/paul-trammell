@@ -26,11 +26,9 @@
   color: var(--color-on-navy);
 }
 
-.wordmark {
-  font-family: var(--font-heading);
-  font-weight: var(--weight-heading-bold);
-  font-size: 21px;
-  letter-spacing: 0.02em;
+.signature {
+  display: block;
+  flex-shrink: 0;
 }
 
 .nav {

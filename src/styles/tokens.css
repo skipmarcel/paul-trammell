@@ -2,8 +2,8 @@
  * Design tokens — the single source of truth for color, type and spacing.
  * To try another font, change the --font-* variables here and update the
  * Google Fonts <link> in index.html. Pairings explored in the mockup:
- *   Headings: Bricolage Grotesque (current), Fraunces, Playfair Display,
- *             DM Serif Display, Instrument Serif, Space Grotesk, Syne, Archivo, Oswald
+ *   Headings: DM Serif Display (current), Bricolage Grotesque, Fraunces,
+ *             Playfair Display, Instrument Serif, Space Grotesk, Syne, Archivo, Oswald
  *   Body:     Inter (current), DM Sans, Work Sans, IBM Plex Sans, Source Serif 4, Lora
  *   Labels:   JetBrains Mono (current), IBM Plex Mono, Space Mono, Courier Prime
  */
@@ -34,11 +34,11 @@
   --color-on-navy-soft: #a9bbc7;
 
   /* Type */
-  --font-heading: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-heading: 'DM Serif Display', Georgia, serif;
   --font-body: 'Inter', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
-  --weight-heading-bold: 800;
-  --weight-heading-semi: 700;
+  --weight-heading-bold: 400; /* DM Serif Display ships in 400 only */
+  --weight-heading-semi: 400;
 
   --text-display: clamp(44px, 6vw, 84px);
   --text-h2: clamp(36px, 4vw, 56px);
