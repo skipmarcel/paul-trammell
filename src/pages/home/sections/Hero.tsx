@@ -3,7 +3,10 @@ import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { Eyebrow } from '@/components/ui/SectionHeader';
 import { HeadphonesIcon } from '@/components/ui/icons';
+import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
 import styles from './Hero.module.css';
+
+const HERO_ALT = 'Photos of Paul Trammell and life aboard Windflower, fading one into the next';
 
 const stats = [
   { value: '330+', label: 'Offshore Sailing episodes' },
@@ -12,6 +15,9 @@ const stats = [
 ];
 
 export function Hero() {
+  // Visitors who turn on Reduce Motion get the still poster instead of the slideshow.
+  const reduceMotion = usePrefersReducedMotion();
+
   return (
     <section className={styles.hero} aria-labelledby="hero-title">
       <Container className={styles.inner}>
@@ -44,7 +50,24 @@ export function Hero() {
         </div>
 
         <figure className={styles.photo}>
-          <img src={asset('/images/photos/paul-hero.jpg')} alt="Paul Trammell at the bow of Windflower over turquoise water" />
+          {reduceMotion ? (
+            <img src={asset('/images/photos/paul-hero-roll-poster.jpg')} alt={HERO_ALT} className={styles.media} />
+          ) : (
+            // Each browser downloads only the first source it can play: WebM (smaller) or MP4.
+            <video
+              className={styles.media}
+              poster={asset('/images/photos/paul-hero-roll-poster.jpg')}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              aria-label={HERO_ALT}
+            >
+              <source src={asset('/videos/paul-hero-roll.webm')} type="video/webm" />
+              <source src={asset('/videos/paul-hero-roll.mp4')} type="video/mp4" />
+            </video>
+          )}
           <figcaption className={styles.caption}>S/V Windflower · The Bahamas</figcaption>
         </figure>
       </Container>
