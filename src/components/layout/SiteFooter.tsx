@@ -1,7 +1,8 @@
+import { Link } from 'react-router-dom';
 import { site } from '@/data/site';
 import { Container } from '@/components/ui/Container';
 import { SmartLink } from '@/components/ui/SmartLink';
-import { YouTubeIcon, InstagramIcon, FacebookIcon } from '@/components/ui/icons';
+import { LogoMark, Signature, YouTubeIcon, InstagramIcon, FacebookIcon } from '@/components/ui/icons';
 import styles from './SiteFooter.module.css';
 
 const socials = [
@@ -15,7 +16,10 @@ export function SiteFooter() {
     <footer className={styles.footer}>
       <Container className={styles.inner}>
         <div className={styles.brand}>
-          <span className={styles.wordmark}>{site.name.toUpperCase()}</span>
+          <Link to="/" className={styles.lockup} aria-label={`${site.name}, home`}>
+            <LogoMark />
+            <Signature />
+          </Link>
           <a href={`mailto:${site.email}`} className={styles.email}>
             {site.email}
           </a>

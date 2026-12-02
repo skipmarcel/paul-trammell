@@ -1,7 +1,7 @@
 .footer {
   background: var(--color-navy-deep);
   color: var(--color-on-navy-soft);
-  padding-block: 48px;
+  padding-block: 56px;
 }
 
 .inner {
@@ -15,14 +15,19 @@
 .brand {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 16px;
 }
 
-.wordmark {
-  font-family: var(--font-heading);
-  font-weight: var(--weight-heading-bold);
-  font-size: 20px;
-  letter-spacing: 0.02em;
+/* Same logo + signature lockup as the header. */
+.lockup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-on-navy);
+  text-decoration: none;
+}
+
+.lockup:hover {
   color: var(--color-on-navy);
 }
 
