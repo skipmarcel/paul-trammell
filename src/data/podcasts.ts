@@ -1,3 +1,5 @@
+import { asset } from '@/lib/asset';
+
 export type ShowId = 'osc' | 'dce';
 
 export interface Show {
@@ -25,7 +27,7 @@ export const shows: Show[] = [
     shortName: 'Offshore Sailing',
     description:
       'Interviews with offshore sailors and people in the industry. Real stories and useful know-how to help you prepare for your own voyages.',
-    artwork: '/images/podcasts/offshore-sailing.svg',
+    artwork: asset('/images/podcasts/offshore-sailing.svg'),
     links: {
       apple: 'https://podcasts.apple.com/us/podcast/offshore-sailing-and-cruising-with-paul-trammell/id1521702830',
       spotify: 'https://open.spotify.com/show/43BRR4wQvubJgPs9NDwafH',
@@ -39,7 +41,7 @@ export const shows: Show[] = [
     shortName: 'Dream Chasers',
     description:
       'Extraordinary people who make their own rules, chase their own dreams, and do things the rest of us would never attempt.',
-    artwork: '/images/podcasts/dream-chasers.jpg',
+    artwork: asset('/images/podcasts/dream-chasers.jpg'),
     links: {
       apple: 'https://podcasts.apple.com/us/podcast/dream-chasers-and-eccentrics/id1703780632',
       spotify: 'https://open.spotify.com/show/0z3Q6HQgrkqW6B71vomh6b',

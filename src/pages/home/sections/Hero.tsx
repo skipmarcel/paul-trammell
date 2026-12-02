@@ -1,3 +1,4 @@
+import { asset } from '@/lib/asset';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { Eyebrow } from '@/components/ui/SectionHeader';
@@ -43,7 +44,7 @@ export function Hero() {
         </div>
 
         <figure className={styles.photo}>
-          <img src="/images/photos/paul-hero.jpg" alt="Paul Trammell at the bow of Windflower over turquoise water" />
+          <img src={asset('/images/photos/paul-hero.jpg')} alt="Paul Trammell at the bow of Windflower over turquoise water" />
           <figcaption className={styles.caption}>S/V Windflower · The Bahamas</figcaption>
         </figure>
       </Container>

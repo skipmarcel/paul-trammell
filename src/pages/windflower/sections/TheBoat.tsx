@@ -1,3 +1,4 @@
+import { asset } from '@/lib/asset';
 import { boatLinks, refit, specs } from '@/data/windflower';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
@@ -7,7 +8,7 @@ import styles from './TheBoat.module.css';
 export function TheBoat() {
   return (
     <section className={styles.section} aria-labelledby="boat-title">
-      <img src="/images/windflower/sailplan.svg" alt="" aria-hidden="true" className={styles.sailplan} />
+      <img src={asset('/images/windflower/sailplan.svg')} alt="" aria-hidden="true" className={styles.sailplan} />
 
       <Container className={styles.inner}>
         <div className={styles.copy}>

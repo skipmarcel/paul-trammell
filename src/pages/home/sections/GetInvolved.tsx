@@ -1,3 +1,4 @@
+import { asset } from '@/lib/asset';
 import type { ReactNode } from 'react';
 import { site } from '@/data/site';
 import { Container } from '@/components/ui/Container';
@@ -19,7 +20,7 @@ const cards: Card[] = [
     text: 'Sailed somewhere hard? Built something unusual? Living by your own rules? Tell me your story.',
     cta: 'Pitch yourself →',
     href: `mailto:${site.email}?subject=Podcast%20guest%20pitch`,
-    media: <img src="/images/photos/paul-recording.jpg" alt="Paul recording at the microphone" className={styles.avatar} />,
+    media: <img src={asset('/images/photos/paul-recording.jpg')} alt="Paul recording at the microphone" className={styles.avatar} />,
   },
   {
     title: 'Support the shows',

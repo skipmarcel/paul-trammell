@@ -1,3 +1,4 @@
+import { asset } from '@/lib/asset';
 import { lifeTimeline } from '@/data/stories';
 import { boatLinks } from '@/data/windflower';
 import { Container } from '@/components/ui/Container';
@@ -10,7 +11,7 @@ export function LifeAboard() {
     <section id="windflower" className={styles.section}>
       <Container className={styles.inner}>
         <figure className={styles.photo}>
-          <img src="/images/windflower/fowl-cay.jpg" alt="Windflower at anchor at Fowl Cay, the Abacos" />
+          <img src={asset('/images/windflower/fowl-cay.jpg')} alt="Windflower at anchor at Fowl Cay, the Abacos" />
           <figcaption className={styles.overlay}>
             <span className={styles.overlayLabel}>S/V Windflower · 1972 Cartwright 40</span>
             <span className={styles.overlayTitle}>Fowl Cay, the Abacos</span>

@@ -1,3 +1,5 @@
+import { asset } from '@/lib/asset';
+
 export const boatLinks = {
   sailboatData: 'https://sailboatdata.com/sailboat/cartwright-40/',
   designer: 'https://sailboat.guide/jerry-cartwright',
@@ -52,7 +54,7 @@ export interface Leg {
   photos: LogPhoto[];
 }
 
-const img = (name: string) => `/images/windflower/${name}`;
+const img = (name: string) => asset(`/images/windflower/${name}`);
 
 export const legs: Leg[] = [
   {

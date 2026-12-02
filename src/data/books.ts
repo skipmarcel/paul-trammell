@@ -1,3 +1,5 @@
+import { asset } from '@/lib/asset';
+
 export interface Book {
   title: string;
   subtitle: string;
@@ -9,7 +11,7 @@ export interface Book {
 export const featuredBook = {
   title: 'Identity Crisis',
   genre: 'A nautical thriller',
-  cover: '/images/books/identity-crisis.jpg',
+  cover: asset('/images/books/identity-crisis.jpg'),
   url: 'https://www.amazon.com/dp/B0G1L7JCPJ',
   synopsis:
     'Jake, a solo sailor with a history of bad relationships, breaks his own rule and takes a hitchhiker aboard. Then Jake goes overboard, and Sonia has to learn to sail the boat herself.',
@@ -20,19 +22,19 @@ export const shelf: Book[] = [
   {
     title: 'Until They Bury Me',
     subtitle: 'Psychological thriller · Audiobook',
-    cover: '/images/books/until-they-bury-me.jpg',
+    cover: asset('/images/books/until-they-bury-me.jpg'),
     url: 'https://www.amazon.com/dp/B0CD13KQDZ',
   },
   {
     title: 'The Last Voyage of Asteria',
     subtitle: 'With Tapio Lehtinen',
-    cover: '/images/books/last-voyage-of-asteria.jpg',
+    cover: asset('/images/books/last-voyage-of-asteria.jpg'),
     url: 'https://www.amazon.com/dp/B0F32BQ8C9',
   },
   {
     title: 'Pole Star and Albatross',
     subtitle: 'With Tapio Lehtinen & Ari Pusa',
-    cover: '/images/books/pole-star-and-albatross.jpg',
+    cover: asset('/images/books/pole-star-and-albatross.jpg'),
     url: 'https://www.amazon.com/dp/B0FFB4HY5D',
   },
   {

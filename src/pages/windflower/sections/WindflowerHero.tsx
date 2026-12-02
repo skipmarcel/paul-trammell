@@ -1,3 +1,4 @@
+import { asset } from '@/lib/asset';
 import { Link } from 'react-router-dom';
 import { Container } from '@/components/ui/Container';
 import { Eyebrow } from '@/components/ui/SectionHeader';
@@ -8,7 +9,7 @@ export function WindflowerHero() {
   return (
     <section className={styles.hero} aria-labelledby="windflower-title">
       <img
-        src="/images/windflower/fowl-cay.jpg"
+        src={asset('/images/windflower/fowl-cay.jpg')}
         alt="Windflower at anchor in turquoise water at Fowl Cay, the Abacos"
         className={styles.image}
       />

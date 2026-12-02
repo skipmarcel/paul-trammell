@@ -16,7 +16,8 @@ Project notes for Claude Code.
   `<SmartLink to=…>` for links: both use a router `<Link>` for paths starting with `/`, otherwise an `<a>`
   (external `http(s)` links open in a new tab).
 - In-page anchors use `/#section-id`; `ScrollManager` scrolls to the hash after navigation.
-- Images are served from `public/images/...` and referenced with absolute paths (`/images/books/x.jpg`).
+- Images are served from `public/images/...`. Reference them with `asset('/images/books/x.jpg')` from
+  `@/lib/asset` (never a bare `/images/...` string in JS): the site is deployed under `/paul-trammell/` on GitHub Pages.
 - Accessibility: real `<button>`/`<a>` elements, `aria-label` on icon-only buttons, alt text on content
   images, `alt=""` + `aria-hidden` on decorative ones. Keep 4.5:1 text contrast and touch targets of 44px or more.
 - Responsive breakpoints: 900px (two-column → one) and 640px (tighter gutters).
@@ -25,3 +26,4 @@ Project notes for Claude Code.
 - `npm run dev` — dev server
 - `npm run typecheck` — TypeScript only
 - `npm run build` — typecheck + production build
+- Deploy: every push to `main` publishes to https://skipmarcel.github.io/paul-trammell/ via `.github/workflows/deploy.yml`.

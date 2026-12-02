@@ -13,4 +13,7 @@ export const router = createBrowserRouter([
       { path: '*', element: <NotFoundPage /> },
     ],
   },
-]);
+], {
+  // Matches Vite's `base` so routes work under a subfolder on GitHub Pages.
+  basename: import.meta.env.BASE_URL,
+});
