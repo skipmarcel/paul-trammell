@@ -129,12 +129,11 @@ export function EpisodeList({ show }: EpisodeListProps) {
           </a>
         </p>
       ) : (
-        visible.map((ep, i) => (
+        visible.map((ep) => (
           <EpisodeCard
             key={ep.libsynId ?? `${ep.season ?? ''}-${ep.number}`}
             episode={ep}
             tagLabels={tagLabels}
-            defaultOpen={i === 0 && topic === 'all' && !q}
             fallbackUrl={show.archiveUrl}
           />
         ))
