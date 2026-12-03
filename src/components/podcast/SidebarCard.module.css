@@ -110,8 +110,14 @@
   gap: 10px;
 }
 
+/* Each cell stretches to its row, so a tile beside a taller contact tile matches its height. */
+.logoGrid > li {
+  display: flex;
+  flex-direction: column;
+}
+
 .logoTile {
-  height: 76px;
+  flex: 1 0 76px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -131,14 +137,45 @@
   object-fit: contain;
 }
 
-.contact {
-  padding-top: 12px;
+/* A sponsor tile with a contact: logo on top, phone link below, one bordered card. */
+.logoCard {
+  border: 1px solid #e4e9eb;
+  border-radius: var(--radius-md);
+  background: #fff;
+  overflow: hidden;
+}
+
+.logoCard .logoTile {
+  border: none;
+  border-radius: 0;
+}
+
+.logoCard:hover {
+  border-color: var(--color-line-strong);
+}
+
+.logoPhone {
+  min-height: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 8px 8px;
   border-top: 1px solid #eef1f2;
-  font-size: var(--text-small);
+  font-size: 12px;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
   color: var(--color-ink-muted);
 }
 
-.contact a {
+.logoPhoneNumber {
   font-weight: 600;
   color: var(--color-ink);
+  white-space: nowrap;
 }
+
+.logoPhone:hover .logoPhoneNumber {
+  text-decoration: underline;
+}
+

@@ -281,6 +281,8 @@ export const offshoreShow: ShowConfig = {
 
 export interface Sponsor extends LinkItem {
   logo: string;
+  /** A person to call, shown on the sponsor's tile under the logo. */
+  contact?: { name: string; phone: string };
 }
 
 export const offshoreSponsors: Sponsor[] = [
@@ -289,6 +291,7 @@ export const offshoreSponsors: Sponsor[] = [
     label: 'Meridian Marine Electrical',
     url: 'https://www.meridian-marine-electrical.com/',
     logo: asset('/images/sponsors/meridian.jpg'),
+    contact: { name: 'Owen Murphy', phone: '+1-561-827-5457' },
   },
   { label: 'Sail Libra', url: 'https://www.saillibra.com/', logo: asset('/images/sponsors/saillibra.jpg') },
   {
@@ -299,6 +302,3 @@ export const offshoreSponsors: Sponsor[] = [
   { label: 'Blu3', url: 'https://www.diveblu3.com/', logo: asset('/images/sponsors/blu3.jpg') },
   { label: 'Signalmate', url: 'https://signalmate.com/', logo: asset('/images/sponsors/signalmate.jpg') },
 ];
-
-// The old site listed "Owen Murphy · +1-561-827-5457" under the sponsors. Left off until Paul
-// confirms what it's for; SidebarCard.module.css still has a .contact style for it.

@@ -26,10 +26,16 @@ export function OffshorePage() {
           <SidebarCard eyebrow="Supported by">
             <ul className={s.logoGrid}>
               {offshoreSponsors.map((sp) => (
-                <li key={sp.label}>
+                <li key={sp.label} className={sp.contact ? s.logoCard : undefined}>
                   <a href={sp.url} target="_blank" rel="noopener noreferrer" className={s.logoTile} title={sp.label}>
                     <img src={sp.logo} alt={sp.label} />
                   </a>
+                  {sp.contact && (
+                    <a href={`tel:${sp.contact.phone.replace(/[^+\d]/g, '')}`} className={s.logoPhone}>
+                      <span>{sp.contact.name}</span>
+                      <span className={s.logoPhoneNumber}>{sp.contact.phone}</span>
+                    </a>
+                  )}
                 </li>
               ))}
             </ul>
