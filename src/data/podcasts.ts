@@ -10,9 +10,8 @@ export interface Show {
   artwork: string;
   /** Route of the show's episodes & show-notes page. */
   page: string;
-  links: { apple: string; spotify: string; patreon: string; libsyn: string };
+  links: { patreon: string; libsyn: string };
 }
-
 
 export const shows: Show[] = [
   {
@@ -24,8 +23,6 @@ export const shows: Show[] = [
     artwork: asset('/images/podcasts/offshore-sailing.jpg'),
     page: '/podcasts/offshore-sailing-and-cruising',
     links: {
-      apple: 'https://podcasts.apple.com/us/podcast/offshore-sailing-and-cruising-with-paul-trammell/id1521702830',
-      spotify: 'https://open.spotify.com/show/43BRR4wQvubJgPs9NDwafH',
       patreon: 'http://patreon.com/paultrammell',
       libsyn: 'https://paultrammell.libsyn.com/',
     },
@@ -39,8 +36,6 @@ export const shows: Show[] = [
     artwork: asset('/images/podcasts/dream-chasers.jpg'),
     page: '/podcasts/dream-chasers-and-eccentrics',
     links: {
-      apple: 'https://podcasts.apple.com/us/podcast/dream-chasers-and-eccentrics/id1703780632',
-      spotify: 'https://open.spotify.com/show/0z3Q6HQgrkqW6B71vomh6b',
       patreon: 'http://patreon.com/DreamChasersandEccentrics',
       libsyn: 'https://dreamchasersandeccentrics.libsyn.com/site',
     },

@@ -23,12 +23,6 @@ export function Podcasts() {
                 <h3 className={styles.name}>{show.name}</h3>
                 <p className={styles.desc}>{show.description}</p>
                 <div className={styles.links}>
-                  <Button to={show.links.apple} variant="dark" size="sm">
-                    Apple Podcasts
-                  </Button>
-                  <Button to={show.links.spotify} variant="dark" size="sm">
-                    Spotify
-                  </Button>
                   <Button to={show.links.patreon} variant="outline" size="sm">
                     Support on Patreon
                   </Button>

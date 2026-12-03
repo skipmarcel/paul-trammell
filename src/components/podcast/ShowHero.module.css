@@ -111,23 +111,12 @@
   border-top: 1px solid #284257;
 }
 
-.linksLabel {
-  margin-right: 6px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--color-on-navy-soft);
-}
-
 .support {
-  margin-left: auto;
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
 }
 
-.pillSolid,
 .pillOutline,
 .pillPrimary {
   display: inline-flex;
@@ -140,15 +129,6 @@
   font-weight: 600;
   text-decoration: none;
   border: 1.5px solid transparent;
-}
-
-.pillSolid {
-  background: #fff;
-  color: var(--color-navy);
-}
-.pillSolid:hover {
-  background: var(--color-paper);
-  color: var(--color-navy);
 }
 
 .pillOutline {
@@ -174,9 +154,6 @@
     grid-template-columns: 1fr;
   }
 
-  .support {
-    margin-left: 0;
-  }
 }
 
 @media (max-width: 640px) {

@@ -56,7 +56,7 @@ export interface ShowConfig {
   eyebrow: string;
   description: string;
   artwork: string;
-  /** Pill links in the hero ("Listen on"). The first three render solid. */
+  /** "Listen on" buttons under the episode list (Apple Podcasts, Spotify, YouTube). */
   listen: LinkItem[];
   /** Support links in the hero (Patreon, PayPal…). The last renders as the red primary. */
   support: LinkItem[];
@@ -68,8 +68,9 @@ export interface ShowConfig {
    * Only that topic button shows them, and they're loaded on demand so they don't weigh down every page.
    */
   collections?: Record<string, () => Promise<ShowEpisode[]>>;
-  /** Link for "search every episode" / empty-search state. */
+  /** Libsyn archive: the fallback when a search finds nothing or an episode has no player. */
   archiveUrl: string;
+  /** Button under the episode list, next to the "Listen on" buttons. */
   archiveLabel: string;
   /** Extra button(s) under the episode list. */
   footerLinks: LinkItem[];

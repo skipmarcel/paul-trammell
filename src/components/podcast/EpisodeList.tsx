@@ -152,13 +152,21 @@ export function EpisodeList({ show }: EpisodeListProps) {
       )}
 
       <div className={styles.more}>
-        <Button to={show.archiveUrl} variant="dark">
-          {show.archiveLabel}
-        </Button>
-        {show.footerLinks.map((l) => (
-          <Button key={l.url} to={l.url} variant="outline">
-            {l.label}
+        <p className={styles.moreLabel}>Listen to every episode on</p>
+        <div className={styles.moreLinks}>
+          {show.listen.map((l) => (
+            <Button key={l.url} to={l.url} variant="dark">
+              {l.label}
+            </Button>
+          ))}
+          <Button to={show.archiveUrl} variant="outline">
+            {show.archiveLabel}
           </Button>
+        </div>
+        {show.footerLinks.map((l) => (
+          <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer" className={styles.footerLink}>
+            {l.label} →
+          </a>
         ))}
       </div>
     </div>

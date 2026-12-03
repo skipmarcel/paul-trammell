@@ -10,7 +10,7 @@ interface ShowHeroProps {
   show: ShowConfig;
 }
 
-/** Show artwork, title and description, a player for the latest episode, and every listen/support link. */
+/** Show artwork, title and description, a player for the latest episode, and the support links. */
 export function ShowHero({ show }: ShowHeroProps) {
   const latest = show.episodes[0];
   const primarySupport = show.support[show.support.length - 1];
@@ -52,18 +52,6 @@ export function ShowHero({ show }: ShowHeroProps) {
         </div>
 
         <div className={styles.links}>
-          <span className={styles.linksLabel}>Listen on</span>
-          {show.listen.map((l, i) => (
-            <a
-              key={l.url}
-              href={l.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={i < 3 ? styles.pillSolid : styles.pillOutline}
-            >
-              {l.label}
-            </a>
-          ))}
           <span className={styles.support}>
             {otherSupport.map((l) => (
               <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer" className={styles.pillOutline}>

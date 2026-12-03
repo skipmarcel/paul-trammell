@@ -315,9 +315,6 @@ export const dreamChasersShow: ShowConfig = {
     { label: 'Apple Podcasts', url: 'https://podcasts.apple.com/us/podcast/dream-chasers-and-eccentrics/id1703780632' },
     { label: 'Spotify', url: 'https://open.spotify.com/show/0z3Q6HQgrkqW6B71vomh6b' },
     { label: 'YouTube', url: 'https://www.youtube.com/channel/UCmeR3_HToyYxshN9lc3Jq4A' },
-    { label: 'Deezer', url: 'https://www.deezer.com/show/1000178015' },
-    { label: 'RSS', url: 'http://feeds.libsyn.com/482418/rss' },
-    { label: 'Instagram', url: 'https://www.instagram.com/dreamchasersandeccentrics/' },
   ],
   support: [
     {
@@ -328,7 +325,7 @@ export const dreamChasersShow: ShowConfig = {
   ],
   filters,
   archiveUrl: 'https://dreamchasersandeccentrics.libsyn.com/site',
-  archiveLabel: 'Browse every episode',
+  archiveLabel: `Browse all ${roundedCount(feed.total)} episodes on my Libsyn`,
   footerLinks: [{ label: 'Episode transcripts', url: 'https://www.paultrammell.com/dce-transcripts' }],
   episodes: mergeEpisodes(feed.episodes, curated, filters),
 };
