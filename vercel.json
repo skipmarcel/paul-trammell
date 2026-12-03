@@ -1,0 +1,28 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run episodes && npm run build",
+  "outputDirectory": "dist",
+  "crons": [{ "path": "/api/check-episodes", "schedule": "17 * * * *" }],
+  "redirects": [
+    { "source": "/offshoresailingandcruising", "destination": "/podcasts/offshore-sailing-and-cruising", "permanent": true },
+    { "source": "/dream-chasers-and-eccentrics", "destination": "/podcasts/dream-chasers-and-eccentrics", "permanent": true },
+    { "source": "/ggr-interviews", "destination": "/podcasts/offshore-sailing-and-cruising?topic=ggr", "permanent": true },
+    { "source": "/books", "destination": "/#books", "permanent": true },
+    { "source": "/contact", "destination": "/#contact", "permanent": true },
+
+    { "source": "/paul-trammell", "destination": "/", "permanent": false },
+    { "source": "/newsletter", "destination": "/#stories", "permanent": false },
+    { "source": "/interviews", "destination": "/#podcasts", "permanent": false },
+    { "source": "/dce-transcripts", "destination": "/podcasts/dream-chasers-and-eccentrics", "permanent": false },
+    { "source": "/alcoholics-not-anonymous", "destination": "/#stories", "permanent": false },
+    { "source": "/becoming-a-sailor", "destination": "/#stories", "permanent": false },
+    { "source": "/chasing-the-nomadic-dream", "destination": "/#stories", "permanent": false },
+    { "source": "/dead-flowers-on-wednesday", "destination": "/#stories", "permanent": false },
+    { "source": "/sailing-to-newfoundland", "destination": "/windflower", "permanent": false },
+    { "source": "/journey-to-the-ragged-islands", "destination": "/windflower", "permanent": false },
+    { "source": "/fish-and-coral-of-the-bahamas", "destination": "/#books", "permanent": false },
+    { "source": "/untiltheyburyme", "destination": "/#books", "permanent": false }
+  ],
+  "rewrites": [{ "source": "/((?!api/).*)", "destination": "/index.html" }]
+}

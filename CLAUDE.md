@@ -30,3 +30,5 @@ Project notes for Claude Code.
 - `npm run typecheck` — TypeScript only
 - `npm run build` — typecheck + production build
 - Deploy: every push to `main` publishes to https://skipmarcel.github.io/paul-trammell/ via `.github/workflows/deploy.yml`.
+  Production is moving to Vercel (`vercel.json`, `api/check-episodes.js`); setup in `docs/DEPLOY-VERCEL.md`.
+  Feeds and the 15-episode limit live in `scripts/feeds.config.mjs` (shared by the build script and the Vercel check).

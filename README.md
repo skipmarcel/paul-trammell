@@ -76,15 +76,18 @@ Each show page lists the **latest 15 episodes** from its Libsyn feed (Paul's lim
 
 - `npm run episodes` (`scripts/fetch-episodes.mjs`) reads both feeds and writes `src/data/shows/feed/*.json`:
   the latest 15 per show, the episode totals for the home page stats, and Offshore's GGR collection.
-- The deploy workflow runs it before every build **and every hour**, so a new Libsyn episode appears within the
-  hour and the oldest of the 15 drops off. If Libsyn is down, the last saved JSON is used.
+- Every build runs it first. Each hour a check rebuilds the site when Libsyn has a new episode, so it appears
+  within the hour and the oldest of the 15 drops off. If Libsyn is down, the last saved JSON is used.
+  - **Vercel** (production): `api/check-episodes.js`, scheduled in `vercel.json`. Setup: `docs/DEPLOY-VERCEL.md`.
+  - **GitHub Pages** (preview): the hourly schedule in `.github/workflows/deploy.yml`; switch it off with the
+    repo variable `PAGES_HOURLY=off` once Vercel is live.
 - **Extras** (nicer title/teaser, guest line, photos, curated links, topic tags) are optional and live in the
   `curated` list in `src/data/shows/offshore.ts` / `dreamChasers.ts`, matched by `libsynId`. Episodes without
   extras are tagged for the topic buttons by each filter's `match` keywords.
 - **GGR Interviews** (Offshore) also shows older Golden Globe Race interviews, loaded only when that button is
   picked. Which episodes count is set by the name list at the top of `scripts/fetch-episodes.mjs`.
-- GitHub turns off scheduled workflows after 60 days without a commit; re-enable it in the repo's Actions tab
-  (or push anything) if new episodes stop appearing.
+- GitHub turns off scheduled workflows after 60 days without a commit (affects the Pages preview only; Vercel's
+  cron doesn't pause).
 
 ## Known TODOs
 
@@ -92,5 +95,5 @@ Each show page lists the **latest 15 episodes** from its Libsyn feed (Paul's lim
 - **"Read the first five chapters"** needs a destination page.
 - **Logbook photos** were cropped from a screenshot of the old site and are low-res — swap in originals from Paul.
 - **Boat year**: Sailboatdata lists the Cartwright 40 as first built in 1975; confirm 1972 with Paul.
-- **Deploying** to Netlify/Vercel: add an SPA fallback so `/windflower` resolves on refresh
-  (Netlify: `public/_redirects` with `/* /index.html 200`; Vercel handles Vite SPAs automatically).
+- **Moving to Vercel + paultrammell.com**: follow `docs/DEPLOY-VERCEL.md`. Several old Wix pages (bio, transcripts,
+  stories, travel and book pages) have no new home yet and redirect to the nearest section.

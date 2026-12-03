@@ -21,6 +21,9 @@ concurrency:
 
 jobs:
   build:
+    # Once the site is live on Vercel (which checks hourly itself), stop the hourly Pages rebuilds by
+    # setting the repository variable PAGES_HOURLY to "off" (Settings → Secrets and variables → Actions → Variables).
+    if: github.event_name != 'schedule' || vars.PAGES_HOURLY != 'off'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

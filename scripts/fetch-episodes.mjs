@@ -6,26 +6,23 @@
  *   src/data/shows/feed/dreamChasers.json   latest 15 Dream Chasers episodes + total count
  *   src/data/shows/feed/offshore-ggr.json   older Golden Globe Race interviews (lazy-loaded by "GGR Interviews")
  *   src/data/shows/feed/counts.json         episode totals for the home page stats (kept tiny on purpose)
+ *   public/episode-version.json             newest episode id per show in this build (for the hourly Vercel check)
  *
  *   npm run episodes
  *
- * The deploy workflow runs this before every build (and on an hourly schedule), so a new episode
- * published on Libsyn appears on the site within the hour and the oldest of the 15 drops off.
- * If a feed can't be fetched, the last good file is kept so the site still builds.
+ * Every build runs this first (Vercel: vercel.json buildCommand; GitHub Pages: deploy.yml). An hourly
+ * check (api/check-episodes.js on Vercel) rebuilds when Libsyn has a new episode, so it appears within
+ * the hour and the oldest of the 15 drops off. If a feed can't be fetched, the last good file is kept
+ * so the site still builds. Feeds and the 15 limit are in scripts/feeds.config.mjs.
  *
  * Hand-written extras (photos, links, nicer titles) live in src/data/shows/offshore.ts and
  * dreamChasers.ts and are merged in by Libsyn id at runtime, not here.
  */
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { LIMIT, SHOWS, VERSION_FILE, fetchFeed, itemId } from './feeds.config.mjs';
 
-/** Paul's rule: this many episodes per show on the site at any time. */
-const LIMIT = 15;
 const OUT_DIR = new URL('../src/data/shows/feed/', import.meta.url);
-
-const SHOWS = [
-  { key: 'offshore', feed: 'https://feeds.libsyn.com/283658/rss' },
-  { key: 'dreamChasers', feed: 'https://feeds.libsyn.com/482418/rss' },
-];
+const PUBLIC_DIR = new URL('../public/', import.meta.url);
 
 // ── GGR collection (Offshore only) ─────────────────────────────────────────────────────────────
 // An older episode is in the collection when its title mentions the GGR / Golden Globe or names a
@@ -104,19 +101,9 @@ function parseItem(item) {
     topics,
     links: [...new Map(links.map((l) => [l.url, l])).values()],
     photos: [],
-    libsynId: tag(item, 'libsyn:item-id') || undefined,
+    libsynId: itemId(item),
     url: tag(item, 'link') || undefined,
   };
-}
-
-async function fetchItems(feed) {
-  const res = await fetch(feed, { headers: { 'user-agent': 'paul-trammell-site episode sync' } });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const xml = await res.text();
-  // Episodes only (Libsyn can list trailers/bonus items with no audio).
-  const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1]).filter((i) => i.includes('<enclosure'));
-  if (items.length === 0) throw new Error('feed has no episodes');
-  return items;
 }
 
 function write(name, data) {
@@ -131,7 +118,7 @@ const counts = {};
 for (const show of SHOWS) {
   const file = `${show.key}.json`;
   try {
-    const items = await fetchItems(show.feed);
+    const items = await fetchFeed(show.feed);
     const episodes = items.map(parseItem); // feeds are newest first
     write(file, { fetchedAt: new Date().toISOString(), total: episodes.length, episodes: episodes.slice(0, LIMIT) });
     console.log(`${show.key}: ${episodes.length} in feed, wrote latest ${Math.min(LIMIT, episodes.length)}`);
@@ -156,5 +143,15 @@ for (const show of SHOWS) {
 
 // Only rewrite the counts when both feeds answered, so a Libsyn hiccup can't zero a stat.
 if (Object.keys(counts).length === SHOWS.length) write('counts.json', counts);
+
+// What this build will contain (from the saved files, so it's right even if a feed was down).
+const version = { builtAt: new Date().toISOString(), shows: {} };
+for (const show of SHOWS) {
+  const file = new URL(`${show.key}.json`, OUT_DIR);
+  if (!existsSync(file)) continue;
+  const saved = JSON.parse(readFileSync(file, 'utf8'));
+  version.shows[show.key] = { latestId: saved.episodes[0]?.libsynId ?? null, total: saved.total ?? 0 };
+}
+writeFileSync(new URL(VERSION_FILE, PUBLIC_DIR), JSON.stringify(version, null, 2) + '\n');
 
 if (failedWithoutFallback) process.exit(1);
