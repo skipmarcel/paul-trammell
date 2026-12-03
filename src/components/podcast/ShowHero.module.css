@@ -107,8 +107,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 10px;
-  padding-top: 28px;
-  border-top: 1px solid #284257;
+  margin-top: 8px;
 }
 
 .support {

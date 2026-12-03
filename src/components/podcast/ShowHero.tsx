@@ -33,6 +33,21 @@ export function ShowHero({ show }: ShowHeroProps) {
                 {show.name}
               </h1>
               <p className={styles.description}>{show.description}</p>
+              <div className={styles.links}>
+                <span className={styles.support}>
+                  {otherSupport.map((l) => (
+                    <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer" className={styles.pillOutline}>
+                      {l.label}
+                    </a>
+                  ))}
+                  {primarySupport && (
+                    <a href={primarySupport.url} target="_blank" rel="noopener noreferrer" className={styles.pillPrimary}>
+                      <HeartIcon size={16} />
+                      {primarySupport.label}
+                    </a>
+                  )}
+                </span>
+              </div>
             </div>
           </div>
 
@@ -49,22 +64,6 @@ export function ShowHero({ show }: ShowHeroProps) {
               <LibsynPlayer id={latest.libsynId} title={latest.title} fallbackUrl={latest.url ?? show.listen[0]?.url} />
             </div>
           )}
-        </div>
-
-        <div className={styles.links}>
-          <span className={styles.support}>
-            {otherSupport.map((l) => (
-              <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer" className={styles.pillOutline}>
-                {l.label}
-              </a>
-            ))}
-            {primarySupport && (
-              <a href={primarySupport.url} target="_blank" rel="noopener noreferrer" className={styles.pillPrimary}>
-                <HeartIcon size={16} />
-                {primarySupport.label}
-              </a>
-            )}
-          </span>
         </div>
       </Container>
     </section>
