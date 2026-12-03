@@ -20,15 +20,20 @@ export function Podcasts() {
             <article key={show.id} className={styles.card}>
               <img src={show.artwork} alt={`${show.name} cover art`} className={styles.art} />
               <div className={styles.body}>
-                <h3 className={styles.name}>{show.name}</h3>
+                <h3 className={styles.name}>
+                  {/* Stretched over the whole card, so the tile opens the show page. */}
+                  <Link to={show.page} className={styles.cardLink}>
+                    {show.name}
+                  </Link>
+                </h3>
                 <p className={styles.desc}>{show.description}</p>
                 <div className={styles.links}>
-                  <Button to={show.links.patreon} variant="outline" size="sm">
+                  <Button to={show.links.patreon} variant="outline" size="sm" className={styles.above}>
                     Support on Patreon
                   </Button>
-                  <Link to={show.page} className={styles.notesLink}>
+                  <span className={styles.notesLink} aria-hidden="true">
                     Episodes &amp; show notes →
-                  </Link>
+                  </span>
                 </div>
               </div>
             </article>
