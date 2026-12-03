@@ -72,6 +72,4 @@ export interface ShowConfig {
   archiveUrl: string;
   /** Button under the episode list, next to the "Listen on" buttons. */
   archiveLabel: string;
-  /** Extra button(s) under the episode list. */
-  footerLinks: LinkItem[];
 }

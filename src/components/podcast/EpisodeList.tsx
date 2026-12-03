@@ -163,11 +163,6 @@ export function EpisodeList({ show }: EpisodeListProps) {
             {show.archiveLabel}
           </Button>
         </div>
-        {show.footerLinks.map((l) => (
-          <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer" className={styles.footerLink}>
-            {l.label} →
-          </a>
-        ))}
       </div>
     </div>
   );

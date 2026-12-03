@@ -1,10 +1,11 @@
 import { useState, type FormEvent } from 'react';
-import { storyLinks } from '@/data/stories';
+import { storyArchive, storySamples } from '@/data/stories';
 import { site } from '@/data/site';
 import { Container } from '@/components/ui/Container';
 import { Eyebrow } from '@/components/ui/SectionHeader';
 import { SmartLink } from '@/components/ui/SmartLink';
-import { BookIcon, MailIcon } from '@/components/ui/icons';
+import { MailIcon } from '@/components/ui/icons';
+import { LibsynPlayer } from '@/components/podcast/LibsynPlayer';
 import styles from './ShortStories.module.css';
 
 export function ShortStories() {
@@ -49,17 +50,24 @@ export function ShortStories() {
 
         <div className={styles.links}>
           <Eyebrow tone="muted">Hear them read aloud</Eyebrow>
-          {storyLinks.map((s) => (
-            <SmartLink key={s.title} to={s.href} className={styles.card}>
-              <span className={`${styles.iconBox} ${s.icon === 'mail' ? styles.iconRed : styles.iconTeal}`}>
-                {s.icon === 'mail' ? <MailIcon size={22} /> : <BookIcon size={22} />}
-              </span>
-              <span className={styles.cardText}>
-                <span className={styles.cardTitle}>{s.title}</span>
-                <span className={styles.cardMeta}>{s.meta}</span>
-              </span>
-            </SmartLink>
+          {storySamples.map((story) => (
+            <article key={story.libsynId} className={styles.sample}>
+              <div className={styles.cardText}>
+                <h3 className={styles.cardTitle}>{story.title}</h3>
+                <span className={styles.cardMeta}>{story.meta}</span>
+              </div>
+              <LibsynPlayer id={story.libsynId} title={`${story.title}, a short story by Paul Trammell`} />
+            </article>
           ))}
+          <SmartLink to={storyArchive.href} className={styles.card}>
+            <span className={`${styles.iconBox} ${styles.iconRed}`}>
+              <MailIcon size={22} />
+            </span>
+            <span className={styles.cardText}>
+              <span className={styles.cardTitle}>{storyArchive.title}</span>
+              <span className={styles.cardMeta}>{storyArchive.meta}</span>
+            </span>
+          </SmartLink>
         </div>
       </Container>
     </section>

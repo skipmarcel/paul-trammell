@@ -326,7 +326,6 @@ export const dreamChasersShow: ShowConfig = {
   filters,
   archiveUrl: 'https://dreamchasersandeccentrics.libsyn.com/site',
   archiveLabel: `Browse all ${roundedCount(feed.total)} episodes on my Libsyn`,
-  footerLinks: [{ label: 'Episode transcripts', url: 'https://www.paultrammell.com/dce-transcripts' }],
   episodes: mergeEpisodes(feed.episodes, curated, filters),
 };
 

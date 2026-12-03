@@ -1,20 +1,22 @@
-export interface StoryLink {
+/** Short stories Paul read on Dream Chasers, embedded as players in the newsletter section. */
+export interface StorySample {
   title: string;
   meta: string;
-  href: string;
-  icon: 'book' | 'mail';
+  /** Libsyn episode id (`libsyn:item-id` in the feed). The player keeps working after the episode leaves the latest 15. */
+  libsynId: string;
 }
 
-export const storyLinks: StoryLink[] = [
-  { title: 'Robot Gardener', meta: 'Science fiction · Dream Chasers Ep. 159', href: '/#podcasts', icon: 'book' },
-  { title: 'Alexa', meta: 'Sci-fi thriller · Dream Chasers Ep. 156', href: '/#podcasts', icon: 'book' },
-  {
-    title: 'Read the archive on Substack',
-    meta: 'Stories, essays, reviews and poems',
-    href: 'https://paultrammell.substack.com/',
-    icon: 'mail',
-  },
+export const storySamples: StorySample[] = [
+  { title: 'Robot Gardener', meta: 'Science fiction · Dream Chasers and Eccentrics', libsynId: '42843785' },
+  { title: 'Alexa', meta: 'Sci-fi thriller · Dream Chasers and Eccentrics', libsynId: '42420960' },
 ];
+
+export const storyArchive = {
+  title: 'Read recent stories on Substack',
+  meta: 'Stories, essays, reviews and poems',
+  // The archive page skips the sign-up screen Substack shows on the front page.
+  href: 'https://paultrammell.substack.com/archive',
+};
 
 export interface TimelineEntry {
   year: string;

@@ -270,7 +270,6 @@ export const offshoreShow: ShowConfig = {
   filters,
   archiveUrl: 'https://offshoresailingandcruising.libsyn.com/',
   archiveLabel: `Browse all ${roundedCount(feed.total)} episodes on my Libsyn`,
-  footerLinks: [],
   episodes: mergeEpisodes(feed.episodes, curated, filters),
   collections: {
     ggr: () =>
