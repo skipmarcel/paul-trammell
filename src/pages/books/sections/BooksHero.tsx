@@ -34,7 +34,6 @@ export function BooksHero() {
           <div className={styles.body}>
             <div className={styles.badges}>
               <span className={styles.badgeNew}>{featuredBook.status}</span>
-              <span className={styles.badge}>{featuredBook.release}</span>
               <span className={styles.badge}>{featuredBook.genre}</span>
             </div>
             <h2 className={styles.bookTitle}>{featuredBook.title}</h2>
@@ -45,7 +44,7 @@ export function BooksHero() {
             </blockquote>
             <div>
               <Button to={featuredBook.url} variant="light">
-                Pre-order on Amazon
+                {featuredBook.cta}
               </Button>
             </div>
           </div>

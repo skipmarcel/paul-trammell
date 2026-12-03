@@ -23,8 +23,8 @@ export const featuredBook = {
   id: 'identity-crisis',
   title: 'Identity Crisis',
   genre: 'A nautical thriller',
-  status: 'Pre-order now',
-  release: 'Releases March 1',
+  status: 'Out now',
+  cta: 'Order now on Amazon',
   cover: asset('/images/books/identity-crisis.jpg'),
   url: 'https://www.amazon.com/dp/B0G1L7JCPJ',
   synopsis:

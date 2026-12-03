@@ -19,7 +19,6 @@ export function Books() {
             <div className={styles.featuredBody}>
               <div className={styles.badges}>
                 <span className={styles.badgeNew}>{featuredBook.status}</span>
-                <span className={styles.badgeGenre}>{featuredBook.release}</span>
                 <span className={styles.badgeGenre}>{featuredBook.genre}</span>
               </div>
               <h3 className={styles.featuredTitle}>{featuredBook.title}</h3>
@@ -30,7 +29,7 @@ export function Books() {
               </blockquote>
               <div className={styles.actions}>
                 <Button to={featuredBook.url} variant="light">
-                  Pre-order on Amazon
+                  {featuredBook.cta}
                 </Button>
                 {/* TODO: link to a sample-chapters page */}
                 <Button to="/#books" variant="outlineOnDark">
