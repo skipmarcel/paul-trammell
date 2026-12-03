@@ -10,7 +10,7 @@ export const offshoreShow: ShowConfig = {
   eyebrow: 'The podcast · 330+ episodes · Weekly',
   description:
     'Interviews with offshore sailors and people in the industry: exciting stories and useful information so we can better enjoy, and better prepare for, our own adventures.',
-  artwork: asset('/images/podcasts/offshore-sailing.svg'),
+  artwork: asset('/images/podcasts/offshore-sailing.jpg'),
   listen: [
     { label: 'Apple Podcasts', url: 'https://podcasts.apple.com/us/podcast/offshore-sailing-and-cruising-with-paul-trammell/id1521702830' },
     { label: 'Spotify', url: 'https://open.spotify.com/show/43BRR4wQvubJgPs9NDwafH' },

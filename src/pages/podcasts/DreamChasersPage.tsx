@@ -58,7 +58,7 @@ export function DreamChasersPage() {
               to="/podcasts/offshore-sailing-and-cruising"
               title="Offshore Sailing and Cruising"
               meta="His sailing interview show"
-              media={asset('/images/podcasts/offshore-sailing.svg')}
+              media={asset('/images/podcasts/offshore-sailing.jpg')}
             />
             <SidebarRow
               to="/windflower"
