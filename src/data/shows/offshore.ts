@@ -253,7 +253,7 @@ const curated: ShowEpisode[] = [
 
 export const offshoreShow: ShowConfig = {
   slug: 'offshore-sailing-and-cruising',
-  name: 'Offshore Sailing and Cruising',
+  name: 'Offshore Sailing and Cruising with Paul Trammell',
   eyebrow: `The podcast · ${roundedCount(feed.total)} episodes · Weekly`,
   description:
     'Interviews with offshore sailors and people in the industry: exciting stories and useful information so we can better enjoy, and better prepare for, our own adventures.',
