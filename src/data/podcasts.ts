@@ -16,7 +16,7 @@ export interface Show {
 export const shows: Show[] = [
   {
     id: 'osc',
-    name: 'Offshore Sailing and Cruising',
+    name: 'Offshore Sailing and Cruising with Paul Trammell',
     shortName: 'Offshore Sailing',
     description:
       'Interviews with offshore sailors and people in the industry. Real stories and useful know-how to help you prepare for your own voyages.',
