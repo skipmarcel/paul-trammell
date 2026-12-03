@@ -329,7 +329,3 @@ export const dreamChasersShow: ShowConfig = {
   episodes: mergeEpisodes(feed.episodes, curated, filters),
 };
 
-export const shortStories = [
-  { title: 'Robot Gardener', meta: 'Ep. 159 · Science fiction' },
-  { title: 'Alexa', meta: 'Ep. 156 · Sci-fi thriller' },
-];

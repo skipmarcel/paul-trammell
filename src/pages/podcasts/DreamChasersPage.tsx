@@ -1,5 +1,6 @@
 import { asset } from '@/lib/asset';
-import { dreamChasersShow, shortStories } from '@/data/shows/dreamChasers';
+import { dreamChasersShow } from '@/data/shows/dreamChasers';
+import { storyArchive, storySamples } from '@/data/stories';
 import { site } from '@/data/site';
 import { Button } from '@/components/ui/Button';
 import { BookIcon } from '@/components/ui/icons';
@@ -25,12 +26,12 @@ export function DreamChasersPage() {
           </SidebarCard>
 
           <SidebarCard eyebrow="Short stories, read by Paul">
-            {shortStories.map((story) => (
+            {storySamples.map((story) => (
               <SidebarRow
                 key={story.title}
-                to={site.substack}
+                to="/#stories"
                 title={story.title}
-                meta={story.meta}
+                meta={story.genre}
                 media={
                   <span className={s.iconTile} aria-hidden="true">
                     <BookIcon size={20} />
@@ -38,8 +39,8 @@ export function DreamChasersPage() {
                 }
               />
             ))}
-            <a href={site.substack} target="_blank" rel="noopener noreferrer" className={s.textLink}>
-              A new story every month on Substack →
+            <a href={storyArchive.href} target="_blank" rel="noopener noreferrer" className={s.textLink}>
+              Read recent stories on Substack →
             </a>
           </SidebarCard>
 

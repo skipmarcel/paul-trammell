@@ -54,7 +54,7 @@ export function ShortStories() {
             <article key={story.libsynId} className={styles.sample}>
               <div className={styles.cardText}>
                 <h3 className={styles.cardTitle}>{story.title}</h3>
-                <span className={styles.cardMeta}>{story.meta}</span>
+                <span className={styles.cardMeta}>{story.genre} · Dream Chasers and Eccentrics</span>
               </div>
               <LibsynPlayer id={story.libsynId} title={`${story.title}, a short story by Paul Trammell`} />
             </article>
