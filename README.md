@@ -43,7 +43,9 @@ src/
     global.css      reset + base element styles
   data/             all copy/content as typed data — edit these, not the components
     site.ts         nav, email, social + store links
-    podcasts.ts     the two shows + latest episodes
+    podcasts.ts     the two shows (home page cards)
+    shows/          show pages: offshore.ts, dreamChasers.ts (show info + episode extras), feed.ts (merges extras
+                    into feed episodes), feed/ (generated from Libsyn by `npm run episodes` — don't edit)
     books.ts        featured book, shelf, "also by"
     stories.ts      short-story links + life-aboard timeline
     windflower.ts   boat specs, refit, ports of call, logbook legs/photos
@@ -68,12 +70,24 @@ Each section is a component with a co-located `*.module.css`.
 Edit the `--font-*` variables in `src/styles/tokens.css` and update the Google Fonts `<link>` in `index.html`.
 Pairings tried in the mockup are listed at the top of `tokens.css`.
 
+## Podcast episodes (automatic)
+
+Each show page lists the **latest 15 episodes** from its Libsyn feed (Paul's limit). Nobody edits episode lists by hand:
+
+- `npm run episodes` (`scripts/fetch-episodes.mjs`) reads both feeds and writes `src/data/shows/feed/*.json`:
+  the latest 15 per show, the episode totals for the home page stats, and Offshore's GGR collection.
+- The deploy workflow runs it before every build **and every hour**, so a new Libsyn episode appears within the
+  hour and the oldest of the 15 drops off. If Libsyn is down, the last saved JSON is used.
+- **Extras** (nicer title/teaser, guest line, photos, curated links, topic tags) are optional and live in the
+  `curated` list in `src/data/shows/offshore.ts` / `dreamChasers.ts`, matched by `libsynId`. Episodes without
+  extras are tagged for the topic buttons by each filter's `match` keywords.
+- **GGR Interviews** (Offshore) also shows older Golden Globe Race interviews, loaded only when that button is
+  picked. Which episodes count is set by the name list at the top of `scripts/fetch-episodes.mjs`.
+- GitHub turns off scheduled workflows after 60 days without a commit; re-enable it in the repo's Actions tab
+  (or push anything) if new episodes stop appearing.
+
 ## Known TODOs
 
-- **GGR archive** (`src/data/shows/ggrArchive.ts`) ships in the main bundle on every page; load it only when the
-  Golden Globe Race topic or a search needs it.
-- **Episodes** on the show pages are hand-entered in `src/data/shows/`. Next step: build them from the Libsyn
-  RSS feeds (Offshore `http://feeds.libsyn.com/283658/rss`, Dream Chasers `http://feeds.libsyn.com/482418/rss`).
 - **The Gold Box** needs a cover image (`public/images/books/`), and the "Also by Paul" titles need Amazon links.
 - **"Read the first five chapters"** needs a destination page.
 - **Logbook photos** were cropped from a screenshot of the old site and are low-res — swap in originals from Paul.

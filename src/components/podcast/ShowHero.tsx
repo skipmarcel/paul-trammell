@@ -39,7 +39,7 @@ export function ShowHero({ show }: ShowHeroProps) {
           {latest && (
             <div className={styles.latest}>
               <div className={styles.latestMeta}>
-                <span className={styles.latestLabel}>Latest · Ep. {latest.number}</span>
+                <span className={styles.latestLabel}>Latest{latest.number > 0 && ` · Ep. ${latest.number}`}</span>
                 {latest.date && <span>{latest.date}</span>}
               </div>
               <p className={styles.latestTitle}>

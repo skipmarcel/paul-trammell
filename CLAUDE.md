@@ -16,6 +16,9 @@ Project notes for Claude Code.
   `<SmartLink to=…>` for links: both use a router `<Link>` for paths starting with `/`, otherwise an `<a>`
   (external `http(s)` links open in a new tab).
 - In-page anchors use `/#section-id`; `ScrollManager` scrolls to the hash after navigation.
+- Podcast episodes come from the Libsyn feeds: `npm run episodes` writes `src/data/shows/feed/*.json` (generated,
+  don't hand-edit). The site shows the latest 15 per show (client rule); per-episode extras go in the `curated`
+  list in `src/data/shows/<show>.ts`, matched by `libsynId`. See README "Podcast episodes".
 - Images are served from `public/images/...`. Reference them with `asset('/images/books/x.jpg')` from
   `@/lib/asset` (never a bare `/images/...` string in JS): the site is deployed under `/paul-trammell/` on GitHub Pages.
 - Accessibility: real `<button>`/`<a>` elements, `aria-label` on icon-only buttons, alt text on content

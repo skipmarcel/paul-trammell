@@ -22,7 +22,7 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
     <article className={styles.card} aria-labelledby={`${panelId}-title`}>
       <div className={styles.body}>
         <div className={styles.meta}>
-          <span className={styles.number}>Ep. {ep.number}</span>
+          {ep.number > 0 && <span className={styles.number}>Ep. {ep.number}</span>}
           {ep.date && <span>{ep.date}</span>}
           <span className={styles.tags}>{ep.tags.map((t) => tagLabels[t] ?? t).join(' · ')}</span>
         </div>

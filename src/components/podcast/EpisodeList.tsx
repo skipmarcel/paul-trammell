@@ -1,6 +1,6 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import type { ShowConfig } from '@/data/shows/types';
+import type { ShowConfig, ShowEpisode } from '@/data/shows/types';
 import { SegmentedControl } from '@/components/ui/SegmentedControl';
 import { Button } from '@/components/ui/Button';
 import { Eyebrow } from '@/components/ui/SectionHeader';
@@ -13,7 +13,8 @@ interface EpisodeListProps {
 
 /**
  * Searchable, filterable list of episodes with expandable show notes.
- * "All topics" shows the recent episodes; a topic filter or search also reaches into the archive.
+ * Shows the latest episodes from the feed; a topic with a collection (Offshore's GGR Interviews)
+ * also loads that collection the first time it's selected.
  * The topic is kept in the URL (?topic=ggr) so a filtered list can be linked to directly.
  */
 export function EpisodeList({ show }: EpisodeListProps) {
@@ -33,18 +34,37 @@ export function EpisodeList({ show }: EpisodeListProps) {
     navigate({ search: search ? `?${search}` : '', hash: location.hash }, { replace: true, preventScrollReset: true });
   };
 
+  // Load a topic's extra collection the first time that topic is shown.
+  const [collections, setCollections] = useState<Record<string, ShowEpisode[]>>({});
+  const [failed, setFailed] = useState<string | null>(null);
+  const loadCollection = show.collections?.[topic];
+  useEffect(() => {
+    if (!loadCollection || collections[topic]) return;
+    let cancelled = false;
+    setFailed(null);
+    loadCollection()
+      .then((eps) => !cancelled && setCollections((c) => ({ ...c, [topic]: eps })))
+      .catch(() => !cancelled && setFailed(topic));
+    return () => {
+      cancelled = true;
+    };
+  }, [topic, loadCollection, collections]);
+  const collection = collections[topic];
+  const loading = Boolean(loadCollection) && !collection && failed !== topic;
+
   const tagLabels = useMemo(() => Object.fromEntries(show.filters.map((f) => [f.id, f.label])), [show.filters]);
 
   const q = query.trim().toLowerCase();
   const visible = useMemo(() => {
-    const pool = topic === 'all' && !q ? show.episodes : [...show.episodes, ...(show.archive ?? [])];
-    return pool.filter((ep) => {
+    const recentIds = new Set(show.episodes.map((ep) => ep.libsynId));
+    const extra = (collection ?? []).filter((ep) => !recentIds.has(ep.libsynId));
+    return [...show.episodes, ...extra].filter((ep) => {
       if (topic !== 'all' && !ep.tags.includes(topic)) return false;
       if (!q) return true;
       const haystack = [ep.title, ep.guest, ep.subtitle, ep.notes, ...ep.topics].join(' ').toLowerCase();
       return haystack.includes(q);
     });
-  }, [show.episodes, show.archive, topic, q]);
+  }, [show.episodes, collection, topic, q]);
 
   const filter = show.filters.find((f) => f.id === topic);
   const heading = q
@@ -118,6 +138,17 @@ export function EpisodeList({ show }: EpisodeListProps) {
             fallbackUrl={show.archiveUrl}
           />
         ))
+      )}
+
+      {loading && (
+        <p className={styles.empty} role="status">
+          Loading more {filter?.label ?? ''} episodes…
+        </p>
+      )}
+      {failed === topic && (
+        <p className={styles.empty} role="status">
+          Couldn’t load the rest of these episodes. Check your connection and try again.
+        </p>
       )}
 
       <div className={styles.more}>

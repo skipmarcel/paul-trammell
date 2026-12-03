@@ -4,13 +4,16 @@ import { Button } from '@/components/ui/Button';
 import { Eyebrow } from '@/components/ui/SectionHeader';
 import { HeadphonesIcon } from '@/components/ui/icons';
 import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
+import { roundedCount } from '@/data/shows/feed';
+import counts from '@/data/shows/feed/counts.json';
 import styles from './Hero.module.css';
 
 const HERO_ALT = 'Photos of Paul Trammell and life aboard Windflower, fading one into the next';
 
 const stats = [
-  { value: '330+', label: 'Offshore Sailing episodes' },
-  { value: '160+', label: 'Dream Chasers episodes' },
+  // Episode counts come from the Libsyn feeds (scripts/fetch-episodes.mjs).
+  { value: roundedCount(counts.offshore), label: 'Offshore Sailing episodes' },
+  { value: roundedCount(counts.dreamChasers), label: 'Dream Chasers episodes' },
   { value: '12+', label: 'Books published' },
 ];
 

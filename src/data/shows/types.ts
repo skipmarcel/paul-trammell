@@ -39,6 +39,16 @@ export interface ShowEpisode {
   url?: string;
 }
 
+/** A topic button on a show page. */
+export interface TopicFilter {
+  id: string;
+  label: string;
+  /** Replaces the default "<label> episodes" list title when selected. */
+  heading?: string;
+  /** Auto-tags feed episodes whose title, teaser or topics match (hand-written tags win). */
+  match?: RegExp;
+}
+
 export interface ShowConfig {
   slug: string;
   name: string;
@@ -50,12 +60,14 @@ export interface ShowConfig {
   listen: LinkItem[];
   /** Support links in the hero (Patreon, PayPal…). The last renders as the red primary. */
   support: LinkItem[];
-  /** Topic buttons. `heading` replaces the default "<label> episodes" list title when selected. */
-  filters: { id: string; label: string; heading?: string }[];
-  /** Most recent episodes, shown under "All topics". */
+  filters: TopicFilter[];
+  /** The latest episodes from the Libsyn feed (15, Paul's limit), shown under "All topics". */
   episodes: ShowEpisode[];
-  /** Older episodes: only shown when a topic filter or search matches them. */
-  archive?: ShowEpisode[];
+  /**
+   * Extra collections beyond the latest 15, keyed by topic id (Offshore: `ggr` → every GGR interview).
+   * Only that topic button shows them, and they're loaded on demand so they don't weigh down every page.
+   */
+  collections?: Record<string, () => Promise<ShowEpisode[]>>;
   /** Link for "search every episode" / empty-search state. */
   archiveUrl: string;
   archiveLabel: string;

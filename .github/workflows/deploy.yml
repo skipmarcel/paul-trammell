@@ -1,10 +1,13 @@
-# Builds the site and publishes it to GitHub Pages on every push to main.
+# Builds the site and publishes it to GitHub Pages on every push to main, and every hour so new
+# Libsyn episodes appear (the latest 15 per show) without anyone pushing.
 # Live at https://skipmarcel.github.io/paul-trammell/
 name: Deploy to GitHub Pages
 
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 * * * *' # hourly, off the top of the hour when GitHub's scheduler is busiest
   workflow_dispatch:
 
 permissions:
@@ -26,6 +29,8 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
+      # Pull the latest episodes from both Libsyn feeds. Keeps the committed copy if Libsyn is down.
+      - run: npm run episodes
       - run: npm run build
         env:
           BASE_PATH: /paul-trammell/

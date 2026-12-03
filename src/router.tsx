@@ -3,21 +3,29 @@ import { Layout } from '@/components/layout/Layout';
 import { HomePage } from '@/pages/home/HomePage';
 import { WindflowerPage } from '@/pages/windflower/WindflowerPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
-import { OffshorePage } from '@/pages/podcasts/OffshorePage';
-import { DreamChasersPage } from '@/pages/podcasts/DreamChasersPage';
 
-export const router = createBrowserRouter([
+export const router = createBrowserRouter(
+  [
+    {
+      element: <Layout />,
+      children: [
+        { path: '/', element: <HomePage /> },
+        { path: '/windflower', element: <WindflowerPage /> },
+        // The podcast pages (and their episode data) load only when visited.
+        {
+          path: '/podcasts/offshore-sailing-and-cruising',
+          lazy: () => import('@/pages/podcasts/OffshorePage').then((m) => ({ Component: m.OffshorePage })),
+        },
+        {
+          path: '/podcasts/dream-chasers-and-eccentrics',
+          lazy: () => import('@/pages/podcasts/DreamChasersPage').then((m) => ({ Component: m.DreamChasersPage })),
+        },
+        { path: '*', element: <NotFoundPage /> },
+      ],
+    },
+  ],
   {
-    element: <Layout />,
-    children: [
-      { path: '/', element: <HomePage /> },
-      { path: '/windflower', element: <WindflowerPage /> },
-      { path: '/podcasts/offshore-sailing-and-cruising', element: <OffshorePage /> },
-      { path: '/podcasts/dream-chasers-and-eccentrics', element: <DreamChasersPage /> },
-      { path: '*', element: <NotFoundPage /> },
-    ],
+    // Matches Vite's `base` so routes work under a subfolder on GitHub Pages.
+    basename: import.meta.env.BASE_URL,
   },
-], {
-  // Matches Vite's `base` so routes work under a subfolder on GitHub Pages.
-  basename: import.meta.env.BASE_URL,
-});
+);
