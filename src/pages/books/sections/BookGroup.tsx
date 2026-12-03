@@ -1,0 +1,65 @@
+import type { Book } from '@/data/books';
+import { site } from '@/data/site';
+import { Container } from '@/components/ui/Container';
+import { Button } from '@/components/ui/Button';
+import { SectionHeader } from '@/components/ui/SectionHeader';
+import styles from './BookGroup.module.css';
+
+interface BookGroupProps {
+  id: string;
+  eyebrow: string;
+  title: string;
+  books: Book[];
+  tone: 'paper' | 'white';
+}
+
+export function BookGroup({ id, eyebrow, title, books, tone }: BookGroupProps) {
+  return (
+    <section id={id} className={[styles.section, styles[tone]].join(' ')}>
+      <Container className={styles.stack}>
+        <SectionHeader eyebrow={eyebrow} title={title} />
+        <ul className={styles.list}>
+          {books.map((book) => (
+            <li key={book.id} id={book.id} className={styles.book}>
+              <img
+                src={book.cover}
+                alt={`${book.title} cover`}
+                className={styles.cover}
+                loading="lazy"
+                width={600}
+                height={900}
+              />
+              <div className={styles.body}>
+                <h3 className={styles.title}>{book.title}</h3>
+                {book.subtitle && <p className={styles.subtitle}>{book.subtitle}</p>}
+                {book.byline && <p className={styles.byline}>{book.byline}</p>}
+                {book.blurb && <p className={styles.blurb}>{book.blurb}</p>}
+                {book.praise && (
+                  <blockquote className={styles.praise}>
+                    <p>“{book.praise.text}”</p>
+                    <footer className={styles.praiseAuthor}>— {book.praise.author}</footer>
+                  </blockquote>
+                )}
+                {book.note && (
+                  <p className={styles.note}>
+                    {book.note} <a href={`mailto:${site.email}`}>{site.email}</a>
+                  </p>
+                )}
+                <div className={styles.actions}>
+                  <Button to={book.url} variant="dark" size="sm">
+                    Buy on Amazon
+                  </Button>
+                  {book.audiobook && (
+                    <Button to={book.audiobook} variant="outline" size="sm">
+                      Get the audiobook
+                    </Button>
+                  )}
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </Container>
+    </section>
+  );
+}

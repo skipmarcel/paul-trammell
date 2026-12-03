@@ -1,0 +1,38 @@
+.section {
+  background: var(--color-navy);
+  color: var(--color-on-navy);
+  padding-block: 80px;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 640px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-bold);
+  font-size: var(--text-h2);
+  line-height: 1.05;
+}
+
+.body {
+  font-size: 17px;
+  color: var(--color-on-navy-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}

@@ -22,7 +22,7 @@ export interface NavItem {
 export const mainNav: NavItem[] = [
   { label: 'Offshore Sailing', to: '/podcasts/offshore-sailing-and-cruising' },
   { label: 'Dream Chasers', to: '/podcasts/dream-chasers-and-eccentrics' },
-  { label: 'Books', to: '/#books' },
+  { label: 'Books', to: '/books' },
   { label: 'Short Stories', to: '/#stories' },
   { label: 'Windflower', to: '/windflower' },
   { label: 'Bahamas Fish & Coral', to: '/fish-and-coral-of-the-bahamas' },

@@ -38,7 +38,7 @@ export function Hero() {
               <HeadphonesIcon />
               Listen to the shows
             </Button>
-            <Button to="/#books" variant="outlineOnDark">
+            <Button to="/books" variant="outlineOnDark">
               Browse the books
             </Button>
           </div>

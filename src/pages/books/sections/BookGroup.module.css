@@ -1,0 +1,128 @@
+.section {
+  padding-block: var(--section-y);
+  scroll-margin-top: 80px;
+}
+
+.paper {
+  background: var(--color-paper);
+}
+
+.white {
+  background: var(--color-surface);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 56px 48px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.book {
+  display: grid;
+  grid-template-columns: minmax(0, 180px) minmax(0, 1fr);
+  align-items: start;
+  gap: 28px;
+  scroll-margin-top: 100px;
+}
+
+.cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: var(--shadow-book);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-bold);
+  font-size: var(--text-h3);
+  line-height: 1.1;
+}
+
+.subtitle {
+  font-size: var(--text-body);
+  color: var(--color-ink-muted);
+}
+
+.byline {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-teal-dark);
+}
+
+.blurb {
+  font-size: 15px;
+  color: var(--color-ink-muted);
+}
+
+.praise {
+  margin: 4px 0 0;
+  padding-left: 16px;
+  border-left: 3px solid var(--color-teal);
+  font-size: 15px;
+  font-style: italic;
+  color: var(--color-ink);
+}
+
+.praiseAuthor {
+  margin-top: 4px;
+  font-style: normal;
+  font-size: var(--text-small);
+  color: var(--color-ink-soft);
+}
+
+.note {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--color-teal-tint);
+  font-size: var(--text-small);
+  color: var(--color-ink);
+}
+
+.note a {
+  font-weight: 600;
+  color: var(--color-teal-dark);
+  overflow-wrap: anywhere;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+  }
+}
+
+@media (max-width: 640px) {
+  .book {
+    grid-template-columns: minmax(0, 120px) minmax(0, 1fr);
+    gap: 18px;
+  }
+}

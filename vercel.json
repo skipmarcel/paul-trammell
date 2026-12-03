@@ -8,20 +8,19 @@
     { "source": "/offshoresailingandcruising", "destination": "/podcasts/offshore-sailing-and-cruising", "permanent": true },
     { "source": "/dream-chasers-and-eccentrics", "destination": "/podcasts/dream-chasers-and-eccentrics", "permanent": true },
     { "source": "/ggr-interviews", "destination": "/podcasts/offshore-sailing-and-cruising?topic=ggr", "permanent": true },
-    { "source": "/books", "destination": "/#books", "permanent": true },
     { "source": "/contact", "destination": "/#contact", "permanent": true },
 
     { "source": "/paul-trammell", "destination": "/", "permanent": false },
     { "source": "/newsletter", "destination": "/#stories", "permanent": false },
     { "source": "/interviews", "destination": "/#podcasts", "permanent": false },
     { "source": "/dce-transcripts", "destination": "/podcasts/dream-chasers-and-eccentrics", "permanent": false },
-    { "source": "/alcoholics-not-anonymous", "destination": "/#stories", "permanent": false },
-    { "source": "/becoming-a-sailor", "destination": "/#stories", "permanent": false },
-    { "source": "/chasing-the-nomadic-dream", "destination": "/#stories", "permanent": false },
-    { "source": "/dead-flowers-on-wednesday", "destination": "/#stories", "permanent": false },
-    { "source": "/sailing-to-newfoundland", "destination": "/windflower", "permanent": false },
-    { "source": "/journey-to-the-ragged-islands", "destination": "/windflower", "permanent": false },
-    { "source": "/untiltheyburyme", "destination": "/#books", "permanent": false }
+    { "source": "/alcoholics-not-anonymous", "destination": "/books#alcoholics-not-anonymous", "permanent": false },
+    { "source": "/becoming-a-sailor", "destination": "/books#becoming-a-sailor", "permanent": false },
+    { "source": "/chasing-the-nomadic-dream", "destination": "/books#chasing-the-nomadic-dream", "permanent": false },
+    { "source": "/dead-flowers-on-wednesday", "destination": "/books#dead-flowers-on-wednesday", "permanent": false },
+    { "source": "/sailing-to-newfoundland", "destination": "/books#sailing-to-newfoundland", "permanent": false },
+    { "source": "/journey-to-the-ragged-islands", "destination": "/books#journey-to-the-ragged-islands", "permanent": false },
+    { "source": "/untiltheyburyme", "destination": "/books#until-they-bury-me", "permanent": false }
   ],
   "rewrites": [{ "source": "/((?!api/).*)", "destination": "/index.html" }]
 }

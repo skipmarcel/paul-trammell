@@ -1,9 +1,11 @@
-import { alsoBy, featuredBook, shelf } from '@/data/books';
-import { site } from '@/data/site';
+import { Link } from 'react-router-dom';
+import { books, featuredBook, homeShelfIds } from '@/data/books';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import styles from './Books.module.css';
+
+const shelf = homeShelfIds.map((id) => books.find((b) => b.id === id)!).filter(Boolean);
 
 export function Books() {
   return (
@@ -11,64 +13,54 @@ export function Books() {
       <Container className={styles.stack}>
         <SectionHeader eyebrow="02 — The books" title="Thrillers, voyages, and true stories." />
 
-        <article className={styles.featured}>
-          <img src={featuredBook.cover} alt={`${featuredBook.title} book cover`} className={styles.featuredCover} />
-          <div className={styles.featuredBody}>
-            <div className={styles.badges}>
-              <span className={styles.badgeNew}>New release</span>
-              <span className={styles.badgeGenre}>{featuredBook.genre}</span>
+        <div className={styles.card}>
+          <article className={styles.featured}>
+            <img src={featuredBook.cover} alt={`${featuredBook.title} book cover`} className={styles.featuredCover} />
+            <div className={styles.featuredBody}>
+              <div className={styles.badges}>
+                <span className={styles.badgeNew}>{featuredBook.status}</span>
+                <span className={styles.badgeGenre}>{featuredBook.release}</span>
+                <span className={styles.badgeGenre}>{featuredBook.genre}</span>
+              </div>
+              <h3 className={styles.featuredTitle}>{featuredBook.title}</h3>
+              <p className={styles.synopsis}>{featuredBook.synopsis}</p>
+              <blockquote className={styles.quote}>
+                <p>“{featuredBook.quote.text}”</p>
+                <footer className={styles.quoteAuthor}>— {featuredBook.quote.author}</footer>
+              </blockquote>
+              <div className={styles.actions}>
+                <Button to={featuredBook.url} variant="light">
+                  Pre-order on Amazon
+                </Button>
+                {/* TODO: link to a sample-chapters page */}
+                <Button to="/#books" variant="outlineOnDark">
+                  Read the first five chapters free
+                </Button>
+              </div>
             </div>
-            <h3 className={styles.featuredTitle}>{featuredBook.title}</h3>
-            <p className={styles.synopsis}>{featuredBook.synopsis}</p>
-            <blockquote className={styles.quote}>
-              <p>“{featuredBook.quote.text}”</p>
-              <footer className={styles.quoteAuthor}>— {featuredBook.quote.author}</footer>
-            </blockquote>
-            <div className={styles.actions}>
-              <Button to={featuredBook.url} variant="light">
-                Buy on Amazon
-              </Button>
-              {/* TODO: link to a sample-chapters page */}
-              <Button to="/#books" variant="outlineOnDark">
-                Read the first five chapters free
+          </article>
+
+          <div className={styles.shelfBlock}>
+            <div className={styles.shelfHeader}>
+              <h3 className={styles.shelfTitle}>More from the shelf</h3>
+              <Button to="/books" variant="primary">
+                All books →
               </Button>
             </div>
-          </div>
-        </article>
 
-        <div className={styles.shelfBlock}>
-          <div className={styles.shelfHeader}>
-            <h3 className={styles.shelfTitle}>More from the shelf</h3>
-            <a href={site.amazonAuthor} target="_blank" rel="noopener noreferrer" className={styles.allLink}>
-              All books on Amazon →
-            </a>
-          </div>
-
-          <ul className={styles.shelf}>
-            {shelf.map((book) => (
-              <li key={book.title}>
-                <a href={book.url} target="_blank" rel="noopener noreferrer" className={styles.book}>
-                  {book.cover ? (
+            <ul className={styles.shelf}>
+              {shelf.map((book) => (
+                <li key={book.id}>
+                  <Link to={`/books#${book.id}`} className={styles.book}>
                     <img src={book.cover} alt={`${book.title} cover`} className={styles.cover} />
-                  ) : (
-                    <div className={styles.coverPlaceholder}>[Cover: {book.title}]</div>
-                  )}
-                  <div>
-                    <p className={styles.bookTitle}>{book.title}</p>
-                    <p className={styles.bookSub}>{book.subtitle}</p>
-                  </div>
-                </a>
-              </li>
-            ))}
-          </ul>
-
-          <div className={styles.alsoBy}>
-            <span className={styles.alsoLabel}>Also by Paul:</span>
-            {alsoBy.map((title) => (
-              <span key={title} className={styles.chip}>
-                {title}
-              </span>
-            ))}
+                    <div>
+                      <p className={styles.bookTitle}>{book.title}</p>
+                      <p className={styles.bookSub}>{book.byline ?? book.subtitle}</p>
+                    </div>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </Container>

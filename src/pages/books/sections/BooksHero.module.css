@@ -1,0 +1,137 @@
+.hero {
+  background: var(--color-navy);
+  color: var(--color-on-navy);
+  padding-block: 64px var(--section-y);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-bold);
+  font-size: clamp(64px, 10vw, 140px);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+}
+
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.jumpLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1px solid var(--color-navy-border);
+  border-radius: var(--radius-pill);
+  color: var(--color-on-navy);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.jumpLink:hover {
+  border-color: var(--color-teal);
+  color: var(--color-teal);
+}
+
+.featured {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+  align-items: center;
+  gap: 56px;
+  padding-top: 56px;
+  border-top: 1px solid var(--color-navy-line);
+  scroll-margin-top: 80px;
+}
+
+.cover {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: var(--shadow-book-lg);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: var(--text-label);
+}
+
+.badgeNew {
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-red);
+  font-weight: 600;
+}
+
+.badge {
+  padding: 5px 12px;
+  border: 1px solid var(--color-navy-border);
+  border-radius: var(--radius-pill);
+  color: var(--color-on-navy-muted);
+}
+
+.bookTitle {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-bold);
+  font-size: var(--text-display);
+  line-height: 1;
+}
+
+.synopsis {
+  max-width: 580px;
+  font-size: var(--text-lead);
+  color: var(--color-on-navy-muted);
+}
+
+.quote {
+  max-width: 580px;
+  margin: 0;
+  padding-left: 20px;
+  border-left: 3px solid var(--color-teal);
+  font-family: var(--font-heading);
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.quoteAuthor {
+  margin-top: 8px;
+  font-family: var(--font-body);
+  font-size: var(--text-small);
+  color: var(--color-on-navy-soft);
+}
+
+@media (max-width: 900px) {
+  .featured {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .cover {
+    max-width: 300px;
+  }
+}
