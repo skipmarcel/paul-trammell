@@ -44,6 +44,31 @@ export const featuredBook = {
   synopsis:
     'Jake, a solo sailor with a history of bad relationships, breaks his own rule and takes a hitchhiker aboard. Then Jake goes overboard, and Sonia has to learn to sail the boat herself.',
   quote: { text: 'A well told suspenseful tale of sailing, love and madness.', author: 'Webb Chiles' },
+  /** Full reviews, in the scroll box on the Books page. The home page shows only `quote`. */
+  praise: [
+    {
+      text: [
+        'Identity Crisis is a well told suspenseful tale of sailing, love and madness, with an unexpected ending that will cause readers to contemplate how dreams sometimes go astray.',
+      ],
+      author: 'Webb Chiles',
+      credit: 'author of Open Boat Across the Pacific',
+    },
+    {
+      text: [
+        'Identity Crisis takes the reader on a voyage into the life of the solo sailor, before embarking on a dark oceanic thrill-ride of backstabbing, lies, and men (and women) overboard. Paul Trammell’s expertise as both a sailor and a wordsmith make for a thriller of quite exceptional quality.',
+      ],
+      author: 'James Goodhand',
+      credit: 'author of The Day Tripper and Reports of his Death have been Greatly Exaggerated',
+    },
+    {
+      text: [
+        'Identity Crisis is a fast-paced and exciting nautical tale boasting a pair of fascinating but unreliable narrators, and a cast of colorful secondary characters. The protagonist, Jake, is a dyed-in-the-wool solo sailor with a history of bad relationships, who breaks long-standing habit and agrees to taking a sailing hitchhiker onboard. The hitchhiker, Sonia, happens to be blond and beautiful. Jake’s infatuation with Sonia leads him to overlook some troubling signs in his new female companion. When Jake is lost overboard, Sonia does everything wrong in her attempts to rescue him. Soon enough they are separated—Jake clinging to a floating seat cushion, Sonia trying to figure out how to sail a boat.',
+        'The balance of the novel is the tale of survival against daunting odds, Sonia’s deepening psychosis, and a series chance meetings, both real and hallucinatory, with other seafarers that leads the pair to a chance reunion in the Atlantic Ocean. The plot, already a white-knuckler, escalates from there, while existential character flaws in both main characters led them to separate but fitting conclusions. In his novel Identity Crisis, Trammell has fashioned a fast-paced nautical thriller destined to keep readers on the edge of their seats, and up all night.',
+      ],
+      author: 'Peter Gooch',
+      credit: 'author of Seren and Lips',
+    },
+  ],
 };
 
 export const bookCategories: { id: BookCategory; eyebrow: string; title: string }[] = [

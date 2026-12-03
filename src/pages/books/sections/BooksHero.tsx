@@ -39,10 +39,23 @@ export function BooksHero() {
             </div>
             <h2 className={styles.bookTitle}>{featuredBook.title}</h2>
             <p className={styles.synopsis}>{featuredBook.synopsis}</p>
-            <blockquote className={styles.quote}>
-              <p>“{featuredBook.quote.text}”</p>
-              <footer className={styles.quoteAuthor}>— {featuredBook.quote.author}</footer>
-            </blockquote>
+            {/* Scrollable, so tabIndex lets keyboard users scroll it too. */}
+            <section className={styles.praise} tabIndex={0} aria-label={`Reviews of ${featuredBook.title}`}>
+              {featuredBook.praise.map((review) => (
+                <blockquote key={review.author} className={styles.review}>
+                  {review.text.map((para, i) => (
+                    <p key={i}>
+                      {i === 0 && '“'}
+                      {para}
+                      {i === review.text.length - 1 && '”'}
+                    </p>
+                  ))}
+                  <footer className={styles.reviewAuthor}>
+                    — <strong>{review.author}</strong>, {review.credit}
+                  </footer>
+                </blockquote>
+              ))}
+            </section>
             <div className={styles.actions}>
               <Button to={featuredBook.url} variant="light">
                 {featuredBook.cta}
