@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { books, featuredBook, homeShelfIds } from '@/data/books';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
+import { DownloadIcon } from '@/components/ui/icons';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import styles from './Books.module.css';
 
@@ -31,9 +32,9 @@ export function Books() {
                 <Button to={featuredBook.url} variant="light">
                   {featuredBook.cta}
                 </Button>
-                {/* TODO: link to a sample-chapters page */}
-                <Button to="/#books" variant="outlineOnDark">
-                  Read the first five chapters free
+                <Button to={featuredBook.sample.file} variant="outlineOnDark" download>
+                  <DownloadIcon aria-hidden="true" />
+                  {featuredBook.sample.label} (PDF)
                 </Button>
               </div>
             </div>
@@ -57,6 +58,12 @@ export function Books() {
                       <p className={styles.bookSub}>{book.byline ?? book.subtitle}</p>
                     </div>
                   </Link>
+                  {book.sample && (
+                    <a href={book.sample.file} download className={styles.sample}>
+                      <DownloadIcon size={16} aria-hidden="true" />
+                      {book.sample.shortLabel} (PDF)
+                    </a>
+                  )}
                 </li>
               ))}
             </ul>

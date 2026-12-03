@@ -12,13 +12,15 @@ interface ButtonProps {
   size?: Size;
   children: ReactNode;
   className?: string;
+  /** Download the file at `to` instead of navigating. */
+  download?: boolean;
 }
 
 /** A link styled as a pill button. */
-export function Button({ to, variant = 'primary', size = 'md', children, className }: ButtonProps) {
+export function Button({ to, variant = 'primary', size = 'md', children, className, download }: ButtonProps) {
   const cls = [styles.button, styles[variant], styles[size], className].filter(Boolean).join(' ');
   return (
-    <SmartLink to={to} className={cls}>
+    <SmartLink to={to} className={cls} download={download}>
       {children}
     </SmartLink>
   );

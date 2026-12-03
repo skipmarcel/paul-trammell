@@ -1,6 +1,7 @@
 import { bookCategories, featuredBook } from '@/data/books';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
+import { DownloadIcon } from '@/components/ui/icons';
 import { Eyebrow } from '@/components/ui/SectionHeader';
 import styles from './BooksHero.module.css';
 
@@ -42,9 +43,13 @@ export function BooksHero() {
               <p>“{featuredBook.quote.text}”</p>
               <footer className={styles.quoteAuthor}>— {featuredBook.quote.author}</footer>
             </blockquote>
-            <div>
+            <div className={styles.actions}>
               <Button to={featuredBook.url} variant="light">
                 {featuredBook.cta}
+              </Button>
+              <Button to={featuredBook.sample.file} variant="outlineOnDark" download>
+                <DownloadIcon aria-hidden="true" />
+                {featuredBook.sample.label} (PDF)
               </Button>
             </div>
           </div>

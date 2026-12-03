@@ -1,5 +1,13 @@
 import { asset } from '@/lib/asset';
 
+/** Free sample chapters, a PDF in public/downloads/ (built by scripts/sample-chapters/build.py). */
+export interface BookSample {
+  label: string;
+  /** Fits under a cover on the home-page shelf. */
+  shortLabel: string;
+  file: string;
+}
+
 export type BookCategory = 'novels' | 'sailing' | 'sobriety';
 
 export interface Book {
@@ -14,6 +22,7 @@ export interface Book {
   /** Amazon page. */
   url: string;
   audiobook?: string;
+  sample?: BookSample;
   blurb?: string;
   praise?: { text: string; author: string };
   note?: string;
@@ -25,6 +34,11 @@ export const featuredBook = {
   genre: 'A nautical thriller',
   status: 'Out now',
   cta: 'Order now on Amazon',
+  sample: {
+    label: 'Read the first five chapters free',
+    shortLabel: 'First five chapters free',
+    file: asset('/downloads/identity-crisis-first-five-chapters.pdf'),
+  } satisfies BookSample,
   cover: asset('/images/books/identity-crisis.jpg'),
   url: 'https://www.amazon.com/dp/B0G1L7JCPJ',
   synopsis:
@@ -48,6 +62,11 @@ export const books: Book[] = [
     cover: asset('/images/books/until-they-bury-me.jpg'),
     url: 'https://www.amazon.com/dp/B0CD13KQDZ',
     audiobook: 'https://www.audible.com/pd/B0CD13P7K4',
+    sample: {
+      label: 'Read the first four chapters free',
+      shortLabel: 'First four chapters free',
+      file: asset('/downloads/until-they-bury-me-first-four-chapters.pdf'),
+    },
   },
   {
     id: 'the-gold-box',

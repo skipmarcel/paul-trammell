@@ -5,11 +5,20 @@ interface SmartLinkProps {
   to: string;
   className?: string;
   children: ReactNode;
+  /** A file to download (e.g. a PDF from asset()): always a plain <a download>, never a router link. */
+  download?: boolean;
   'aria-label'?: string;
 }
 
 /** Router <Link> for internal paths ("/..."), a plain <a> for everything else. */
-export function SmartLink({ to, className, children, ...rest }: SmartLinkProps) {
+export function SmartLink({ to, className, children, download, ...rest }: SmartLinkProps) {
+  if (download) {
+    return (
+      <a href={to} className={className} download {...rest}>
+        {children}
+      </a>
+    );
+  }
   if (to.startsWith('/')) {
     return (
       <Link to={to} className={className} {...rest}>

@@ -68,6 +68,12 @@ export const HeadphonesIcon = (p: IconProps) => (
   </Stroke>
 );
 
+export const DownloadIcon = (p: IconProps) => (
+  <Stroke {...p}>
+    <path d="M12 3v12M7 10l5 5 5-5M5 21h14" />
+  </Stroke>
+);
+
 export const BookIcon = (p: IconProps) => (
   <Stroke {...p}>
     <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z" />

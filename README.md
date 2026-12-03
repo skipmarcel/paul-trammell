@@ -38,6 +38,8 @@ public/
     podcasts/       show artwork
     windflower/     logbook photos, Fowl Cay hero, traced sail plan (sailplan.svg)
     fish-coral/     Bahamas reef photos (<name>.jpg 1600px for the viewer, <name>-sm.jpg 720px for the grid)
+  downloads/        free sample-chapter PDFs (Identity Crisis, Until They Bury Me); rebuild with
+                    `python3 scripts/sample-chapters/build.py` (text saved from the old Wix home page)
 src/
   main.tsx          app entry
   router.tsx        routes
@@ -95,7 +97,6 @@ Each show page lists the **latest 15 episodes** from its Libsyn feed (Paul's lim
 
 ## Known TODOs
 
-- **"Read the first five chapters"** needs a destination page.
 - **Logbook photos** were cropped from a screenshot of the old site and are low-res — swap in originals from Paul.
 - **Boat year**: Sailboatdata lists the Cartwright 40 as first built in 1975; confirm 1972 with Paul.
 - **Moving to Vercel + paultrammell.com**: follow `docs/DEPLOY-VERCEL.md`. The old bio and transcript pages have no new

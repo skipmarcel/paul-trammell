@@ -193,3 +193,20 @@
     gap: 24px 16px;
   }
 }
+
+/* Free sample-chapters PDF under a shelf book. */
+.sample {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--color-teal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sample:hover {
+  color: #fff;
+}

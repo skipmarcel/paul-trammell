@@ -2,6 +2,7 @@ import type { Book } from '@/data/books';
 import { site } from '@/data/site';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
+import { DownloadIcon } from '@/components/ui/icons';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import styles from './BookGroup.module.css';
 
@@ -49,6 +50,12 @@ export function BookGroup({ id, eyebrow, title, books, tone }: BookGroupProps) {
                   <Button to={book.url} variant="dark" size="sm">
                     Buy on Amazon
                   </Button>
+                  {book.sample && (
+                    <Button to={book.sample.file} variant="outline" size="sm" download>
+                      <DownloadIcon size={16} aria-hidden="true" />
+                      {book.sample.label} (PDF)
+                    </Button>
+                  )}
                   {book.audiobook && (
                     <Button to={book.audiobook} variant="outline" size="sm">
                       Get the audiobook
