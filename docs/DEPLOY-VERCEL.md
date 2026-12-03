@@ -61,7 +61,8 @@ it waits for the next hour. Vercel doesn't pause cron jobs for inactivity, so th
 | /dce-transcripts | Dream Chasers page | **transcripts not carried over**; the "Episode transcripts" button on the Dream Chasers page also points here |
 | /alcoholics-not-anonymous, /becoming-a-sailor, /chasing-the-nomadic-dream, /dead-flowers-on-wednesday | home page, Short Stories | **story pages not carried over** |
 | /sailing-to-newfoundland, /journey-to-the-ragged-islands | Windflower page | **travel pages not carried over** |
-| /fish-and-coral-of-the-bahamas, /untiltheyburyme | home page, Books | **book pages not carried over** |
+| /untiltheyburyme | home page, Books | **book page not carried over** |
+| /fish-and-coral-of-the-bahamas | no redirect needed | the new Bahamas Fish & Coral page uses the same path |
 
 The first five are permanent redirects. The rest are temporary, so they can be pointed at new pages later
 without browsers having cached the old destination. Save any "not carried over" content from Wix before cancelling it.

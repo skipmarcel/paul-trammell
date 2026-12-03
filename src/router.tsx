@@ -20,6 +20,11 @@ export const router = createBrowserRouter(
           path: '/podcasts/dream-chasers-and-eccentrics',
           lazy: () => import('@/pages/podcasts/DreamChasersPage').then((m) => ({ Component: m.DreamChasersPage })),
         },
+        {
+          // Same path as the old Wix page, so existing links keep working.
+          path: '/fish-and-coral-of-the-bahamas',
+          lazy: () => import('@/pages/fishcoral/FishCoralPage').then((m) => ({ Component: m.FishCoralPage })),
+        },
         { path: '*', element: <NotFoundPage /> },
       ],
     },

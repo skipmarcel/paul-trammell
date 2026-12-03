@@ -23,6 +23,7 @@ Requires Node 18+.
 | `/windflower` | `src/pages/windflower/WindflowerPage.tsx` |
 | `/podcasts/offshore-sailing-and-cruising` | `src/pages/podcasts/OffshorePage.tsx` |
 | `/podcasts/dream-chasers-and-eccentrics` | `src/pages/podcasts/DreamChasersPage.tsx` |
+| `/fish-and-coral-of-the-bahamas` | `src/pages/fishcoral/FishCoralPage.tsx` |
 | `*` (404)     | `src/pages/NotFoundPage.tsx`              |
 
 ## Folder structure
@@ -35,6 +36,7 @@ public/
     photos/         portraits of Paul
     podcasts/       show artwork
     windflower/     logbook photos, Fowl Cay hero, traced sail plan (sailplan.svg)
+    fish-coral/     Bahamas reef photos (<name>.jpg 1600px for the viewer, <name>-sm.jpg 720px for the grid)
 src/
   main.tsx          app entry
   router.tsx        routes
@@ -49,6 +51,7 @@ src/
     books.ts        featured book, shelf, "also by"
     stories.ts      short-story links + life-aboard timeline
     windflower.ts   boat specs, refit, ports of call, logbook legs/photos
+    fishCoral.ts    Bahamas Fish & Coral photos and captions
   components/
     layout/         Layout, SiteHeader (with mobile menu), SiteFooter, ScrollManager
     ui/             Button, SmartLink, Container, SectionHeader/Eyebrow, SegmentedControl, icons
@@ -96,4 +99,4 @@ Each show page lists the **latest 15 episodes** from its Libsyn feed (Paul's lim
 - **Logbook photos** were cropped from a screenshot of the old site and are low-res — swap in originals from Paul.
 - **Boat year**: Sailboatdata lists the Cartwright 40 as first built in 1975; confirm 1972 with Paul.
 - **Moving to Vercel + paultrammell.com**: follow `docs/DEPLOY-VERCEL.md`. Several old Wix pages (bio, transcripts,
-  stories, travel and book pages) have no new home yet and redirect to the nearest section.
+  stories, travel and one book page) have no new home yet and redirect to the nearest section.

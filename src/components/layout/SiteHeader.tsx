@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { mainNav, site } from '@/data/site';
 import { Container } from '@/components/ui/Container';
-import { Button } from '@/components/ui/Button';
 import { LogoMark, Signature, MenuIcon, CloseIcon } from '@/components/ui/icons';
 import styles from './SiteHeader.module.css';
 
@@ -45,9 +44,6 @@ export function SiteHeader() {
               {item.label}
             </Link>
           ))}
-          <Button to="/#stories" variant="primary" size="sm">
-            Free monthly story
-          </Button>
         </nav>
       </Container>
     </header>

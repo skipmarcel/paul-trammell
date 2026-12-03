@@ -21,7 +21,6 @@
     { "source": "/dead-flowers-on-wednesday", "destination": "/#stories", "permanent": false },
     { "source": "/sailing-to-newfoundland", "destination": "/windflower", "permanent": false },
     { "source": "/journey-to-the-ragged-islands", "destination": "/windflower", "permanent": false },
-    { "source": "/fish-and-coral-of-the-bahamas", "destination": "/#books", "permanent": false },
     { "source": "/untiltheyburyme", "destination": "/#books", "permanent": false }
   ],
   "rewrites": [{ "source": "/((?!api/).*)", "destination": "/index.html" }]
