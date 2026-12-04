@@ -22,6 +22,8 @@ export interface Book {
   /** Amazon page. */
   url: string;
   audiobook?: string;
+  /** A YouTube video that goes with the book, shown on the Books page. */
+  video?: { youtubeId: string; title: string };
   sample?: BookSample;
   blurb?: string;
   praise?: { text: string; author: string };
@@ -178,6 +180,8 @@ export const books: Book[] = [
     category: 'sailing',
     cover: asset('/images/books/becoming-a-sailor.jpg'),
     url: 'https://www.amazon.com/dp/1973478838',
+    // Paul's video of the voyage in the book: Sobrius, St Petersburg to St Augustine via the Dry Tortugas.
+    video: { youtubeId: 'Fs96k8cd-X0', title: 'Sailing Sobrius, a Singlehand Journey from St Petersburg to St Augustine' },
   },
   {
     id: 'alcoholics-not-anonymous',

@@ -76,6 +76,18 @@
   color: var(--color-ink-muted);
 }
 
+.video {
+  width: 100%;
+  max-width: 440px;
+  margin: 6px 0 4px;
+}
+
+.videoCaption {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--color-ink-muted);
+}
+
 .praise {
   margin: 4px 0 0;
   padding-left: 16px;

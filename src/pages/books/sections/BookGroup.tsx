@@ -3,6 +3,7 @@ import { site } from '@/data/site';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { DownloadIcon } from '@/components/ui/icons';
+import { YouTubePlayer } from '@/components/ui/YouTubePlayer';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import styles from './BookGroup.module.css';
 
@@ -40,6 +41,12 @@ export function BookGroup({ id, eyebrow, title, books, tone }: BookGroupProps) {
                     <p>“{book.praise.text}”</p>
                     <footer className={styles.praiseAuthor}>— {book.praise.author}</footer>
                   </blockquote>
+                )}
+                {book.video && (
+                  <figure className={styles.video}>
+                    <YouTubePlayer id={book.video.youtubeId} title={book.video.title} />
+                    <figcaption className={styles.videoCaption}>Watch: {book.video.title}</figcaption>
+                  </figure>
                 )}
                 {book.note && (
                   <p className={styles.note}>
