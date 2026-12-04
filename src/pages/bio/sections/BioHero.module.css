@@ -1,0 +1,130 @@
+.hero {
+  position: relative;
+  min-height: clamp(520px, 78vh, 820px);
+  display: flex;
+  align-items: flex-end;
+  background: var(--color-navy);
+  color: var(--color-on-navy);
+  overflow: hidden;
+}
+
+.slides {
+  position: absolute;
+  inset: 0;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 1.6s ease, transform 7.5s ease-out;
+}
+
+.active {
+  opacity: 1;
+}
+
+/* A slow push-in on the photo that's showing, only while the slideshow plays. */
+.active.moving {
+  transform: scale(1.1);
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 26, 39, 0.4) 0%, rgba(10, 26, 39, 0) 30%, rgba(10, 26, 39, 0.1) 55%, rgba(10, 26, 39, 0.85) 100%);
+}
+
+.content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding-block: 120px 40px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading-bold);
+  font-size: clamp(52px, 8vw, 120px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  font-size: var(--text-lead);
+  color: var(--color-on-navy-muted);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-top: 18px;
+  margin-left: -10px;
+}
+
+.play {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  background: rgba(10, 26, 39, 0.35);
+  color: #fff;
+  cursor: pointer;
+}
+
+.play:hover {
+  border-color: #fff;
+}
+
+.dot {
+  width: 32px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.dot span {
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid #fff;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.dot[aria-current='true'] span,
+.dot:hover span {
+  background: #fff;
+}
+
+.play:focus-visible,
+.dot:focus-visible {
+  outline: 3px solid var(--color-teal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide {
+    transition: opacity 0.6s ease;
+    transform: none;
+  }
+
+  .active.moving {
+    transform: none;
+  }
+}

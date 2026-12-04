@@ -21,6 +21,10 @@ export const router = createBrowserRouter(
           lazy: () => import('@/pages/podcasts/DreamChasersPage').then((m) => ({ Component: m.DreamChasersPage })),
         },
         {
+          path: '/bio',
+          lazy: () => import('@/pages/bio/BioPage').then((m) => ({ Component: m.BioPage })),
+        },
+        {
           path: '/books',
           lazy: () => import('@/pages/books/BooksPage').then((m) => ({ Component: m.BooksPage })),
         },

@@ -82,8 +82,8 @@
   cursor: pointer;
 }
 
-/* The bar holds six links + CTA, so it collapses to the menu earlier than the 900px layout breakpoint. */
-@media (max-width: 1100px) {
+/* The bar holds eight links, so it collapses to the menu earlier than the 900px layout breakpoint. */
+@media (max-width: 1240px) {
   .menuToggle {
     display: inline-flex;
   }

@@ -9,8 +9,8 @@
     { "source": "/dream-chasers-and-eccentrics", "destination": "/podcasts/dream-chasers-and-eccentrics", "permanent": true },
     { "source": "/ggr-interviews", "destination": "/podcasts/offshore-sailing-and-cruising?topic=ggr", "permanent": true },
     { "source": "/contact", "destination": "/#contact", "permanent": true },
+    { "source": "/paul-trammell", "destination": "/bio", "permanent": true },
 
-    { "source": "/paul-trammell", "destination": "/", "permanent": false },
     { "source": "/newsletter", "destination": "/#stories", "permanent": false },
     { "source": "/interviews", "destination": "/#podcasts", "permanent": false },
     { "source": "/dce-transcripts", "destination": "/podcasts/dream-chasers-and-eccentrics", "permanent": false },

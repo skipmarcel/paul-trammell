@@ -26,5 +26,6 @@ export const mainNav: NavItem[] = [
   { label: 'Newsletter', to: '/#stories' },
   { label: 'Windflower', to: '/windflower' },
   { label: 'Bahamas Fish & Coral', to: '/fish-and-coral-of-the-bahamas' },
+  { label: 'Bio', to: '/bio' },
   { label: 'Contact', to: '/#contact' },
 ];

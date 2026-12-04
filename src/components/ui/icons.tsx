@@ -74,6 +74,18 @@ export const DownloadIcon = (p: IconProps) => (
   </Stroke>
 );
 
+export const PauseIcon = (p: IconProps) => (
+  <Stroke {...p}>
+    <path d="M9 5v14M15 5v14" />
+  </Stroke>
+);
+
+export const PlayIcon = (p: IconProps) => (
+  <Stroke {...p}>
+    <path d="M7 4.5v15l12-7.5z" />
+  </Stroke>
+);
+
 export const BookIcon = (p: IconProps) => (
   <Stroke {...p}>
     <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z" />
