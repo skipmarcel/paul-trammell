@@ -1,6 +1,7 @@
 import { asset } from '@/lib/asset';
 import type { LinkItem, ShowConfig, ShowEpisode, TopicFilter } from './types';
 import { mergeEpisodes, roundedCount, type Feed } from './feed';
+import { withTranscripts } from './transcripts';
 import feedJson from './feed/offshore.json';
 
 const feed = feedJson as Feed;
@@ -266,15 +267,22 @@ export const offshoreShow: ShowConfig = {
     { label: 'Spotify', url: 'https://open.spotify.com/show/43BRR4wQvubJgPs9NDwafH' },
     { label: 'YouTube', url: 'https://www.youtube.com/user/paulwtrammell' },
   ],
-  support: [{ label: 'Support on Patreon', url: 'http://patreon.com/paultrammell' }],
+  support: [
+    // Same PayPal account as the Dream Chasers page.
+    {
+      label: 'Donate via PayPal',
+      url: 'https://www.paypal.com/donate/?business=4EEXYSR4NKCH8&no_recurring=0&currency_code=USD',
+    },
+    { label: 'Support on Patreon', url: 'http://patreon.com/paultrammell' },
+  ],
   filters,
   archiveUrl: 'https://offshoresailingandcruising.libsyn.com/',
   archiveLabel: `Browse all ${roundedCount(feed.total)} episodes on my Libsyn`,
-  episodes: mergeEpisodes(feed.episodes, curated, filters),
+  episodes: withTranscripts(mergeEpisodes(feed.episodes, curated, filters), 'offshore'),
   collections: {
     ggr: () =>
       import('./feed/offshore-ggr.json').then((m) =>
-        mergeEpisodes((m.default as Feed).episodes, curated, filters, ['ggr']),
+        withTranscripts(mergeEpisodes((m.default as Feed).episodes, curated, filters, ['ggr']), 'offshore'),
       ),
   },
 };
