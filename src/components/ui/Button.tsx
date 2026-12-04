@@ -12,8 +12,8 @@ interface ButtonProps {
   size?: Size;
   children: ReactNode;
   className?: string;
-  /** Download the file at `to` instead of navigating. */
-  download?: boolean;
+  /** Download the file at `to` instead of navigating. A string suggests the saved file's name. */
+  download?: boolean | string;
 }
 
 /** A link styled as a pill button. */

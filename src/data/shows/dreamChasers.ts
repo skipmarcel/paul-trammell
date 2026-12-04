@@ -1,6 +1,7 @@
 import { asset } from '@/lib/asset';
 import type { ShowConfig, ShowEpisode, TopicFilter } from './types';
 import { mergeEpisodes, roundedCount, type Feed } from './feed';
+import { withTranscripts } from './transcripts';
 import feedJson from './feed/dreamChasers.json';
 
 const feed = feedJson as Feed;
@@ -326,6 +327,6 @@ export const dreamChasersShow: ShowConfig = {
   filters,
   archiveUrl: 'https://dreamchasersandeccentrics.libsyn.com/site',
   archiveLabel: `Browse all ${roundedCount(feed.total)} episodes on my Libsyn`,
-  episodes: mergeEpisodes(feed.episodes, curated, filters),
+  episodes: withTranscripts(mergeEpisodes(feed.episodes, curated, filters), 'dream-chasers'),
 };
 

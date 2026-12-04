@@ -37,6 +37,8 @@ export interface ShowEpisode {
   libsynId?: string;
   /** Libsyn episode page, used as a fallback "listen" link. */
   url?: string;
+  /** Transcript PDF URL. Set automatically from src/data/shows/transcripts/ (see transcripts.ts); don't set by hand. */
+  transcript?: string;
 }
 
 /** A topic button on a show page. */

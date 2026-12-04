@@ -95,6 +95,9 @@ Each show page lists the **latest 15 episodes** from its Libsyn feed (Paul's lim
 - **Extras** (nicer title/teaser, guest line, photos, curated links, topic tags) are optional and live in the
   `curated` list in `src/data/shows/offshore.ts` / `dreamChasers.ts`, matched by `libsynId`. Episodes without
   extras are tagged for the topic buttons by each filter's `match` keywords.
+- **Transcripts**: drop a PDF named by episode number into `src/data/shows/transcripts/offshore/` or
+  `dream-chasers/` (e.g. `333.pdf`; `s3-9.pdf` for an old season) and that episode's show notes get a
+  "Download transcript (PDF)" button. Details in that folder's README; the lookup is `src/data/shows/transcripts.ts`.
 - **GGR Interviews** (Offshore) also shows older Golden Globe Race interviews, loaded only when that button is
   picked. Which episodes count is set by the name list at the top of `scripts/fetch-episodes.mjs`.
 - GitHub turns off scheduled workflows after 60 days without a commit (affects the Pages preview only; Vercel's

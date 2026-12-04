@@ -1,5 +1,7 @@
 import { useId, useState } from 'react';
 import type { ShowEpisode } from '@/data/shows/types';
+import { Button } from '@/components/ui/Button';
+import { DownloadIcon } from '@/components/ui/icons';
 import { LibsynPlayer } from './LibsynPlayer';
 import styles from './EpisodeCard.module.css';
 
@@ -16,7 +18,8 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
   const [open, setOpen] = useState(defaultOpen);
   const panelId = useId();
   const guestLine = [ep.guest, ep.subtitle].filter(Boolean).join(' · ');
-  const hasDetails = Boolean(ep.notes) || ep.topics.length > 0 || ep.links.length > 0 || ep.photos.length > 0;
+  const hasDetails =
+    Boolean(ep.notes || ep.transcript) || ep.topics.length > 0 || ep.links.length > 0 || ep.photos.length > 0;
 
   return (
     <article className={styles.card} aria-labelledby={`${panelId}-title`}>
@@ -44,7 +47,7 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
           aria-controls={panelId}
           onClick={() => setOpen((o) => !o)}
         >
-          <span>{open ? 'Hide show notes' : 'Show notes, photos & links'}</span>
+          <span>{open ? 'Hide show notes' : ep.transcript ? 'Show notes, transcript & links' : 'Show notes, photos & links'}</span>
           <svg
             width="18"
             height="18"
@@ -72,6 +75,16 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
                   {para}
                 </p>
               ))}
+            </section>
+          )}
+
+          {ep.transcript && (
+            <section>
+              <h4 className={styles.label}>Transcript</h4>
+              <Button to={ep.transcript} variant="outline" size="sm" download={transcriptFileName(ep)}>
+                <DownloadIcon size={16} aria-hidden="true" />
+                Download transcript (PDF)
+              </Button>
             </section>
           )}
 
@@ -150,4 +163,10 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
       )}
     </article>
   );
+}
+
+/** "Ep 332 - Marcello Quierolo, Global Solo Challenge Entrant - transcript.pdf" */
+function transcriptFileName(ep: ShowEpisode) {
+  const title = ep.title.replace(/[\\/:*?"<>|]+/g, '').trim();
+  return `${ep.number > 0 ? `Ep ${ep.number} - ` : ''}${title} - transcript.pdf`;
 }

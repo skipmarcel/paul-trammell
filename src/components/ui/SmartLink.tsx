@@ -5,8 +5,11 @@ interface SmartLinkProps {
   to: string;
   className?: string;
   children: ReactNode;
-  /** A file to download (e.g. a PDF from asset()): always a plain <a download>, never a router link. */
-  download?: boolean;
+  /**
+   * A file to download (e.g. a PDF from asset()): always a plain <a download>, never a router link.
+   * Pass a string to suggest the saved file's name.
+   */
+  download?: boolean | string;
   'aria-label'?: string;
 }
 
@@ -14,7 +17,7 @@ interface SmartLinkProps {
 export function SmartLink({ to, className, children, download, ...rest }: SmartLinkProps) {
   if (download) {
     return (
-      <a href={to} className={className} download {...rest}>
+      <a href={to} className={className} download={download === true ? '' : download} {...rest}>
         {children}
       </a>
     );
