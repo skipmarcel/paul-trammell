@@ -3,6 +3,7 @@ import { WindflowerHero } from './sections/WindflowerHero';
 import { TheBoat } from './sections/TheBoat';
 import { PortsOfCall } from './sections/PortsOfCall';
 import { Logbook } from './sections/Logbook';
+import { Newfoundland } from './sections/Newfoundland';
 import { FollowVoyage } from './sections/FollowVoyage';
 
 export function WindflowerPage() {
@@ -14,6 +15,7 @@ export function WindflowerPage() {
       <TheBoat />
       <PortsOfCall />
       <Logbook />
+      <Newfoundland />
       <FollowVoyage />
     </>
   );

@@ -23,7 +23,13 @@ export function PortsOfCall() {
                   <span className={styles.line} aria-hidden="true" />
                 </div>
                 <span className={styles.when}>{port.when}</span>
-                <span className={styles.name}>{port.name}</span>
+                {port.href ? (
+                  <a href={port.href} className={`${styles.name} ${styles.nameLink}`}>
+                    {port.name}
+                  </a>
+                ) : (
+                  <span className={styles.name}>{port.name}</span>
+                )}
               </li>
             );
           })}

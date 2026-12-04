@@ -17,7 +17,7 @@
     { "source": "/becoming-a-sailor", "destination": "/books#becoming-a-sailor", "permanent": false },
     { "source": "/chasing-the-nomadic-dream", "destination": "/books#chasing-the-nomadic-dream", "permanent": false },
     { "source": "/dead-flowers-on-wednesday", "destination": "/books#dead-flowers-on-wednesday", "permanent": false },
-    { "source": "/sailing-to-newfoundland", "destination": "/books#sailing-to-newfoundland", "permanent": false },
+    { "source": "/sailing-to-newfoundland", "destination": "/windflower#newfoundland", "permanent": false },
     { "source": "/journey-to-the-ragged-islands", "destination": "/books#journey-to-the-ragged-islands", "permanent": false },
     { "source": "/untiltheyburyme", "destination": "/books#until-they-bury-me", "permanent": false }
   ],

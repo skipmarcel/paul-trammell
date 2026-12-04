@@ -60,7 +60,8 @@ it waits for the next hour. Vercel doesn't pause cron jobs for inactivity, so th
 | /newsletter | home page, Short Stories | |
 | /interviews | no redirect needed | the new Interviews page uses the same path |
 | /dce-transcripts | Dream Chasers page | **transcripts not carried over** |
-| /alcoholics-not-anonymous, /becoming-a-sailor, /chasing-the-nomadic-dream, /dead-flowers-on-wednesday, /sailing-to-newfoundland, /journey-to-the-ragged-islands, /untiltheyburyme | that book on the Books page | each blurb, Amazon link and cover carried over; extra photos from those pages were not |
+| /alcoholics-not-anonymous, /becoming-a-sailor, /chasing-the-nomadic-dream, /dead-flowers-on-wednesday, /journey-to-the-ragged-islands, /untiltheyburyme | that book on the Books page | each blurb, Amazon link and cover carried over; extra photos from those pages were not |
+| /sailing-to-newfoundland | Windflower page, Newfoundland section | full story and John Kretschmer's review carried over |
 | /fish-and-coral-of-the-bahamas | no redirect needed | the new Bahamas Fish & Coral page uses the same path |
 
 The first five are permanent redirects. The rest are temporary, so they can be pointed at new pages later
