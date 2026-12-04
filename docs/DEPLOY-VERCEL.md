@@ -58,7 +58,7 @@ it waits for the next hour. Vercel doesn't pause cron jobs for inactivity, so th
 | /contact | home page, Contact | |
 | /paul-trammell (bio) | Bio page | bio text and photos carried over |
 | /newsletter | home page, Short Stories | |
-| /interviews | home page, Podcasts | |
+| /interviews | no redirect needed | the new Interviews page uses the same path |
 | /dce-transcripts | Dream Chasers page | **transcripts not carried over** |
 | /alcoholics-not-anonymous, /becoming-a-sailor, /chasing-the-nomadic-dream, /dead-flowers-on-wednesday, /sailing-to-newfoundland, /journey-to-the-ragged-islands, /untiltheyburyme | that book on the Books page | each blurb, Amazon link and cover carried over; extra photos from those pages were not |
 | /fish-and-coral-of-the-bahamas | no redirect needed | the new Bahamas Fish & Coral page uses the same path |

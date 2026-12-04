@@ -25,6 +25,11 @@ export const router = createBrowserRouter(
           lazy: () => import('@/pages/bio/BioPage').then((m) => ({ Component: m.BioPage })),
         },
         {
+          // Same path as the old Wix page. Linked from the Bio page rather than the nav.
+          path: '/interviews',
+          lazy: () => import('@/pages/interviews/InterviewsPage').then((m) => ({ Component: m.InterviewsPage })),
+        },
+        {
           path: '/books',
           lazy: () => import('@/pages/books/BooksPage').then((m) => ({ Component: m.BooksPage })),
         },

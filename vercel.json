@@ -12,7 +12,6 @@
     { "source": "/paul-trammell", "destination": "/bio", "permanent": true },
 
     { "source": "/newsletter", "destination": "/#stories", "permanent": false },
-    { "source": "/interviews", "destination": "/#podcasts", "permanent": false },
     { "source": "/dce-transcripts", "destination": "/podcasts/dream-chasers-and-eccentrics", "permanent": false },
     { "source": "/alcoholics-not-anonymous", "destination": "/books#alcoholics-not-anonymous", "permanent": false },
     { "source": "/becoming-a-sailor", "destination": "/books#becoming-a-sailor", "permanent": false },

@@ -25,6 +25,7 @@ Requires Node 18+.
 | `/podcasts/dream-chasers-and-eccentrics` | `src/pages/podcasts/DreamChasersPage.tsx` |
 | `/books` | `src/pages/books/BooksPage.tsx` |
 | `/bio` | `src/pages/bio/BioPage.tsx` |
+| `/interviews` (linked from Bio, not the nav) | `src/pages/interviews/InterviewsPage.tsx` |
 | `/fish-and-coral-of-the-bahamas` | `src/pages/fishcoral/FishCoralPage.tsx` |
 | `*` (404)     | `src/pages/NotFoundPage.tsx`              |
 
@@ -58,6 +59,7 @@ src/
     windflower.ts   boat specs, refit, ports of call, logbook legs/photos
     fishCoral.ts    Bahamas Fish & Coral photos and captions
     bio.ts          Bio page: slideshow photos, quick facts, and the bio (*italic*, [link](/path) markup)
+    interviews.ts   other shows' interviews with Paul: topics, episodes, links (newest 3 with a player get featured)
   components/
     layout/         Layout, SiteHeader (with mobile menu), SiteFooter, ScrollManager
     ui/             Button, SmartLink, Container, SectionHeader/Eyebrow, SegmentedControl, icons

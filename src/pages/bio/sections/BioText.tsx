@@ -1,4 +1,6 @@
+import { Link } from 'react-router-dom';
 import { bioIntro, bioParagraphs } from '@/data/bio';
+import { interviews } from '@/data/interviews';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { richText } from '../richText';
@@ -27,6 +29,18 @@ export function BioText() {
               The podcasts
             </Button>
           </div>
+
+          <Link to="/interviews" className={styles.interviews}>
+            <span className={styles.interviewsEyebrow}>Interviews</span>
+            <span className={styles.interviewsTitle}>Paul on other people’s shows</span>
+            <span className={styles.interviewsText}>
+              {interviews.length} podcasts and videos where Paul is the guest, by topic: sailing, writing, sobriety, and
+              chasing the dream.
+            </span>
+            <span className={styles.interviewsCta} aria-hidden="true">
+              See the interviews →
+            </span>
+          </Link>
         </div>
 
         {/* Scrollable, so tabIndex lets keyboard users scroll it too. */}

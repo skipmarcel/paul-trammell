@@ -57,6 +57,69 @@
   gap: 12px;
 }
 
+/* Link to the Interviews page (it isn't in the nav). */
+.interviews {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 22px 24px;
+  border-radius: var(--radius-lg);
+  background: var(--color-navy);
+  color: var(--color-on-navy);
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.interviews:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(15, 37, 54, 0.18);
+}
+
+.interviews:focus-visible {
+  outline: 3px solid var(--color-teal-dark);
+  outline-offset: 3px;
+}
+
+.interviewsEyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+}
+
+.interviewsTitle {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.interviewsText {
+  font-size: var(--text-small);
+  color: var(--color-on-navy-muted);
+}
+
+.interviewsCta {
+  margin-top: 6px;
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--color-teal);
+}
+
+.interviews:hover .interviewsCta {
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .interviews {
+    transition: none;
+  }
+
+  .interviews:hover {
+    transform: none;
+  }
+}
+
 /* The full bio, scrolling inside its own box. */
 .bio {
   max-height: 620px;
