@@ -1,11 +1,21 @@
 import { useEffect, useRef } from 'react';
-import type { ReefPhoto } from '@/data/fishCoral';
-import { ArrowLeftIcon, CloseIcon } from '@/components/ui/icons';
-import { photoAlt, photoSrc } from '../photo';
+import { ArrowLeftIcon, CloseIcon } from './icons';
 import styles from './PhotoViewer.module.css';
 
+/** One photo in the viewer, with the caption shown under it. */
+export interface ViewerPhoto {
+  /** Full-size image. */
+  src: string;
+  alt: string;
+  title: string;
+  /** Shown in italics, e.g. a scientific name. */
+  subtitle?: string;
+  place?: string;
+  note?: string;
+}
+
 interface PhotoViewerProps {
-  photos: ReefPhoto[];
+  photos: ViewerPhoto[];
   /** Index of the open photo, or null when closed. */
   index: number | null;
   onChange: (index: number | null) => void;
@@ -32,14 +42,14 @@ export function PhotoViewer({ photos, index, onChange }: PhotoViewerProps) {
   // Preload the neighbours so next/previous feel instant.
   useEffect(() => {
     if (index === null) return;
-    for (const by of [1, -1]) new Image().src = photoSrc(photos[(index + by + photos.length) % photos.length]);
+    for (const by of [1, -1]) new Image().src = photos[(index + by + photos.length) % photos.length].src;
   }, [index, photos]);
 
   return (
     <dialog
       ref={dialog}
       className={styles.dialog}
-      aria-label={photo ? photo.name : 'Photo viewer'}
+      aria-label={photo ? photo.title : 'Photo viewer'}
       onClose={() => onChange(null)}
       onKeyDown={(e) => {
         if (e.key === 'ArrowRight') step(1);
@@ -56,10 +66,10 @@ export function PhotoViewer({ photos, index, onChange }: PhotoViewerProps) {
             <CloseIcon size={22} />
           </button>
           <figure className={styles.figure}>
-            <img key={photo.file} src={photoSrc(photo)} alt={photoAlt(photo)} className={styles.image} />
+            <img key={photo.src} src={photo.src} alt={photo.alt} className={styles.image} />
             <figcaption className={styles.caption}>
-              <span className={styles.name}>{photo.name}</span>
-              {photo.scientific && <em>{photo.scientific}</em>}
+              <span className={styles.name}>{photo.title}</span>
+              {photo.subtitle && <em>{photo.subtitle}</em>}
               {photo.place && <span className={styles.place}>{photo.place}</span>}
               {photo.note && <span>{photo.note}</span>}
             </figcaption>
