@@ -23,7 +23,8 @@ Vercel and Wix dashboards. Allow about 30 minutes, plus DNS propagation.
    function log says `rebuild: false` when nothing changed, or lists the reasons it started a rebuild.
 
 How it behaves: each hour it compares the Libsyn feeds with `/episode-version.json` on the live site. It
-rebuilds when there's a new or removed episode, and once a day to pick up edited show notes. If Libsyn is down,
+rebuilds when there's a new or removed episode, a new transcript, or an edit to the show notes, photos or titles of
+the latest 15 (a fingerprint of them is saved in that file), plus once a day as a backstop. If Libsyn is down,
 it waits for the next hour. Vercel doesn't pause cron jobs for inactivity, so this keeps running indefinitely.
 
 ## 3. Point paultrammell.com at Vercel

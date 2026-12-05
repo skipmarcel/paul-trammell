@@ -1,5 +1,5 @@
 import { useId, useMemo, useState } from 'react';
-import type { ShowEpisode } from '@/data/shows/types';
+import type { EpisodePhoto, ShowEpisode } from '@/data/shows/types';
 import { Button } from '@/components/ui/Button';
 import { DownloadIcon } from '@/components/ui/icons';
 import { PhotoViewer, type ViewerPhoto } from '@/components/ui/PhotoViewer';
@@ -22,11 +22,20 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
   const guestLine = [ep.guest, ep.subtitle].filter(Boolean).join(' · ');
   // Photos open full size in the viewer (placeholders without a file don't).
   const [viewing, setViewing] = useState<number | null>(null);
+  // Libsyn photos may have no caption: describe them by episode instead.
+  const photoAlt = (p: EpisodePhoto, i: number) => p.caption ?? `Photo ${i + 1} from “${ep.title}”`;
   const viewerPhotos = useMemo<ViewerPhoto[]>(
     () =>
       ep.photos
         .filter((p) => p.src)
-        .map((p) => ({ src: p.src!, alt: p.caption, title: p.caption, place: guestLine || undefined, note: ep.title })),
+        .map((p, i) => ({
+          src: p.src!,
+          alt: p.caption ?? `Photo ${i + 1} from “${ep.title}”`,
+          // Without a caption, the episode title is the heading (and isn't repeated below it).
+          title: p.caption ?? ep.title,
+          place: guestLine || undefined,
+          note: p.caption ? ep.title : undefined,
+        })),
     [ep.photos, ep.title, guestLine],
   );
   const hasDetails =
@@ -147,19 +156,19 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
             <section>
               <h4 className={styles.label}>Photos</h4>
               <ul className={styles.gallery}>
-                {ep.photos.map((p) => (
-                  <li key={p.caption}>
+                {ep.photos.map((p, i) => (
+                  <li key={p.src ?? `${i}-${p.caption}`}>
                     <figure className={styles.figure}>
                       {p.src ? (
                         <button
                           type="button"
                           className={`${styles.thumb} ${p.kind === 'book' ? styles.thumbBook : ''}`}
                           onClick={() => setViewing(viewerPhotos.findIndex((v) => v.src === p.src))}
-                          aria-label={`View larger: ${p.caption}`}
+                          aria-label={`View larger: ${photoAlt(p, i)}`}
                         >
                           <img
                             src={p.src}
-                            alt={p.caption}
+                            alt={photoAlt(p, i)}
                             loading="lazy"
                             className={p.kind === 'book' ? styles.book : styles.photo}
                           />
@@ -169,7 +178,7 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
                           [Photo from Paul]
                         </div>
                       )}
-                      <figcaption className={styles.caption}>{p.caption}</figcaption>
+                      {p.caption && <figcaption className={styles.caption}>{p.caption}</figcaption>}
                     </figure>
                   </li>
                 ))}

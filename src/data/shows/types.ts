@@ -6,9 +6,10 @@ export interface LinkItem {
 }
 
 export interface EpisodePhoto {
-  /** Path under /public. Leave undefined to render a "[Photo from Paul]" placeholder. */
+  /** Image URL (a Libsyn photo, or asset() for one in /public). Leave undefined for a "[Photo from Paul]" placeholder. */
   src?: string;
-  caption: string;
+  /** Shown under the photo. Photos from Libsyn have none unless set in `photoNotes`. */
+  caption?: string;
   /** "book" renders a 2:3 cover; default is a 4:3 photo. */
   kind?: 'photo' | 'book';
 }
@@ -32,7 +33,16 @@ export interface ShowEpisode {
   /** Topic-filter ids (must match ShowConfig.filters ids). */
   tags: string[];
   links: LinkItem[];
+  /**
+   * Photos from the Libsyn show notes come first (automatically), then any hand-added ones here that
+   * aren't on Libsyn. Placeholders only show when an episode has no real photos.
+   */
   photos: EpisodePhoto[];
+  /**
+   * Captions (and book-cover layout) for the episode's Libsyn photos, keyed by the photo's file name,
+   * e.g. { 'MQ5.jpg': { caption: 'Under sail' } }.
+   */
+  photoNotes?: Record<string, { caption?: string; kind?: 'book' }>;
   /** Libsyn episode id — when set, the real Libsyn HTML5 player is embedded. */
   libsynId?: string;
   /** Libsyn episode page, used as a fallback "listen" link. */

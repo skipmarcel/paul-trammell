@@ -29,8 +29,9 @@ const filters: TopicFilter[] = [
 
 /**
  * Hand-written extras for episodes, matched to the Libsyn feed by `libsynId`: nicer titles and teasers,
- * guest/boat lines, photos, curated links and topic tags. An entry only shows while its episode is
- * among the latest 15 (or in the GGR collection); new episodes appear from the feed without one.
+ * guest/boat lines, captions for the Libsyn photos (`photoNotes`), extra photos, curated links and topic
+ * tags. An entry only shows while its episode is among the latest 15 (or in the GGR collection); new
+ * episodes appear from the feed without one.
  */
 const curated: ShowEpisode[] = [
   {
@@ -60,11 +61,14 @@ const curated: ShowEpisode[] = [
       { label: 'Marcello’s GSC page', url: 'https://globalsolochallenge.com/en/marcello-queirolo-en/' },
       { label: 'Instagram', url: 'https://www.instagram.com/elan37iaiai/' },
     ],
-    photos: [
-      { src: img('332-sailing.jpg'), caption: 'Marcello’s Elan 37 under sail' },
-      { src: img('332-docked.jpg'), caption: 'Dockside, rigged for solo racing' },
-      { src: img('332-rig.jpg'), caption: 'Running rigging' },
-    ],
+    // Photos come from the Libsyn show notes; these are their captions.
+    photos: [],
+    photoNotes: {
+      'MQ5.jpg': { caption: 'Marcello’s Elan 37 under sail' },
+      'MQ4.jpg': { caption: 'Running rigging' },
+      'MQ3.jpg': { caption: 'In the marina' },
+      'MQ2.jpg': { caption: 'Dockside, rigged for solo racing' },
+    },
     libsynId: '43797884',
     url: 'https://paultrammell.libsyn.com/marcello-quierolo-global-solo-challenge-entrant',
   },
@@ -92,13 +96,16 @@ const curated: ShowEpisode[] = [
       { label: 'Instagram', url: 'https://www.instagram.com/captainkytheseaglassguy/' },
       { label: 'Facebook', url: 'https://www.facebook.com/SunsOutTonguesOut' },
     ],
+    // Libsyn has four of the photos (captions below); the other two are added here.
+    photoNotes: {
+      'k4.jpg': { caption: 'His Tayana 50' },
+      'k3.jpg': { caption: 'Captain Ky' },
+      'k2.jpg': { caption: 'Crew dog in the dinghy' },
+      'K1.jpg': { caption: 'Ashore with friends' },
+    },
     photos: [
-      { src: img('331-ky.jpg'), caption: 'Captain Ky' },
-      { src: img('331-tayana.jpg'), caption: 'His Tayana 50' },
-      { src: img('331-dog.jpg'), caption: 'Crew dog in the dinghy' },
       { src: img('331-cockpit.jpg'), caption: 'At the helm' },
       { src: img('331-glass.jpg'), caption: 'Sea glass and marbles' },
-      { src: img('331-friends.jpg'), caption: 'Ashore with friends' },
     ],
     libsynId: '43785899',
     url: 'https://paultrammell.libsyn.com/captain-ky-the-seaglass-guy-is-back',
@@ -139,11 +146,12 @@ const curated: ShowEpisode[] = [
         url: 'https://www.amazon.com/Magic-Swatchways-Maurice-Griffiths/dp/1574090429/',
       },
     ],
-    photos: [
-      { src: img('330-stayreal.jpg'), caption: 'Stay Real, Stay Gone', kind: 'book' },
-      { src: img('330-getreal.jpg'), caption: 'Get Real, Get Gone', kind: 'book' },
-      { src: img('330-swatchways.jpg'), caption: 'The Magic of the Swatchways', kind: 'book' },
-    ],
+    // Libsyn has two of the covers; Swatchways is added here.
+    photoNotes: {
+      'srsg.avif': { caption: 'Stay Real, Stay Gone', kind: 'book' },
+      'grgg.avif': { caption: 'Get Real, Get Gone', kind: 'book' },
+    },
+    photos: [{ src: img('330-swatchways.jpg'), caption: 'The Magic of the Swatchways', kind: 'book' }],
     libsynId: '43760474',
     url: 'https://paultrammell.libsyn.com/stay-real-stay-gone-rick-page',
   },

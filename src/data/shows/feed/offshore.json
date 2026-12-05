@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T17:11:06.194Z",
+  "fetchedAt": "2026-12-05T17:43:50.236Z",
   "total": 332,
   "episodes": [
     {
@@ -31,7 +31,20 @@
         "The Southern Ocean"
       ],
       "links": [],
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://assets.libsyn.com/show/283658/MQ5.jpg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/MQ4.jpg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/MQ3.jpg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/MQ2.jpg"
+        }
+      ],
       "libsynId": "43797884",
       "url": "https://paultrammell.libsyn.com/marcello-quierolo-global-solo-challenge-entrant",
       "hasTranscript": true
@@ -88,7 +101,20 @@
           "url": "https://www.tapiolehtinensailing.fi/ocean-training-passages"
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://assets.libsyn.com/show/283658/k4.jpg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/k3.jpg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/k2.jpg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/K1.jpg"
+        }
+      ],
       "libsynId": "43785899",
       "url": "https://paultrammell.libsyn.com/captain-ky-the-seaglass-guy-is-back"
     },
@@ -148,7 +174,14 @@
           "url": "https://bookshop.org/a/99304/9780713656916"
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://assets.libsyn.com/show/283658/srsg.avif"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/grgg.avif"
+        }
+      ],
       "libsynId": "43760474",
       "url": "https://paultrammell.libsyn.com/stay-real-stay-gone-rick-page"
     },
@@ -202,7 +235,20 @@
           "url": "https://www.tapiolehtinensailing.fi/ocean-training-passages"
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://assets.libsyn.com/show/283658/lemsteraak.jpeg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/EVDB13.jpg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/EVDB2.jpg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/EVDB4.jpg"
+        }
+      ],
       "libsynId": "43681834",
       "url": "https://paultrammell.libsyn.com/eli-van-den-broek-fiberglass-epoxy-and-technical-details-about-sailboat-repair"
     },
@@ -250,7 +296,23 @@
           "url": "https://signalmate.com/"
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://assets.libsyn.com/show/283658/WhatsApp_Image_2026-10-30_at_12.54.32_3.jpeg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/WhatsApp_Image_2026-10-30_at_12.54.32_2.jpeg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/WhatsApp_Image_2026-10-30_at_12.54.32_1.jpeg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/WhatsApp_Image_2026-10-30_at_12.54.32.jpeg"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/WhatsApp_Image_2026-10-30_at_12.54.33.jpeg"
+        }
+      ],
       "libsynId": "43567339",
       "url": "https://paultrammell.libsyn.com/tierra-del-fuego-via-the-panama-canal-peru-and-chile-eli-westervelt-and-hayden-childs"
     },

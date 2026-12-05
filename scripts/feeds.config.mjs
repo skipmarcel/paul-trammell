@@ -1,3 +1,5 @@
+import { createHash } from 'node:crypto';
+
 /**
  * The podcast feeds, shared by the build script (scripts/fetch-episodes.mjs) and the hourly
  * Vercel check (api/check-episodes.js) so they can never disagree.
@@ -31,6 +33,21 @@ export function transcriptOf(item) {
   }));
   const rank = (t) => ['vtt', 'srt', 'json', 'html', 'plain'].findIndex((k) => t.type.includes(k)) >>> 0;
   return found.filter((t) => t.url).sort((a, b) => rank(a) - rank(b))[0] ?? null;
+}
+
+/**
+ * A short fingerprint of the episodes the site shows (the latest LIMIT): titles, dates, show notes (with their
+ * photos) and transcripts. When Paul edits any of them in Libsyn the fingerprint changes, so the hourly check
+ * rebuilds. Only these parts are used, so nothing that changes on every fetch can trigger a rebuild.
+ */
+export function contentHash(items) {
+  const parts = items.slice(0, LIMIT).map((item) =>
+    ['title', 'pubDate', 'itunes:episode', 'description']
+      .map((name) => item.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`))?.[1] ?? '')
+      .concat(transcriptOf(item)?.url ?? '')
+      .join('\u0001'),
+  );
+  return createHash('sha256').update(parts.join('\u0002')).digest('hex').slice(0, 16);
 }
 
 /** How many episodes in a feed have a transcript (so the hourly check rebuilds when Paul adds one). */

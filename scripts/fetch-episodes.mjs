@@ -17,11 +17,21 @@
  * the hour and the oldest of the 15 drops off. If a feed can't be fetched, the last good file is kept
  * so the site still builds. Feeds and the 15 limit are in scripts/feeds.config.mjs.
  *
- * Hand-written extras (photos, links, nicer titles) live in src/data/shows/offshore.ts and
- * dreamChasers.ts and are merged in by Libsyn id at runtime, not here.
+ * Photos in the Libsyn show notes come through as the episode's photos (linked full size from Libsyn).
+ * Hand-written extras (captions for those photos, extra photos, links, nicer titles) live in
+ * src/data/shows/offshore.ts and dreamChasers.ts and are merged in by Libsyn id at runtime, not here.
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
-import { LIMIT, SHOWS, VERSION_FILE, fetchFeed, itemId, transcriptCount, transcriptOf } from './feeds.config.mjs';
+import {
+  LIMIT,
+  SHOWS,
+  VERSION_FILE,
+  contentHash,
+  fetchFeed,
+  itemId,
+  transcriptCount,
+  transcriptOf,
+} from './feeds.config.mjs';
 import { transcriptParagraphs } from './transcripts.mjs';
 
 const OUT_DIR = new URL('../src/data/shows/feed/', import.meta.url);
@@ -97,6 +107,11 @@ function parseItem(item) {
     .map(([, url, label]) => ({ label: text(label) || url, url: url.trim() }))
     .filter((l) => /^https?:\/\//.test(l.url) && !SKIP_LINK.test(l.url));
 
+  // Photos Paul puts in the Libsyn show notes, full size (Libsyn writes protocol-relative //assets... links).
+  const photos = [...descHtml.matchAll(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/gi)]
+    .map(([, src]) => src.trim().replace(/^\/\//, 'https://'))
+    .filter((src) => /^https:\/\//.test(src));
+
   const teaser = firstSentence(about[0] ?? text(descHtml));
   const notes = about.join('\n\n');
 
@@ -110,10 +125,17 @@ function parseItem(item) {
     notes: notes === teaser ? '' : notes,
     topics,
     links: [...new Map(links.map((l) => [l.url, l])).values()],
-    photos: [],
+    photos: [...new Set(photos)].map((src) => ({ src })),
     libsynId: itemId(item),
     url: tag(item, 'link') || undefined,
   };
+}
+
+/** An image in many episodes' notes is a show-wide logo or banner, not an episode photo. */
+function dropRepeatedPhotos(episodes) {
+  const uses = new Map();
+  for (const ep of episodes) for (const p of ep.photos) uses.set(p.src, (uses.get(p.src) ?? 0) + 1);
+  for (const ep of episodes) ep.photos = ep.photos.filter((p) => uses.get(p.src) < 3);
 }
 
 function write(name, data) {
@@ -153,14 +175,17 @@ mkdirSync(TRANSCRIPT_DIR, { recursive: true });
 let failedWithoutFallback = false;
 const counts = {};
 const transcripts = {};
+const hashes = {};
 
 for (const show of SHOWS) {
   const file = `${show.key}.json`;
   try {
     const items = await fetchFeed(show.feed);
     const episodes = items.map(parseItem); // feeds are newest first
+    dropRepeatedPhotos(episodes);
     const transcriptFor = new Map(items.map((item, i) => [episodes[i], transcriptOf(item)]));
     transcripts[show.key] = transcriptCount(items);
+    hashes[show.key] = contentHash(items);
     const latest = episodes.slice(0, LIMIT);
     for (const ep of latest) await addTranscript(ep, transcriptFor.get(ep));
     write(file, { fetchedAt: new Date().toISOString(), total: episodes.length, episodes: latest });
@@ -215,6 +240,8 @@ for (const show of SHOWS) {
     total: saved.total ?? 0,
     // Episodes in the whole feed with a transcript; null when the feed couldn't be read this run.
     transcripts: transcripts[show.key] ?? null,
+    // Fingerprint of the latest episodes' content, so the hourly check notices edits; null if the feed was down.
+    contentHash: hashes[show.key] ?? null,
   };
 }
 writeFileSync(new URL(VERSION_FILE, PUBLIC_DIR), JSON.stringify(version, null, 2) + '\n');

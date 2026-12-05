@@ -1,18 +1,19 @@
 /**
  * Hourly Vercel cron job (see "crons" in vercel.json): rebuilds the site when Libsyn has changed.
  *
- * It reads both podcast feeds, compares the newest episode, episode count and number of transcripts
- * with what the live site was built with (/episode-version.json, written by `npm run episodes`), and
- * calls the Vercel deploy hook if anything differs. The rebuild then pulls the latest 15 episodes per
- * show and their transcripts. It also rebuilds once a day regardless, to pick up edited show notes.
- * Most hours it does nothing.
+ * It reads both podcast feeds, compares the newest episode, episode count, number of transcripts and a
+ * fingerprint of the latest episodes' show notes with what the live site was built with
+ * (/episode-version.json, written by `npm run episodes`), and calls the Vercel deploy hook if anything
+ * differs, so an edit to show notes or photos in Libsyn appears within the hour. The rebuild then pulls
+ * the latest 15 episodes per show and their transcripts. It also rebuilds once a day regardless, as a
+ * backstop. Most hours it does nothing.
  *
  * Environment variables (Vercel → Project → Settings → Environment Variables):
  *   CRON_SECRET             any long random string; Vercel sends it with each cron call
  *   VERCEL_DEPLOY_HOOK_URL  Settings → Git → Deploy Hooks → create one for the production branch
  *   SITE_URL                optional, e.g. https://www.paultrammell.com (defaults to the production domain)
  */
-import { SHOWS, VERSION_FILE, fetchFeed, itemId, transcriptCount } from '../scripts/feeds.config.mjs';
+import { SHOWS, VERSION_FILE, contentHash, fetchFeed, itemId, transcriptCount } from '../scripts/feeds.config.mjs';
 
 const DAILY_REFRESH_HOURS = 24;
 
@@ -42,7 +43,12 @@ export async function GET(request) {
   for (const show of SHOWS) {
     try {
       const items = await fetchFeed(show.feed);
-      const now = { latestId: itemId(items[0]) ?? null, total: items.length, transcripts: transcriptCount(items) };
+      const now = {
+        latestId: itemId(items[0]) ?? null,
+        total: items.length,
+        transcripts: transcriptCount(items),
+        contentHash: contentHash(items),
+      };
       feeds[show.key] = now;
       const was = live?.shows?.[show.key];
       if (!was || was.latestId !== now.latestId || was.total !== now.total) {
@@ -51,6 +57,8 @@ export async function GET(request) {
         );
       } else if (was.transcripts != null && was.transcripts !== now.transcripts) {
         reasons.push(`${show.key}: ${was.transcripts} → ${now.transcripts} transcripts`);
+      } else if (was.contentHash != null && was.contentHash !== now.contentHash) {
+        reasons.push(`${show.key}: show notes, photos or titles edited in Libsyn`);
       }
     } catch (err) {
       feeds[show.key] = { error: err.message };

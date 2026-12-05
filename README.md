@@ -87,13 +87,18 @@ Each show page lists the **latest 15 episodes** from its Libsyn feed (Paul's lim
 
 - `npm run episodes` (`scripts/fetch-episodes.mjs`) reads both feeds and writes `src/data/shows/feed/*.json`:
   the latest 15 per show, the episode totals for the home page stats, and Offshore's GGR collection.
-- Every build runs it first. Each hour a check rebuilds the site when Libsyn has a new episode, so it appears
-  within the hour and the oldest of the 15 drops off. If Libsyn is down, the last saved JSON is used.
+- Every build runs it first. Each hour a check rebuilds the site when Libsyn has a new episode (the oldest of
+  the 15 drops off), a new transcript, or edits to the show notes, photos or titles of the 15 on the site, so
+  changes appear within the hour. If Libsyn is down, the last saved JSON is used.
   - **Vercel** (production): `api/check-episodes.js`, scheduled in `vercel.json`. Setup: `docs/DEPLOY-VERCEL.md`.
   - **GitHub Pages** (preview): the hourly schedule in `.github/workflows/deploy.yml`; switch it off with the
     repo variable `PAGES_HOURLY=off` once Vercel is live.
-- **Extras** (nicer title/teaser, guest line, photos, curated links, topic tags) are optional and live in the
-  `curated` list in `src/data/shows/offshore.ts` / `dreamChasers.ts`, matched by `libsynId`. Episodes without
+- **Photos**: images Paul puts in an episode's Libsyn show notes show up as its photos, linked full size from
+  Libsyn (an image repeated across 3+ episodes is treated as a logo and skipped). They have no captions unless
+  added in the episode's `photoNotes`, keyed by file name, e.g. `'MQ5.jpg': { caption: 'Under sail' }`.
+- **Extras** (nicer title/teaser, guest line, photo captions, extra photos not on Libsyn, curated links, topic
+  tags) are optional and live in the `curated` list in `src/data/shows/offshore.ts` / `dreamChasers.ts`, matched
+  by `libsynId`. Episodes without
   extras are tagged for the topic buttons by each filter's `match` keywords.
 - **Transcripts from Libsyn**: when Paul adds a transcript to an episode in Libsyn, the feed lists it
   (`<podcast:transcript>`). `npm run episodes` downloads it, turns the captions into paragraphs

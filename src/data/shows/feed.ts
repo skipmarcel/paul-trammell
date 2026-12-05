@@ -1,4 +1,4 @@
-import type { ShowEpisode, TopicFilter } from './types';
+import type { EpisodePhoto, ShowEpisode, TopicFilter } from './types';
 
 /** An episode as scripts/fetch-episodes.mjs writes it from the Libsyn feed (no tags yet). */
 export type FeedEpisode = Omit<ShowEpisode, 'tags' | 'guest' | 'subtitle'>;
@@ -31,6 +31,7 @@ export function mergeEpisodes(
     return {
       ...ep,
       ...extra,
+      photos: combinePhotos(ep.photos, extra),
       number: ep.number || extra.number,
       date: ep.date,
       libsynId: ep.libsynId,
@@ -38,6 +39,14 @@ export function mergeEpisodes(
       tags,
     };
   });
+}
+
+/** The feed's Libsyn photos with their hand-written captions, then hand-added photos; placeholders only if nothing else. */
+function combinePhotos(fromFeed: EpisodePhoto[], extra: ShowEpisode): EpisodePhoto[] {
+  const notes = extra.photoNotes ?? {};
+  const named = fromFeed.map((p) => ({ ...p, ...notes[p.src?.split('/').pop() ?? ''] }));
+  const all = [...named, ...extra.photos];
+  return all.some((p) => p.src) ? all.filter((p) => p.src) : all;
 }
 
 /** 332 → "330+" */
