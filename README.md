@@ -71,7 +71,7 @@ src/
       sections/     Hero, Podcasts, Books, ShortStories, LifeAboard, GetInvolved
     windflower/
       WindflowerPage.tsx
-      sections/     WindflowerHero, TheBoat, PortsOfCall, Logbook, FollowVoyage
+      sections/     WindflowerHero, TheBoat, PortsOfCall, Logbook, Newfoundland
 ```
 
 Each section is a component with a co-located `*.module.css`.

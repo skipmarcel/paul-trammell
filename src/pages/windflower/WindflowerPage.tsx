@@ -4,7 +4,6 @@ import { TheBoat } from './sections/TheBoat';
 import { PortsOfCall } from './sections/PortsOfCall';
 import { Logbook } from './sections/Logbook';
 import { Newfoundland } from './sections/Newfoundland';
-import { FollowVoyage } from './sections/FollowVoyage';
 
 export function WindflowerPage() {
   useDocumentTitle('Windflower — The Logbook · Paul Trammell');
@@ -16,7 +15,6 @@ export function WindflowerPage() {
       <PortsOfCall />
       <Logbook />
       <Newfoundland />
-      <FollowVoyage />
     </>
   );
 }
