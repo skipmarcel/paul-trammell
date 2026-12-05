@@ -12,7 +12,7 @@ export function Books() {
   return (
     <section id="books" className={styles.section}>
       <Container className={styles.stack}>
-        <SectionHeader eyebrow="02 — The books" title="Thrillers, voyages, and true stories." />
+        <SectionHeader eyebrow="02 — The books" title="Thrillers, voyages, and true stories" />
 
         <div className={styles.card}>
           <article className={styles.featured}>
