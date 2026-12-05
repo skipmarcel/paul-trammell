@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/Button';
 import { DownloadIcon } from '@/components/ui/icons';
 import { PhotoViewer, type ViewerPhoto } from '@/components/ui/PhotoViewer';
 import { LibsynPlayer } from './LibsynPlayer';
+import { TranscriptBox } from './TranscriptBox';
 import styles from './EpisodeCard.module.css';
 
 interface EpisodeCardProps {
@@ -29,7 +30,10 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
     [ep.photos, ep.title, guestLine],
   );
   const hasDetails =
-    Boolean(ep.notes || ep.transcript) || ep.topics.length > 0 || ep.links.length > 0 || ep.photos.length > 0;
+    Boolean(ep.notes || ep.transcript || ep.hasTranscript) ||
+    ep.topics.length > 0 ||
+    ep.links.length > 0 ||
+    ep.photos.length > 0;
 
   return (
     <article className={styles.card} aria-labelledby={`${panelId}-title`}>
@@ -58,7 +62,11 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
           onClick={() => setOpen((o) => !o)}
         >
           <span>
-            {open ? 'Hide show notes' : ep.transcript ? 'Show notes, transcript & links' : 'Show notes, photos & links'}
+            {open
+              ? 'Hide show notes'
+              : ep.transcript || ep.hasTranscript
+                ? 'Show notes, transcript & links'
+                : 'Show notes, photos & links'}
           </span>
           <svg
             width="18"
@@ -87,16 +95,6 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
                   {para}
                 </p>
               ))}
-            </section>
-          )}
-
-          {ep.transcript && (
-            <section>
-              <h4 className={styles.label}>Transcript</h4>
-              <Button to={ep.transcript} variant="outline" size="sm" download={transcriptFileName(ep)}>
-                <DownloadIcon size={16} aria-hidden="true" />
-                Download transcript (PDF)
-              </Button>
             </section>
           )}
 
@@ -178,6 +176,22 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
               </ul>
             </section>
           )}
+
+          {/* Last, so the notes, links and photos come first; the box scrolls on its own. */}
+          {(ep.hasTranscript || ep.transcript) && (
+            <section className={styles.transcript}>
+              <h4 className={styles.label}>Transcript</h4>
+              {ep.hasTranscript && ep.libsynId && (
+                <TranscriptBox libsynId={ep.libsynId} title={ep.title} fileName={transcriptFileName(ep, 'txt')} />
+              )}
+              {ep.transcript && (
+                <Button to={ep.transcript} variant="outline" size="sm" download={transcriptFileName(ep, 'pdf')}>
+                  <DownloadIcon size={16} aria-hidden="true" />
+                  Download transcript (PDF)
+                </Button>
+              )}
+            </section>
+          )}
         </div>
       )}
 
@@ -187,7 +201,7 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
 }
 
 /** "Ep 332 - Marcello Quierolo, Global Solo Challenge Entrant - transcript.pdf" */
-function transcriptFileName(ep: ShowEpisode) {
+function transcriptFileName(ep: ShowEpisode, ext: 'pdf' | 'txt') {
   const title = ep.title.replace(/[\\/:*?"<>|]+/g, '').trim();
-  return `${ep.number > 0 ? `Ep ${ep.number} - ` : ''}${title} - transcript.pdf`;
+  return `${ep.number > 0 ? `Ep ${ep.number} - ` : ''}${title} - transcript.${ext}`;
 }

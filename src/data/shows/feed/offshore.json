@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T15:40:02.467Z",
+  "fetchedAt": "2026-12-05T17:11:06.194Z",
   "total": 332,
   "episodes": [
     {
@@ -33,7 +33,8 @@
       "links": [],
       "photos": [],
       "libsynId": "43797884",
-      "url": "https://paultrammell.libsyn.com/marcello-quierolo-global-solo-challenge-entrant"
+      "url": "https://paultrammell.libsyn.com/marcello-quierolo-global-solo-challenge-entrant",
+      "hasTranscript": true
     },
     {
       "number": 331,
@@ -96,8 +97,8 @@
       "season": 7,
       "date": "Nov 16, 2026",
       "title": "Stay Real, Stay Gone: Rick Page",
-      "teaser": "Rick Page's first book \"Get Real, Get Gone\" was a major influence in my becoming a nomadic sailor, in my choice of boats, and in the way I think about sailing and living aboard.",
-      "notes": "Rick Page's first book \"Get Real, Get Gone\" was a major influence in my becoming a nomadic sailor, in my choice of boats, and in the way I think about sailing and living aboard. His latest book, \"Stay Real, Stay Gone,\" is a continuation on the theme. Rick has a background in Disaster Engineering, and thinks a lot about the design elements that make offshore sailboats seaworthy (or not).",
+      "teaser": "Rick Page's first book \" Get Real, Get Gone \" was a major influence in my becoming a nomadic sailor, in my choice of boats, and in the way I think about sailing and living aboard.",
+      "notes": "Rick Page's first book \" Get Real, Get Gone \" was a major influence in my becoming a nomadic sailor, in my choice of boats, and in the way I think about sailing and living aboard. His latest book, \" Stay Real, Stay Gone ,\" is a continuation on the theme. Rick has a background in Disaster Engineering, and thinks a lot about the design elements that make offshore sailboats seaworthy (or not).",
       "topics": [
         "Learning to sail",
         "Horses",
@@ -127,13 +128,26 @@
         "Teak",
         "Rain",
         "Watermakers",
-        "\"The Magic of the Swatchways",
+        "\" The Magic of the Swatchways",
         "\" steering a long-keel boat in close quarters",
         "Using staysails",
         "Rick's dream boat",
         "Tom Cunliffe"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "Get Real, Get Gone",
+          "url": "https://www.amazon.com/Get-Real-Gone-Become-Forever-ebook/dp/B012BYBDD0/ref=sr_1_2?crid=2X9NVKLN2PL1K&dib=eyJ2IjoiMSJ9.4CzL9getDHpcEbJv8y9lK1PDzUa2-POpZP-kEolvp2OQY1FjZuugpQF-pmP6-gGpNTZQEix88ukL6tmINED390CpDMR7OQTJ8FFGLoT0tDoFGETkzfk5S0p5fooNft2QQ_UURaUFDBCw-GmRSGLvCpZ9rP1RyPRsXCgf_81jpPUHpkexO4aQ69E9Rl8RwHuBD4mm0cwZzXFTAztUq0rbte58ZpgC3a8HvblyM_B05B8.2ql-YhbQ1i-5apoI3avz5VDRTPEvb1WCJDZAYCykTnA&dib_tag=se&keywords=Rick%2BPage&qid=1794763905&s=digital-text&sprefix=rick%2Bpage%2Cdigital-text%2C305&sr=1-2&th=1"
+        },
+        {
+          "label": "Stay Real, Stay Gone",
+          "url": "https://www.amazon.com/Stay-Real-Gone-transformational-downsize-ebook/dp/B09L5K4KWJ/?_encoding=UTF8&pd_rd_w=XV7cU&content-id=amzn1.sym.ac827e48-2948-4721-83ef-3e7648ac35cb&pf_rd_p=ac827e48-2948-4721-83ef-3e7648ac35cb&pf_rd_r=135-7956863-7967203&pd_rd_wg=tCKtT&pd_rd_r=135f7e9a-fb5e-4205-ba16-ec46555679a4"
+        },
+        {
+          "label": "The Magic of the Swatchways",
+          "url": "https://bookshop.org/a/99304/9780713656916"
+        }
+      ],
       "photos": [],
       "libsynId": "43760474",
       "url": "https://paultrammell.libsyn.com/stay-real-stay-gone-rick-page"

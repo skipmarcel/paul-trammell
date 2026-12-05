@@ -39,6 +39,8 @@ export interface ShowEpisode {
   url?: string;
   /** Transcript PDF URL. Set automatically from src/data/shows/transcripts/ (see transcripts.ts); don't set by hand. */
   transcript?: string;
+  /** Libsyn has a transcript for this episode (saved by `npm run episodes`; text loads via transcriptText.ts). */
+  hasTranscript?: boolean;
 }
 
 /** A topic button on a show page. */

@@ -6,6 +6,8 @@
  *   src/data/shows/feed/dreamChasers.json   latest 15 Dream Chasers episodes + total count
  *   src/data/shows/feed/offshore-ggr.json   older Golden Globe Race interviews (lazy-loaded by "GGR Interviews")
  *   src/data/shows/feed/counts.json         episode totals for the home page stats (kept tiny on purpose)
+ *   src/data/shows/feed/transcripts/*.json  transcripts of those episodes, from the feed's <podcast:transcript>
+ *                                           (one file per Libsyn id, loaded only when someone opens the show notes)
  *   public/episode-version.json             newest episode id per show in this build (for the hourly Vercel check)
  *
  *   npm run episodes
@@ -18,10 +20,12 @@
  * Hand-written extras (photos, links, nicer titles) live in src/data/shows/offshore.ts and
  * dreamChasers.ts and are merged in by Libsyn id at runtime, not here.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { LIMIT, SHOWS, VERSION_FILE, fetchFeed, itemId } from './feeds.config.mjs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { LIMIT, SHOWS, VERSION_FILE, fetchFeed, itemId, transcriptCount, transcriptOf } from './feeds.config.mjs';
+import { transcriptParagraphs } from './transcripts.mjs';
 
 const OUT_DIR = new URL('../src/data/shows/feed/', import.meta.url);
+const TRANSCRIPT_DIR = new URL('transcripts/', OUT_DIR);
 const PUBLIC_DIR = new URL('../public/', import.meta.url);
 
 // ── GGR collection (Offshore only) ─────────────────────────────────────────────────────────────
@@ -59,7 +63,10 @@ const tag = (xml, name) => {
   const m = xml.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`));
   return m ? decode(m[1]).trim() : '';
 };
-const text = (html) => decode(html.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+const text = (html) =>
+  decode(html.replace(/<[^>]+>/g, ' '))
+    .replace(/\s+/g, ' ')
+    .trim();
 const firstSentence = (s) => (s.match(/^.*?[.!?](\s|$)/)?.[0] ?? s).trim();
 const formatDate = (d) =>
   new Date(d).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
@@ -81,7 +88,10 @@ function parseItem(item) {
         .filter((t) => t && t.length < 80)
         .map((t) => t[0].toUpperCase() + t.slice(1))
     : [];
-  const about = body.filter((p) => p !== talk).map(text).filter(Boolean);
+  const about = body
+    .filter((p) => p !== talk)
+    .map(text)
+    .filter(Boolean);
   const links = body
     .flatMap((p) => [...p.matchAll(/<a[^>]+href=\s*"([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)])
     .map(([, url, label]) => ({ label: text(label) || url, url: url.trim() }))
@@ -110,17 +120,50 @@ function write(name, data) {
   writeFileSync(new URL(name, OUT_DIR), JSON.stringify(data, null, 2) + '\n');
 }
 
+// ── Transcripts ────────────────────────────────────────────────────────────────────────────────
+/** Libsyn ids whose transcript file this run kept or wrote; any other saved transcript is removed at the end. */
+const keptTranscripts = new Set();
+
+/**
+ * Save an episode's transcript as paragraphs and mark the episode `hasTranscript`. Only done for episodes
+ * the site shows (the latest 15 and the GGR collection). If the file can't be fetched, the last saved
+ * copy is kept.
+ */
+async function addTranscript(ep, transcript) {
+  if (!transcript || !ep.libsynId) return;
+  const file = new URL(`${ep.libsynId}.json`, TRANSCRIPT_DIR);
+  try {
+    const res = await fetch(transcript.url, { headers: { 'user-agent': 'paul-trammell-site episode sync' } });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const paragraphs = transcriptParagraphs(await res.text(), transcript.type);
+    if (paragraphs.length === 0) throw new Error('empty transcript');
+    writeFileSync(file, JSON.stringify({ source: transcript.url, paragraphs }, null, 1) + '\n');
+  } catch (err) {
+    console.warn(
+      `transcript for ${ep.libsynId} (${ep.title}): ${err.message}.${existsSync(file) ? ' Keeping the saved copy.' : ''}`,
+    );
+    if (!existsSync(file)) return;
+  }
+  keptTranscripts.add(ep.libsynId);
+  ep.hasTranscript = true;
+}
+
 // ── Run ────────────────────────────────────────────────────────────────────────────────────────
-mkdirSync(OUT_DIR, { recursive: true });
+mkdirSync(TRANSCRIPT_DIR, { recursive: true });
 let failedWithoutFallback = false;
 const counts = {};
+const transcripts = {};
 
 for (const show of SHOWS) {
   const file = `${show.key}.json`;
   try {
     const items = await fetchFeed(show.feed);
     const episodes = items.map(parseItem); // feeds are newest first
-    write(file, { fetchedAt: new Date().toISOString(), total: episodes.length, episodes: episodes.slice(0, LIMIT) });
+    const transcriptFor = new Map(items.map((item, i) => [episodes[i], transcriptOf(item)]));
+    transcripts[show.key] = transcriptCount(items);
+    const latest = episodes.slice(0, LIMIT);
+    for (const ep of latest) await addTranscript(ep, transcriptFor.get(ep));
+    write(file, { fetchedAt: new Date().toISOString(), total: episodes.length, episodes: latest });
     console.log(`${show.key}: ${episodes.length} in feed, wrote latest ${Math.min(LIMIT, episodes.length)}`);
     counts[show.key] = episodes.length;
 
@@ -131,15 +174,32 @@ for (const show of SHOWS) {
         const title = ep.title.toLowerCase();
         return GGR_TITLE.test(ep.title) || GGR_SAILORS.some((n) => title.includes(n.toLowerCase()));
       });
+      for (const ep of ggr) await addTranscript(ep, transcriptFor.get(ep));
       write('offshore-ggr.json', { fetchedAt: new Date().toISOString(), episodes: ggr });
       console.log(`offshore: wrote ${ggr.length} older GGR interviews`);
     }
   } catch (err) {
     const fallback = existsSync(new URL(file, OUT_DIR));
-    console.warn(`${show.key}: couldn't fetch ${show.feed} (${err.message}). ${fallback ? 'Keeping the last saved episodes.' : 'No saved copy!'}`);
+    console.warn(
+      `${show.key}: couldn't fetch ${show.feed} (${err.message}). ${fallback ? 'Keeping the last saved episodes.' : 'No saved copy!'}`,
+    );
     if (!fallback) failedWithoutFallback = true;
+    // Keep this show's saved transcripts too.
+    for (const name of [file, ...(show.key === 'offshore' ? ['offshore-ggr.json'] : [])]) {
+      const saved = new URL(name, OUT_DIR);
+      if (!existsSync(saved)) continue;
+      for (const ep of JSON.parse(readFileSync(saved, 'utf8')).episodes)
+        if (ep.hasTranscript) keptTranscripts.add(ep.libsynId);
+    }
   }
 }
+
+// Remove transcripts of episodes that have left the site.
+for (const name of readdirSync(TRANSCRIPT_DIR)) {
+  if (name.endsWith('.json') && !keptTranscripts.has(name.replace(/\.json$/, '')))
+    rmSync(new URL(name, TRANSCRIPT_DIR));
+}
+if (keptTranscripts.size) console.log(`transcripts: ${keptTranscripts.size} saved`);
 
 // Only rewrite the counts when both feeds answered, so a Libsyn hiccup can't zero a stat.
 if (Object.keys(counts).length === SHOWS.length) write('counts.json', counts);
@@ -150,7 +210,12 @@ for (const show of SHOWS) {
   const file = new URL(`${show.key}.json`, OUT_DIR);
   if (!existsSync(file)) continue;
   const saved = JSON.parse(readFileSync(file, 'utf8'));
-  version.shows[show.key] = { latestId: saved.episodes[0]?.libsynId ?? null, total: saved.total ?? 0 };
+  version.shows[show.key] = {
+    latestId: saved.episodes[0]?.libsynId ?? null,
+    total: saved.total ?? 0,
+    // Episodes in the whole feed with a transcript; null when the feed couldn't be read this run.
+    transcripts: transcripts[show.key] ?? null,
+  };
 }
 writeFileSync(new URL(VERSION_FILE, PUBLIC_DIR), JSON.stringify(version, null, 2) + '\n');
 

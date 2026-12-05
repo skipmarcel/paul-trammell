@@ -20,6 +20,22 @@ export const episodeItems = (xml) =>
 
 export const itemId = (item) => item.match(/<libsyn:item-id>\s*(\d+)\s*</)?.[1];
 
+/**
+ * An episode's transcript from the feed (<podcast:transcript url type>), or null. When an episode lists
+ * several, prefer captions (VTT/SRT), which Libsyn makes, then JSON, HTML and plain text.
+ */
+export function transcriptOf(item) {
+  const found = [...item.matchAll(/<podcast:transcript\b([^>]*)\/?>/g)].map(([, attrs]) => ({
+    url: attrs.match(/\burl\s*=\s*"([^"]+)"/)?.[1]?.replace(/&amp;/g, '&'),
+    type: attrs.match(/\btype\s*=\s*"([^"]+)"/)?.[1] ?? '',
+  }));
+  const rank = (t) => ['vtt', 'srt', 'json', 'html', 'plain'].findIndex((k) => t.type.includes(k)) >>> 0;
+  return found.filter((t) => t.url).sort((a, b) => rank(a) - rank(b))[0] ?? null;
+}
+
+/** How many episodes in a feed have a transcript (so the hourly check rebuilds when Paul adds one). */
+export const transcriptCount = (items) => items.filter((item) => transcriptOf(item)).length;
+
 export async function fetchFeed(url) {
   const res = await fetch(url, { headers: { 'user-agent': 'paul-trammell-site episode sync' } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
