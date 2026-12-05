@@ -318,11 +318,11 @@ export const dreamChasersShow: ShowConfig = {
     { label: 'YouTube', url: 'https://www.youtube.com/channel/UCmeR3_HToyYxshN9lc3Jq4A' },
   ],
   support: [
+    { label: 'Support on Patreon', url: 'http://patreon.com/DreamChasersandEccentrics' },
     {
       label: 'Donate via PayPal',
       url: 'https://www.paypal.com/donate/?business=4EEXYSR4NKCH8&no_recurring=0&currency_code=USD',
     },
-    { label: 'Support on Patreon', url: 'http://patreon.com/DreamChasersandEccentrics' },
   ],
   filters,
   archiveUrl: 'https://dreamchasersandeccentrics.libsyn.com/site',

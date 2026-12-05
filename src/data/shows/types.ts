@@ -60,7 +60,7 @@ export interface ShowConfig {
   artwork: string;
   /** "Listen on" buttons under the episode list (Apple Podcasts, Spotify, YouTube). */
   listen: LinkItem[];
-  /** Support links in the hero (Patreon, PayPal…). The last renders as the red primary. */
+  /** Support links in the hero (Patreon, PayPal…). The first renders as the red primary. */
   support: LinkItem[];
   filters: TopicFilter[];
   /** The latest episodes from the Libsyn feed (15, Paul's limit), shown under "All topics". */

@@ -268,12 +268,12 @@ export const offshoreShow: ShowConfig = {
     { label: 'YouTube', url: 'https://www.youtube.com/user/paulwtrammell' },
   ],
   support: [
+    { label: 'Support on Patreon', url: 'http://patreon.com/paultrammell' },
     // Same PayPal account as the Dream Chasers page.
     {
       label: 'Donate via PayPal',
       url: 'https://www.paypal.com/donate/?business=4EEXYSR4NKCH8&no_recurring=0&currency_code=USD',
     },
-    { label: 'Support on Patreon', url: 'http://patreon.com/paultrammell' },
   ],
   filters,
   archiveUrl: 'https://offshoresailingandcruising.libsyn.com/',

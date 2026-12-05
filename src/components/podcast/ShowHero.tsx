@@ -13,8 +13,7 @@ interface ShowHeroProps {
 /** Show artwork, title and description, a player for the latest episode, and the support links. */
 export function ShowHero({ show }: ShowHeroProps) {
   const latest = show.episodes[0];
-  const primarySupport = show.support[show.support.length - 1];
-  const otherSupport = show.support.slice(0, -1);
+  const [primarySupport, ...otherSupport] = show.support;
 
   return (
     <section className={styles.hero} aria-labelledby="show-title">
@@ -35,17 +34,17 @@ export function ShowHero({ show }: ShowHeroProps) {
               <p className={styles.description}>{show.description}</p>
               <div className={styles.links}>
                 <span className={styles.support}>
-                  {otherSupport.map((l) => (
-                    <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer" className={styles.pillOutline}>
-                      {l.label}
-                    </a>
-                  ))}
                   {primarySupport && (
                     <a href={primarySupport.url} target="_blank" rel="noopener noreferrer" className={styles.pillPrimary}>
                       <HeartIcon size={16} />
                       {primarySupport.label}
                     </a>
                   )}
+                  {otherSupport.map((l) => (
+                    <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer" className={styles.pillOutline}>
+                      {l.label}
+                    </a>
+                  ))}
                 </span>
               </div>
             </div>
