@@ -14,7 +14,7 @@ export function TheBoat() {
         <div className={styles.copy}>
           <Eyebrow>The boat</Eyebrow>
           <h2 id="boat-title" className={styles.title}>
-            A 40-foot bluewater cutter, built to go anywhere.
+            A 40-foot bluewater cutter, built to go anywhere
           </h2>
           <p className={styles.text}>
             Windflower is a{' '}

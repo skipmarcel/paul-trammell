@@ -20,7 +20,7 @@ export function LifeAboard() {
 
         <div className={styles.copy}>
           <Eyebrow tone="teal">04 — Life aboard</Eyebrow>
-          <h2 className={styles.title}>Home is a 40-foot sailboat named Windflower.</h2>
+          <h2 className={styles.title}>Home is a 40-foot sailboat named Windflower</h2>
           <p className={styles.text}>
             I grew up in Charleston, West Virginia, studied biology, taught school, played in bands, and spent 23 years
             in St. Augustine. Then I quit drinking, bought a boat, and kept going.

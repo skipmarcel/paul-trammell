@@ -45,7 +45,7 @@ export const bioIntro = {
   eyebrow: 'Bio',
   title: 'Paul Trammell',
   tagline: 'Author, sailor, podcaster',
-  lead: 'Biologist, carpenter, bass player, and since 2015, a sober sailor and writer living aboard Windflower.',
+  lead: 'Biologist, carpenter, bass player, and since 2015, a sober sailor and writer living aboard Windflower',
   facts: [
     { label: 'Grew up', value: 'Charleston, West Virginia' },
     { label: 'Studied', value: 'Biology, FIT and West Virginia University' },

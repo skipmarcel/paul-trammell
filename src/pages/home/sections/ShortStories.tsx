@@ -24,7 +24,7 @@ export function ShortStories() {
       <Container className={styles.inner}>
         <div className={styles.copy}>
           <Eyebrow>03 — Short stories</Eyebrow>
-          <h2 className={styles.title}>A new short story on the first of every month. Free.</h2>
+          <h2 className={styles.title}>A new short story on the first of every month – Free</h2>
           <p className={styles.lead}>
             Join the newsletter for monthly fiction, book reviews and poems, updates from aboard Windflower, and advance
             reader copies of new books before they’re published.

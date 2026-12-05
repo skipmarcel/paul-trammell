@@ -30,7 +30,7 @@ export function Logbook() {
     <section id="log" className={styles.section}>
       <Container className={styles.stack}>
         <div className={styles.header}>
-          <SectionHeader eyebrow="The log" title="From the cockpit." />
+          <SectionHeader eyebrow="The log" title="From the cockpit" />
           <SegmentedControl label="Filter by leg" options={filters} value={selected} onChange={setSelected} />
         </div>
 
