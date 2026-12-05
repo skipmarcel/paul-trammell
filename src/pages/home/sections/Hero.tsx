@@ -27,7 +27,7 @@ export function Hero() {
         <div className={styles.copy}>
           <Eyebrow tone="teal">Author · Sailor · Podcaster</Eyebrow>
           <h1 id="hero-title" className={styles.title}>
-            Stories from the open water.
+            Stories from the open water
           </h1>
           <p className={styles.lead}>
             I write novels, host two interview podcasts, and live aboard Windflower, a 1972 Cartwright 40, sailing the
