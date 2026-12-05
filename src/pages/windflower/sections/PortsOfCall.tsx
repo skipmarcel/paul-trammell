@@ -11,13 +11,13 @@ export function PortsOfCall() {
           tone="dark"
           eyebrow="The route so far"
           title="Ports of call"
-          intro="Every stop since Windflower left Massachusetts. Pick a leg below to read the log."
+          intro="Where Windflower has sailed since 2021."
         />
         <ol className={styles.route}>
           {ports.map((port, i) => {
             const isCurrent = i === ports.length - 1;
             return (
-              <li key={port.name} className={styles.port} aria-current={isCurrent ? 'location' : undefined}>
+              <li key={`${port.when}-${port.name}`} className={styles.port} aria-current={isCurrent ? 'location' : undefined}>
                 <div className={styles.track}>
                   <span className={`${styles.dot} ${isCurrent ? styles.dotCurrent : ''}`} aria-hidden="true" />
                   <span className={styles.line} aria-hidden="true" />

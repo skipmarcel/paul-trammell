@@ -29,15 +29,20 @@ export const refit: string[] = [
 
 /** `href` links a stop to a section further down the page. */
 export const ports: { when: string; name: string; href?: string }[] = [
-  { when: 'Oct 2019', name: 'Massachusetts' },
-  { when: 'Fall 2019', name: 'Chesapeake Bay' },
-  { when: 'Dec 2019', name: 'Beaufort, NC' },
-  { when: 'Jan 2020', name: 'Eleuthera' },
-  { when: 'Spring 2020', name: 'The Abacos' },
-  { when: 'May 2020', name: 'St. Augustine' },
-  // The book says summer 2022 (it was published in 2023).
-  { when: 'Summer 2022', name: 'Newfoundland', href: '#newfoundland' },
-  { when: 'Now', name: 'Panama' },
+  // Paul's list, Dec 2026.
+  { when: 'Jan 2021', name: 'The Bahamas' },
+  { when: 'Apr 2021', name: 'San Andrés, Colombia' },
+  { when: 'May 2021', name: 'Bocas del Toro, Panama' },
+  { when: 'Nov 2021', name: 'Port Antonio, Jamaica' },
+  { when: 'Dec 2021', name: 'Great Inagua, The Bahamas' },
+  { when: 'Mar 2022', name: 'St. Augustine, FL' },
+  { when: 'May 2022', name: 'Maine' },
+  { when: 'Jun 2022', name: 'Lunenburg, Nova Scotia, Canada' },
+  { when: 'Jun 2022', name: 'Newfoundland', href: '#newfoundland' },
+  { when: 'Sep – Dec 2022', name: 'Various ports to Melbourne, FL' },
+  { when: 'Feb 2023', name: 'The Bahamas' },
+  { when: 'May 2023', name: 'Bocas del Toro, Panama' },
+  { when: 'Now', name: 'Various ports within Panama' },
 ];
 
 export interface LogPhoto {
