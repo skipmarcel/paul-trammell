@@ -11,7 +11,12 @@ export function Podcasts() {
       <Container className={styles.stack}>
         <SectionHeader
           eyebrow="01 — The podcasts"
-          title="Two shows. New conversations every week."
+          title={
+            <>
+              <span className={styles.titleMain}>Two shows</span>
+              <span className={styles.titleSub}>New conversations every week</span>
+            </>
+          }
           intro="One for sailors heading offshore. One for anyone living life by their own design."
         />
 

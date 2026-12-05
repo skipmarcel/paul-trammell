@@ -8,6 +8,17 @@
   gap: 40px;
 }
 
+/* Heading on two lines: "Two shows" with a slightly smaller line below it. */
+.titleMain,
+.titleSub {
+  display: block;
+}
+
+.titleSub {
+  margin-top: 6px;
+  font-size: 0.72em;
+}
+
 .shows {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
