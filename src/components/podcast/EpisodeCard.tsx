@@ -1,7 +1,8 @@
-import { useId, useState } from 'react';
+import { useId, useMemo, useState } from 'react';
 import type { ShowEpisode } from '@/data/shows/types';
 import { Button } from '@/components/ui/Button';
 import { DownloadIcon } from '@/components/ui/icons';
+import { PhotoViewer, type ViewerPhoto } from '@/components/ui/PhotoViewer';
 import { LibsynPlayer } from './LibsynPlayer';
 import styles from './EpisodeCard.module.css';
 
@@ -18,6 +19,15 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
   const [open, setOpen] = useState(defaultOpen);
   const panelId = useId();
   const guestLine = [ep.guest, ep.subtitle].filter(Boolean).join(' · ');
+  // Photos open full size in the viewer (placeholders without a file don't).
+  const [viewing, setViewing] = useState<number | null>(null);
+  const viewerPhotos = useMemo<ViewerPhoto[]>(
+    () =>
+      ep.photos
+        .filter((p) => p.src)
+        .map((p) => ({ src: p.src!, alt: p.caption, title: p.caption, place: guestLine || undefined, note: ep.title })),
+    [ep.photos, ep.title, guestLine],
+  );
   const hasDetails =
     Boolean(ep.notes || ep.transcript) || ep.topics.length > 0 || ep.links.length > 0 || ep.photos.length > 0;
 
@@ -47,7 +57,9 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
           aria-controls={panelId}
           onClick={() => setOpen((o) => !o)}
         >
-          <span>{open ? 'Hide show notes' : ep.transcript ? 'Show notes, transcript & links' : 'Show notes, photos & links'}</span>
+          <span>
+            {open ? 'Hide show notes' : ep.transcript ? 'Show notes, transcript & links' : 'Show notes, photos & links'}
+          </span>
           <svg
             width="18"
             height="18"
@@ -141,12 +153,19 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
                   <li key={p.caption}>
                     <figure className={styles.figure}>
                       {p.src ? (
-                        <img
-                          src={p.src}
-                          alt={p.caption}
-                          loading="lazy"
-                          className={p.kind === 'book' ? styles.book : styles.photo}
-                        />
+                        <button
+                          type="button"
+                          className={`${styles.thumb} ${p.kind === 'book' ? styles.thumbBook : ''}`}
+                          onClick={() => setViewing(viewerPhotos.findIndex((v) => v.src === p.src))}
+                          aria-label={`View larger: ${p.caption}`}
+                        >
+                          <img
+                            src={p.src}
+                            alt={p.caption}
+                            loading="lazy"
+                            className={p.kind === 'book' ? styles.book : styles.photo}
+                          />
+                        </button>
                       ) : (
                         <div className={`${styles.placeholder} ${p.kind === 'book' ? styles.book : styles.photo}`}>
                           [Photo from Paul]
@@ -161,6 +180,8 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
           )}
         </div>
       )}
+
+      {viewerPhotos.length > 0 && <PhotoViewer photos={viewerPhotos} index={viewing} onChange={setViewing} />}
     </article>
   );
 }

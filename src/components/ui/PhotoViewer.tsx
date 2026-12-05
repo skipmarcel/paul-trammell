@@ -35,7 +35,7 @@ export function PhotoViewer({ photos, index, onChange }: PhotoViewerProps) {
   }, [open]);
 
   const step = (by: number) => {
-    if (index === null) return;
+    if (index === null || photos.length < 2) return;
     onChange((index + by + photos.length) % photos.length);
   };
 
@@ -62,7 +62,12 @@ export function PhotoViewer({ photos, index, onChange }: PhotoViewerProps) {
     >
       {photo && index !== null && (
         <div className={styles.body}>
-          <button type="button" className={`${styles.iconButton} ${styles.close}`} onClick={() => onChange(null)} aria-label="Close">
+          <button
+            type="button"
+            className={`${styles.iconButton} ${styles.close}`}
+            onClick={() => onChange(null)}
+            aria-label="Close"
+          >
             <CloseIcon size={22} />
           </button>
           <figure className={styles.figure}>
@@ -74,17 +79,19 @@ export function PhotoViewer({ photos, index, onChange }: PhotoViewerProps) {
               {photo.note && <span>{photo.note}</span>}
             </figcaption>
           </figure>
-          <div className={styles.controls}>
-            <button type="button" className={styles.iconButton} onClick={() => step(-1)} aria-label="Previous photo">
-              <ArrowLeftIcon size={22} />
-            </button>
-            <span className={styles.counter} aria-live="polite">
-              {index + 1} / {photos.length}
-            </span>
-            <button type="button" className={styles.iconButton} onClick={() => step(1)} aria-label="Next photo">
-              <ArrowLeftIcon size={22} className={styles.flip} />
-            </button>
-          </div>
+          {photos.length > 1 && (
+            <div className={styles.controls}>
+              <button type="button" className={styles.iconButton} onClick={() => step(-1)} aria-label="Previous photo">
+                <ArrowLeftIcon size={22} />
+              </button>
+              <span className={styles.counter} aria-live="polite">
+                {index + 1} / {photos.length}
+              </span>
+              <button type="button" className={styles.iconButton} onClick={() => step(1)} aria-label="Next photo">
+                <ArrowLeftIcon size={22} className={styles.flip} />
+              </button>
+            </div>
+          )}
         </div>
       )}
     </dialog>

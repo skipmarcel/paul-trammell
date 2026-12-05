@@ -160,8 +160,39 @@
 
 .photo,
 .book {
+  display: block;
   width: 100%;
   object-fit: cover;
+}
+
+/* Clickable photo: opens the full-size viewer. */
+.thumb {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  background: none;
+  cursor: zoom-in;
+}
+
+.thumbBook {
+  border-radius: var(--radius-sm);
+  overflow: visible;
+}
+
+.thumb:focus-visible {
+  outline: 3px solid var(--color-teal-dark);
+  outline-offset: 3px;
+}
+
+.thumb .photo {
+  transition: transform 0.4s ease;
+}
+
+.thumb:hover .photo {
+  transform: scale(1.04);
 }
 
 .photo {
