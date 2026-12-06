@@ -22,7 +22,7 @@ export interface Book {
   /** Amazon page. */
   url: string;
   audiobook?: string;
-  /** A YouTube video that goes with the book, shown on the Books page. */
+  /** A YouTube video that goes with the book, shown beside it on the Books page. */
   video?: { youtubeId: string; title: string };
   sample?: BookSample;
   blurb?: string;
@@ -146,6 +146,7 @@ export const books: Book[] = [
     category: 'sailing',
     cover: asset('/images/books/sailing-to-newfoundland.jpg'),
     url: 'https://www.amazon.com/dp/B0BRZXT2H1',
+    video: { youtubeId: '0IVpNZs1cr0', title: 'Sailing Solo from Florida to Maine, Sailing to Newfoundland, Part 1' },
     blurb:
       "In the summer of 2022, I sailed solo from Florida to Newfoundland, stopping along the way in Maine and Nova Scotia. I explored the remote fjords along Newfoundland's south coast, where mountains unchanged for millennia meet the ocean. In this book, I share my adventures and misadventures, and as always, I have included many photographs.",
     praise: {
@@ -160,6 +161,7 @@ export const books: Book[] = [
     category: 'sailing',
     cover: asset('/images/books/journey-to-the-ragged-islands.jpg'),
     url: 'https://www.amazon.com/dp/172688872X',
+    video: { youtubeId: 'fQCaTsFITSY', title: 'Journey to the Ragged Islands, Episode 1' },
     blurb:
       "In 2018, I sailed alone to The Bahamas from St Augustine, Florida in my 30' Dufour Arpege, Sobrius, in search of uninhabited islands, coral reef, surf, and adventure. I found all, and some more so than I anticipated. I wrote this book while I was there, with the hope of sharing the adventure with you.",
   },
@@ -170,6 +172,7 @@ export const books: Book[] = [
     category: 'sailing',
     cover: asset('/images/books/chasing-the-nomadic-dream.jpg'),
     url: 'https://www.amazon.com/dp/B08NZW9QP1',
+    video: { youtubeId: 'Ot_7AgItHqE', title: 'Chasing the Nomadic Dream, Beaufort NC to Eleuthera' },
     blurb:
       "This sailing adventure begins in Massachusetts with the purchase of the author's boat, Windflower, a 1972 Cartwright 40, and follows her south to the Chesapeake, Beaufort, and a seven-day offshore passage to Eleuthera. The author spends four months in The Bahamas, exploring Eleuthera, the Exumas, and the Abacos, as the Covid-19 pandemic begins. Poetic and immersive, but also full of useful information about cruising in The Bahamas.",
   },

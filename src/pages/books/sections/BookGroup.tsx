@@ -22,7 +22,7 @@ export function BookGroup({ id, eyebrow, title, books, tone }: BookGroupProps) {
         <SectionHeader eyebrow={eyebrow} title={title} />
         <ul className={styles.list}>
           {books.map((book) => (
-            <li key={book.id} id={book.id} className={styles.book}>
+            <li key={book.id} id={book.id} className={[styles.book, book.video && styles.hasVideo].filter(Boolean).join(' ')}>
               <img
                 src={book.cover}
                 alt={`${book.title} cover`}
@@ -41,12 +41,6 @@ export function BookGroup({ id, eyebrow, title, books, tone }: BookGroupProps) {
                     <p>“{book.praise.text}”</p>
                     <footer className={styles.praiseAuthor}>— {book.praise.author}</footer>
                   </blockquote>
-                )}
-                {book.video && (
-                  <figure className={styles.video}>
-                    <YouTubePlayer id={book.video.youtubeId} title={book.video.title} />
-                    <figcaption className={styles.videoCaption}>Watch: {book.video.title}</figcaption>
-                  </figure>
                 )}
                 {book.note && (
                   <p className={styles.note}>
@@ -70,6 +64,12 @@ export function BookGroup({ id, eyebrow, title, books, tone }: BookGroupProps) {
                   )}
                 </div>
               </div>
+              {book.video && (
+                <figure className={styles.video}>
+                  <YouTubePlayer id={book.video.youtubeId} title={book.video.title} />
+                  <figcaption className={styles.videoCaption}>Watch: {book.video.title}</figcaption>
+                </figure>
+              )}
             </li>
           ))}
         </ul>
