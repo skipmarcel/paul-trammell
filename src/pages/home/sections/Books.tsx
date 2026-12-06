@@ -19,23 +19,27 @@ export function Books() {
             <img src={featuredBook.cover} alt={`${featuredBook.title} book cover`} className={styles.featuredCover} />
             <div className={styles.featuredBody}>
               <div className={styles.badges}>
-                <span className={styles.badgeNew}>{featuredBook.status}</span>
-                <span className={styles.badgeGenre}>{featuredBook.genre}</span>
+                {featuredBook.status && <span className={styles.badgeNew}>{featuredBook.status}</span>}
+                {featuredBook.genre && <span className={styles.badgeGenre}>{featuredBook.genre}</span>}
               </div>
               <h3 className={styles.featuredTitle}>{featuredBook.title}</h3>
               <p className={styles.synopsis}>{featuredBook.synopsis}</p>
-              <blockquote className={styles.quote}>
-                <p>“{featuredBook.quote.text}”</p>
-                <footer className={styles.quoteAuthor}>— {featuredBook.quote.author}</footer>
-              </blockquote>
+              {featuredBook.quote && (
+                <blockquote className={styles.quote}>
+                  <p>“{featuredBook.quote.text}”</p>
+                  <footer className={styles.quoteAuthor}>— {featuredBook.quote.author}</footer>
+                </blockquote>
+              )}
               <div className={styles.actions}>
                 <Button to={featuredBook.url} variant="light">
                   {featuredBook.cta}
                 </Button>
-                <Button to={featuredBook.sample.file} variant="outlineOnDark" download>
-                  <DownloadIcon aria-hidden="true" />
-                  {featuredBook.sample.label} (PDF)
-                </Button>
+                {featuredBook.sample && (
+                  <Button to={featuredBook.sample.file} variant="outlineOnDark" download>
+                    <DownloadIcon aria-hidden="true" />
+                    {featuredBook.sample.label} (PDF)
+                  </Button>
+                )}
               </div>
             </div>
           </article>

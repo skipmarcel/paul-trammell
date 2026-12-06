@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
-    "episodes": "node scripts/fetch-episodes.mjs"
+    "episodes": "node scripts/fetch-episodes.mjs",
+    "content": "node scripts/fetch-content.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

@@ -1,0 +1,38 @@
+{
+  "offshore": [
+    {
+      "label": "Sailboats For Sale",
+      "url": "https://sailboatsforsale.com/",
+      "logo": "https://cdn.sanity.io/images/biyvlawh/production/67d2e2ee6dd3bd6afc27661c5ac3eaad6f440041-323x144.jpg?w=480&fit=max&auto=format"
+    },
+    {
+      "label": "Meridian Marine Electrical",
+      "url": "https://www.meridian-marine-electrical.com/",
+      "logo": "https://cdn.sanity.io/images/biyvlawh/production/5cc16d5bac3824afe3c77081813c664ed18ba4cc-218x70.jpg?w=480&fit=max&auto=format",
+      "contact": {
+        "name": "Owen Murphy",
+        "phone": "+1-561-827-5457"
+      }
+    },
+    {
+      "label": "Sail Libra",
+      "url": "https://www.saillibra.com/",
+      "logo": "https://cdn.sanity.io/images/biyvlawh/production/572df6ae8271db5f56279d1ca31a967643e7e0a7-151x150.jpg?w=480&fit=max&auto=format"
+    },
+    {
+      "label": "Tapio Lehtinen Sailing",
+      "url": "https://www.tapiolehtinensailing.fi/",
+      "logo": "https://cdn.sanity.io/images/biyvlawh/production/b22aac2d5c70e491554f2cac8ad42cf7f9841bb1-274x142.jpg?w=480&fit=max&auto=format"
+    },
+    {
+      "label": "Blu3",
+      "url": "https://www.diveblu3.com/",
+      "logo": "https://cdn.sanity.io/images/biyvlawh/production/8901909d158db552ccfd410c370ca090364bf377-211x213.jpg?w=480&fit=max&auto=format"
+    },
+    {
+      "label": "Signalmate",
+      "url": "https://signalmate.com/",
+      "logo": "https://cdn.sanity.io/images/biyvlawh/production/eabc1e5616d5ce84a15318f9f76c746fd28898c0-229x159.jpg?w=480&fit=max&auto=format"
+    }
+  ]
+}

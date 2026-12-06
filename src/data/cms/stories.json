@@ -1,0 +1,42 @@
+{
+  "storySamples": [
+    {
+      "genre": "Science fiction",
+      "libsynId": "42843785",
+      "title": "Robot Gardener"
+    },
+    {
+      "genre": "Sci-fi thriller",
+      "libsynId": "42420960",
+      "title": "Alexa"
+    }
+  ],
+  "storyArchive": {
+    "href": "https://paultrammell.substack.com/archive",
+    "meta": "Stories, essays, reviews and poems",
+    "title": "Read recent stories on Substack"
+  },
+  "lifeTimeline": [
+    {
+      "text": "Got sober. Started writing.",
+      "year": "2015"
+    },
+    {
+      "text": "Bought Sobrius, a 30-foot 1972 Dufour Arpege.",
+      "year": "2016"
+    },
+    {
+      "text": "Sailed solo to the Ragged Islands, Bahamas.",
+      "year": "2018"
+    },
+    {
+      "highlight": true,
+      "text": "Sold the house. Bought Windflower, a 1972 Cartwright 40.",
+      "year": "2019"
+    },
+    {
+      "text": "Anchored in Panama, recording from the cockpit.",
+      "year": "NOW"
+    }
+  ]
+}

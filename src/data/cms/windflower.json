@@ -1,0 +1,248 @@
+{
+  "ports": [
+    {
+      "when": "Jan 2021",
+      "name": "The Bahamas"
+    },
+    {
+      "when": "Apr 2021",
+      "name": "San Andrés, Colombia"
+    },
+    {
+      "when": "May 2021",
+      "name": "Bocas del Toro, Panama"
+    },
+    {
+      "when": "Nov 2021",
+      "name": "Port Antonio, Jamaica"
+    },
+    {
+      "when": "Dec 2021",
+      "name": "Great Inagua, The Bahamas"
+    },
+    {
+      "when": "Mar 2022",
+      "name": "St. Augustine, FL"
+    },
+    {
+      "when": "May 2022",
+      "name": "Maine"
+    },
+    {
+      "when": "Jun 2022",
+      "name": "Lunenburg, Nova Scotia, Canada"
+    },
+    {
+      "when": "Jun 2022",
+      "name": "Newfoundland",
+      "href": "#newfoundland"
+    },
+    {
+      "when": "Sep – Dec 2022",
+      "name": "Various ports to Melbourne, FL"
+    },
+    {
+      "when": "Feb 2023",
+      "name": "The Bahamas"
+    },
+    {
+      "when": "May 2023",
+      "name": "Bocas del Toro, Panama"
+    },
+    {
+      "when": "Now",
+      "name": "Various ports within Panama"
+    }
+  ],
+  "legs": [
+    {
+      "id": "leg-1",
+      "tab": "Leg 1",
+      "number": "Leg 01",
+      "title": "Massachusetts to the Chesapeake",
+      "when": "October – Fall 2019",
+      "note": "Taking delivery, then the first trip south, with Little Flower strapped to the deck and a new bimini going on at Gloucester Point.",
+      "photos": [
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/087465580374e41aaf0bc12a8f712817a890a503-328x437.jpg?w=1600&fit=max&auto=format",
+          "place": "Massachusetts · Oct 2019",
+          "caption": "Windflower the day I bought her"
+        },
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/ce3a3c4dd684fb3c882ae8e331e3b54db4405d24-378x505.jpg?w=1600&fit=max&auto=format",
+          "place": "Chesapeake Bay · Fall 2019",
+          "caption": "Heading south, Little Flower strapped to the deck"
+        },
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/084f3177922efafd3e5655346ce982303eb86922-385x271.jpg?w=1600&fit=max&auto=format",
+          "place": "Gloucester Point, VA",
+          "caption": "The new bimini, from above"
+        },
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/f4818f84d98ba519ebc209b1497059c2c45430a4-468x348.jpg?w=1600&fit=max&auto=format",
+          "place": "Gloucester Point, VA",
+          "caption": "Little Flower, painted red, on the new davits"
+        }
+      ]
+    },
+    {
+      "id": "leg-2",
+      "tab": "Leg 2",
+      "number": "Leg 02",
+      "title": "Down the coast to Beaufort",
+      "when": "December 2019",
+      "note": "From Gloucester Point, Virginia, to Beaufort, North Carolina, to wait for a weather window to cross.",
+      "photos": [
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/ecc989ffd1c59ffc901d8dde2b713ed75fa327df-507x376.jpg?w=1600&fit=max&auto=format",
+          "place": "Gloucester Point → Beaufort",
+          "caption": "Under the red bimini, December 2019"
+        },
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/3dfaec2da0c113c629607fcc780094b1f54b1e6f-484x360.jpg?w=1600&fit=max&auto=format",
+          "place": "Beaufort, NC",
+          "caption": "Sunset at the dock"
+        }
+      ]
+    },
+    {
+      "id": "leg-3",
+      "tab": "Leg 3",
+      "number": "Leg 03",
+      "title": "Offshore to Eleuthera",
+      "when": "Dec 26, 2019 – Jan 1, 2020",
+      "note": "Six days offshore from Beaufort to the Bahamas, arriving in time for the new year.",
+      "photos": [
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/ef83ae9b44fb871c11011ca7266cfca87df5ea36-409x545.jpg?w=1600&fit=max&auto=format",
+          "place": "Offshore · Atlantic",
+          "caption": "Making miles toward the Bahamas"
+        },
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/fb90d36240999a03e3645531e0a9bd635c2b79b1-521x387.jpg?w=1600&fit=max&auto=format",
+          "place": "Offshore · Atlantic",
+          "caption": "Spray on the foredeck"
+        },
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/80483032d8e318ae72e584d2a2b1e1ee7a327c4a-493x366.jpg?w=1600&fit=max&auto=format",
+          "place": "Offshore · Atlantic",
+          "caption": "Evening sky on passage"
+        }
+      ]
+    },
+    {
+      "id": "bahamas",
+      "tab": "Bahamas",
+      "number": "Leg 04",
+      "title": "Cruising the Bahamas",
+      "when": "January – April 2020",
+      "note": "Eleuthera, Spanish Wells and the Abacos: anchoring at Fowl Cay and in the slough at Double Breasted Cay.",
+      "photos": [
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/c39e52c6c45c749f0d6bb5a4a9701c4ba4fb1ec7-580x523.jpg?w=1600&fit=max&auto=format",
+          "place": "Meeks Patch, Eleuthera",
+          "caption": "At anchor, January 2020"
+        },
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/22a36724be9c264fc24e8a3c0df86a6d013df6dc-353x471.jpg?w=1600&fit=max&auto=format",
+          "place": "Spanish Wells",
+          "caption": "Up the mast"
+        },
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/aa4e25ac9e884ba2fea8de762de293906d577e64-446x510.jpg?w=1600&fit=max&auto=format",
+          "place": "The Bahamas",
+          "caption": "Little Flower under sail"
+        },
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/2ee1d6d8d410de1ed2333a1494f1ec80f7c45460-1790x1342.jpg?w=1600&fit=max&auto=format",
+          "place": "Fowl Cay, the Abacos",
+          "caption": "Windflower in the shallows"
+        },
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/2264fcfabf3f728631017ccba84aa68a5a11bf48-410x439.jpg?w=1600&fit=max&auto=format",
+          "place": "Hopetown, the Abacos",
+          "caption": "Anchored below the lighthouse"
+        }
+      ]
+    },
+    {
+      "id": "refit",
+      "tab": "Refit",
+      "number": "Leg 05",
+      "title": "Back to St. Augustine for a refit",
+      "when": "May 2020",
+      "note": "Hauled out at Oasis Boatyard for solar, new hatches, a Hydrovane windvane and the radar moved up the mast.",
+      "photos": [
+        {
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/0dbf47916967110387536bc028d205714df3eef1-475x478.jpg?w=1600&fit=max&auto=format",
+          "place": "Oasis Boatyard, St. Augustine",
+          "caption": "On the hard, May 2020"
+        }
+      ]
+    }
+  ],
+  "specs": [
+    {
+      "label": "Designer",
+      "value": "Jerry Cartwright"
+    },
+    {
+      "label": "Rig",
+      "value": "Cutter"
+    },
+    {
+      "label": "Hull",
+      "value": "Long keel"
+    },
+    {
+      "label": "Length overall",
+      "value": "40 ft"
+    },
+    {
+      "label": "Waterline",
+      "value": "30.7 ft"
+    },
+    {
+      "label": "Beam",
+      "value": "11.3 ft"
+    },
+    {
+      "label": "Draft",
+      "value": "5.8 ft"
+    },
+    {
+      "label": "Displacement",
+      "value": "23,500 lb"
+    },
+    {
+      "label": "Ballast",
+      "value": "10,500 lb lead"
+    }
+  ],
+  "refit": [
+    "New bimini",
+    "New hatches",
+    "Solar panels",
+    "Davits",
+    "Hydrovane windvane",
+    "Radar moved up the mast"
+  ],
+  "newfoundland": {
+    "bookId": "sailing-to-newfoundland",
+    "eyebrow": "Summer 2022 · Now a book",
+    "praise": {
+      "author": "John Kretschmer",
+      "authorUrl": "https://www.johnkretschmersailing.com",
+      "intro": "Praise from author and sailing legend John Kretschmer",
+      "text": "\"Journey to Newfoundland\" is one of the best cruising accounts I have read in a long time. Paul Trammell's latest book, describing his single-handed sail from Florida to Newfoundland, is a wise, inspiring tale that reminds me of Rockwell Kent's classic, \"N by E.\" Trammell writes like he lives and sails, with keen attention to detail, a profound respect for nature, deep humility and, best of all, with an almost childlike sense of awe. He never fails to embrace the majesty of this dramatic coast as he pilots his 40' cutter \"Windflower\" into one stunning anchorage after another, not a small task for a single-hander. He sets off on hikes and climbs the rugged edges, determined to find a secret trout pond or just a glimpse of his boat from a higher perspective. Through the course of the book Newfoundland changes from a dreamy destination, to a forbidding land of rock and fog, to a challenging but enchanted cruising ground with some of, in Trammell's words, \"the nicest people in the world.\""
+    },
+    "story": [
+      "In the summer of 2022, I sailed solo from Florida to Newfoundland, stopping along the way in Maine and Nova Scotia. I explored the remote fjords along Newfoundland's south coast, and in the process, fulfilled a goal I set for myself years earlier.",
+      "I was drawn to this area as I was searching for a place where wilderness met the ocean, a place where I could sail and anchor, yet be exposed to raw nature. Newfoundland is unique in this. Few places exist in the world where one can anchor in true wilderness, but the fjords along the south coast are abundant in wilderness, nature, and grandeur. Here, mountains unchanged for millennia meet the ocean.",
+      "Few people live along the central south coast, and there are no roads. The only town along the 60-mile stretch of the coast where I focused my attention is the outport of Francois, accessible only by boat, and where a way of life forgotten by the rest of the world still exists.",
+      "In this book, I share my adventures and misadventures, and as always, I have included many photographs. I hope you enjoy the book as much as I enjoyed the journey."
+    ],
+    "subtitle": "A solo exploration of the south coast fjords",
+    "title": "Sailing to Newfoundland"
+  }
+}

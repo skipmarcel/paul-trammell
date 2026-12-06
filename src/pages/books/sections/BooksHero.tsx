@@ -34,8 +34,8 @@ export function BooksHero() {
           />
           <div className={styles.body}>
             <div className={styles.badges}>
-              <span className={styles.badgeNew}>{featuredBook.status}</span>
-              <span className={styles.badge}>{featuredBook.genre}</span>
+              {featuredBook.status && <span className={styles.badgeNew}>{featuredBook.status}</span>}
+              {featuredBook.genre && <span className={styles.badge}>{featuredBook.genre}</span>}
             </div>
             <h2 className={styles.bookTitle}>{featuredBook.title}</h2>
             <p className={styles.synopsis}>{featuredBook.synopsis}</p>
@@ -60,10 +60,12 @@ export function BooksHero() {
               <Button to={featuredBook.url} variant="light">
                 {featuredBook.cta}
               </Button>
-              <Button to={featuredBook.sample.file} variant="outlineOnDark" download>
-                <DownloadIcon aria-hidden="true" />
-                {featuredBook.sample.label} (PDF)
-              </Button>
+              {featuredBook.sample && (
+                <Button to={featuredBook.sample.file} variant="outlineOnDark" download>
+                  <DownloadIcon aria-hidden="true" />
+                  {featuredBook.sample.label} (PDF)
+                </Button>
+              )}
             </div>
           </div>
         </article>

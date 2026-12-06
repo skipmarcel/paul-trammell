@@ -3,6 +3,7 @@ import type { LinkItem, ShowConfig, ShowEpisode, TopicFilter } from './types';
 import { mergeEpisodes, roundedCount, type Feed } from './feed';
 import { withTranscripts } from './transcripts';
 import feedJson from './feed/offshore.json';
+import sponsorsJson from '../cms/sponsors.json';
 
 const feed = feedJson as Feed;
 
@@ -301,20 +302,5 @@ export interface Sponsor extends LinkItem {
   contact?: { name: string; phone: string };
 }
 
-export const offshoreSponsors: Sponsor[] = [
-  { label: 'Sailboats For Sale', url: 'https://sailboatsforsale.com/', logo: asset('/images/sponsors/sailboats.jpg') },
-  {
-    label: 'Meridian Marine Electrical',
-    url: 'https://www.meridian-marine-electrical.com/',
-    logo: asset('/images/sponsors/meridian.jpg'),
-    contact: { name: 'Owen Murphy', phone: '+1-561-827-5457' },
-  },
-  { label: 'Sail Libra', url: 'https://www.saillibra.com/', logo: asset('/images/sponsors/saillibra.jpg') },
-  {
-    label: 'Tapio Lehtinen Sailing',
-    url: 'https://www.tapiolehtinensailing.fi/',
-    logo: asset('/images/sponsors/tapio.jpg'),
-  },
-  { label: 'Blu3', url: 'https://www.diveblu3.com/', logo: asset('/images/sponsors/blu3.jpg') },
-  { label: 'Signalmate', url: 'https://signalmate.com/', logo: asset('/images/sponsors/signalmate.jpg') },
-];
+/** Edited by Paul in Sanity (Studio → Podcast sponsors); pulled in by `npm run content`. */
+export const offshoreSponsors = sponsorsJson.offshore as Sponsor[];

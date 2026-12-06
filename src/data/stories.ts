@@ -1,3 +1,7 @@
+import cms from './cms/stories.json';
+
+/** Edited by Paul in Sanity (Studio → Short stories & timeline); pulled in by `npm run content`. */
+
 /** Short stories Paul read on Dream Chasers, embedded as players in the newsletter section. */
 export interface StorySample {
   title: string;
@@ -6,17 +10,9 @@ export interface StorySample {
   libsynId: string;
 }
 
-export const storySamples: StorySample[] = [
-  { title: 'Robot Gardener', genre: 'Science fiction', libsynId: '42843785' },
-  { title: 'Alexa', genre: 'Sci-fi thriller', libsynId: '42420960' },
-];
+export const storySamples: StorySample[] = cms.storySamples;
 
-export const storyArchive = {
-  title: 'Read recent stories on Substack',
-  meta: 'Stories, essays, reviews and poems',
-  // The archive page skips the sign-up screen Substack shows on the front page.
-  href: 'https://paultrammell.substack.com/archive',
-};
+export const storyArchive: { title: string; meta: string; href: string } = cms.storyArchive;
 
 export interface TimelineEntry {
   year: string;
@@ -24,10 +20,4 @@ export interface TimelineEntry {
   highlight?: boolean;
 }
 
-export const lifeTimeline: TimelineEntry[] = [
-  { year: '2015', text: 'Got sober. Started writing.' },
-  { year: '2016', text: 'Bought Sobrius, a 30-foot 1972 Dufour Arpege.' },
-  { year: '2018', text: 'Sailed solo to the Ragged Islands, Bahamas.' },
-  { year: '2019', text: 'Sold the house. Bought Windflower, a 1972 Cartwright 40.', highlight: true },
-  { year: 'NOW', text: 'Anchored in Panama, recording from the cockpit.' },
-];
+export const lifeTimeline: TimelineEntry[] = cms.lifeTimeline;
