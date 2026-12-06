@@ -117,7 +117,7 @@ Each show page lists the **latest 15 episodes** from its Libsyn feed (Paul's lim
 
 Paul edits these himself at **https://paultrammell.sanity.studio** (Sanity project `biyvlawh`, dataset `production`):
 books and the Books page (featured book, order, home-page covers), short stories and the life-aboard timeline,
-the Windflower page (ports, logbook, specs, Newfoundland), the Bio page, interviews, and podcast sponsors.
+the Windflower page (ports, logbook, specs, Newfoundland), the Bahamas Fish & Coral page, the Bio page, interviews, and podcast sponsors.
 
 - The Studio's code is in `studio/` (its own `package.json`). Content types are in `studio/schemaTypes/`; the
   sidebar is `studio/structure.ts`. Run it locally with `cd studio && npm install && npm run dev`; publish Studio
@@ -126,7 +126,7 @@ the Windflower page (ports, logbook, specs, Newfoundland), the Bio page, intervi
   public) and writes `src/data/cms/*.json` in the shapes the site's data files export. Every build runs it; if
   Sanity is unreachable, the saved JSON is used. Images and PDFs are served from Sanity's CDN.
 - When Paul publishes, a Sanity webhook calls the Vercel deploy hook, so changes go live in a minute or two.
-- Everything else (podcast pages, Bahamas Fish & Coral, page headings) is still edited in `src/data/` and the
+- Everything else (podcast pages, page headings) is still edited in `src/data/` and the
   components.
 
 ## Known TODOs

@@ -17,6 +17,7 @@ export const structure: StructureResolver = (S) =>
       S.divider(),
       singleton(S, 'stories', 'Short stories & timeline'),
       singleton(S, 'windflower', 'Windflower page'),
+      singleton(S, 'fishCoral', 'Bahamas Fish & Coral page'),
       singleton(S, 'bio', 'Bio page'),
       S.documentTypeListItem('interview').title('Interviews'),
       S.divider(),

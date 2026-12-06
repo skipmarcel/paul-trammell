@@ -1,0 +1,445 @@
+{
+  "lead": "Reef life photographed while snorkeling and diving from Windflower, from the Abacos and Exumas down to the Ragged Islands and Great Inagua.",
+  "hero": {
+    "src": "https://cdn.sanity.io/images/biyvlawh/production/406c237a2f6f9f6708eb438008b7dfeac575d3ac-1600x900.jpg?w=2000&fit=max&auto=format",
+    "alt": "Sunlight on the surface seen from below, with a hogfish and other fish over the reef"
+  },
+  "groups": [
+    {
+      "id": "fish",
+      "eyebrow": "01 · Fish",
+      "title": "Fish, sharks and rays",
+      "photos": [
+        {
+          "id": "9d8cf500c743",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/0ced8681dcd088b9025c16938a85691d3d8556dc-1600x1161.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/0ced8681dcd088b9025c16938a85691d3d8556dc-1600x1161.jpg?w=800&fit=max&auto=format",
+          "name": "Great hammerhead",
+          "scientific": "Sphyrna mokarran"
+        },
+        {
+          "id": "6cf9963352e3",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/ba2cd05a33895b70248d4f39396dd9b020ad92eb-1600x1285.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/ba2cd05a33895b70248d4f39396dd9b020ad92eb-1600x1285.jpg?w=800&fit=max&auto=format",
+          "name": "Spotted eagle ray",
+          "scientific": "Aetobatus narinari",
+          "place": "Angel Cays, Abacos"
+        },
+        {
+          "id": "3c773748f8bd",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/e896d28500294693fb0c5601d815f5b9e1624faa-1584x1600.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/e896d28500294693fb0c5601d815f5b9e1624faa-1584x1600.jpg?w=800&fit=max&auto=format",
+          "name": "Tiger grouper",
+          "scientific": "Mycteroperca tigris",
+          "note": "Known to cause ciguatera poisoning."
+        },
+        {
+          "id": "0347a9e088ee",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/94ce3ad4c66a8505fbc6eeacff4510ce1fcd1eaf-1458x1600.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/94ce3ad4c66a8505fbc6eeacff4510ce1fcd1eaf-1458x1600.jpg?w=800&fit=max&auto=format",
+          "name": "Green moray eel",
+          "scientific": "Gymnothorax funebris"
+        },
+        {
+          "id": "ff2db976def5",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/b03592deb2e82cabb30bc1ed5346d12138cb0f8b-1600x1224.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/b03592deb2e82cabb30bc1ed5346d12138cb0f8b-1600x1224.jpg?w=800&fit=max&auto=format",
+          "name": "Queen angelfish, adult",
+          "scientific": "Holacanthus ciliaris"
+        },
+        {
+          "id": "772ffdc3dd9c",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/a63b49aa5155cf584ab735c1769ccac8e2238bac-1324x1133.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/a63b49aa5155cf584ab735c1769ccac8e2238bac-1324x1133.jpg?w=800&fit=max&auto=format",
+          "name": "Queen angelfish, adult",
+          "scientific": "Holacanthus ciliaris"
+        },
+        {
+          "id": "f702a3f9fba6",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/42110e054a9a5361e91dea7858db37f407de9693-1600x1189.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/42110e054a9a5361e91dea7858db37f407de9693-1600x1189.jpg?w=800&fit=max&auto=format",
+          "name": "Nassau grouper",
+          "scientific": "Epinephelus striatus",
+          "place": "Cat Island"
+        },
+        {
+          "id": "37870aa27ada",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/d4f7f14e3885841a5393b3ee10f036d4e422565e-1600x1221.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/d4f7f14e3885841a5393b3ee10f036d4e422565e-1600x1221.jpg?w=800&fit=max&auto=format",
+          "name": "Nassau grouper",
+          "scientific": "Epinephelus striatus",
+          "place": "Cat Island"
+        },
+        {
+          "id": "c653702847f9",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/786619887c9699d6e6db6eae0d8310fbd09bd75b-1600x1258.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/786619887c9699d6e6db6eae0d8310fbd09bd75b-1600x1258.jpg?w=800&fit=max&auto=format",
+          "name": "Red hind with a cleaner fish on its mouth",
+          "scientific": "Epinephelus guttatus"
+        },
+        {
+          "id": "ce7381891da4",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/cedce01bed7f832ce23fa6317ed2c250dcd2479a-1600x824.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/cedce01bed7f832ce23fa6317ed2c250dcd2479a-1600x824.jpg?w=800&fit=max&auto=format",
+          "name": "Red hind",
+          "scientific": "Epinephelus guttatus"
+        },
+        {
+          "id": "bd66cde34081",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/ac472140369c84d37d1f4d9825264535d082c115-1600x1272.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/ac472140369c84d37d1f4d9825264535d082c115-1600x1272.jpg?w=800&fit=max&auto=format",
+          "name": "Black durgon",
+          "scientific": "Melichthys niger"
+        },
+        {
+          "id": "60538f30ba9f",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/49de878c37e24dc1615657f7c28376b7fa858bbd-1600x1460.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/49de878c37e24dc1615657f7c28376b7fa858bbd-1600x1460.jpg?w=800&fit=max&auto=format",
+          "name": "Foureye butterflyfish",
+          "scientific": "Chaetodon capistratus"
+        },
+        {
+          "id": "5e04e782bca2",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/7f43acb4ae21dd97f02101761611cd1c52d61aec-1600x1034.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/7f43acb4ae21dd97f02101761611cd1c52d61aec-1600x1034.jpg?w=800&fit=max&auto=format",
+          "name": "Spotfin butterflyfish and sergeant major",
+          "scientific": "Chaetodon ocellatus, Abudefduf saxatilis"
+        },
+        {
+          "id": "d32412ca486a",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/7524b2cface5ea86803a716a7498f61e42a8b63e-1600x1113.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/7524b2cface5ea86803a716a7498f61e42a8b63e-1600x1113.jpg?w=800&fit=max&auto=format",
+          "name": "Rock beauty",
+          "scientific": "Holacanthus tricolor"
+        },
+        {
+          "id": "25eebff60ace",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/75eb09e520642ccf752703f54da90cdc06c12177-1600x1264.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/75eb09e520642ccf752703f54da90cdc06c12177-1600x1264.jpg?w=800&fit=max&auto=format",
+          "name": "Spotted moray eel",
+          "scientific": "Gymnothorax moringa",
+          "place": "Hog Cay, Ragged Islands"
+        },
+        {
+          "id": "89e8823bb383",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/0848906aba085de3b66b2c5f867e2be3664a5697-1600x1188.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/0848906aba085de3b66b2c5f867e2be3664a5697-1600x1188.jpg?w=800&fit=max&auto=format",
+          "name": "Spotted trunkfish",
+          "scientific": "Lactophrys bicaudalis",
+          "place": "Great Guana Cay, Exumas"
+        },
+        {
+          "id": "6cbed29e61d8",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/47722d115c8ddf59a18351b66125fa0a954aa845-1600x840.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/47722d115c8ddf59a18351b66125fa0a954aa845-1600x840.jpg?w=800&fit=max&auto=format",
+          "name": "Blue chromis",
+          "scientific": "Chromis cyanea"
+        },
+        {
+          "id": "5fac63b98006",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/76de294a2f31fd09316215a738d0bf26af3bf96c-1600x1334.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/76de294a2f31fd09316215a738d0bf26af3bf96c-1600x1334.jpg?w=800&fit=max&auto=format",
+          "name": "Blue angelfish, juvenile",
+          "scientific": "Holacanthus bermudensis"
+        },
+        {
+          "id": "2393721f9239",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/8adf2910bf04af33b55f4d0abdd3eaf986a0167c-1600x1410.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/8adf2910bf04af33b55f4d0abdd3eaf986a0167c-1600x1410.jpg?w=800&fit=max&auto=format",
+          "name": "Glasseye snapper",
+          "scientific": "Priacanthus cruentatus",
+          "note": "Not really a snapper."
+        },
+        {
+          "id": "c639aeae46b2",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/69345185f8ea73fc1b8b087f9ccde6715b16957c-1588x1600.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/69345185f8ea73fc1b8b087f9ccde6715b16957c-1588x1600.jpg?w=800&fit=max&auto=format",
+          "name": "Yellow jack",
+          "scientific": "Caranx bartholomaei"
+        },
+        {
+          "id": "fa77ec4f31df",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/da4ae855a606de52722e12bca5b63a3f222fe3e3-1600x1129.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/da4ae855a606de52722e12bca5b63a3f222fe3e3-1600x1129.jpg?w=800&fit=max&auto=format",
+          "name": "Caribbean reef octopus",
+          "scientific": "Octopus briareus",
+          "place": "Eleuthera"
+        },
+        {
+          "id": "934aa3f0ded8",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/2dfc8913f863929fa36d350a067d26c1dbdbdea7-1600x1245.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/2dfc8913f863929fa36d350a067d26c1dbdbdea7-1600x1245.jpg?w=800&fit=max&auto=format",
+          "name": "Caribbean reef octopus",
+          "scientific": "Octopus briareus",
+          "place": "Eleuthera"
+        },
+        {
+          "id": "6e4ea27dcd78",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/f773f53bd6d37b1e08691a010620370a72f9167b-1600x917.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/f773f53bd6d37b1e08691a010620370a72f9167b-1600x917.jpg?w=800&fit=max&auto=format",
+          "name": "Caribbean reef octopus",
+          "scientific": "Octopus briareus",
+          "place": "Eleuthera"
+        },
+        {
+          "id": "61b2d2b47cc0",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/dc7b842e30d03a0e945ac5a3934f8b235960baa3-1600x1344.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/dc7b842e30d03a0e945ac5a3934f8b235960baa3-1600x1344.jpg?w=800&fit=max&auto=format",
+          "name": "Caribbean reef octopus",
+          "scientific": "Octopus briareus",
+          "place": "Eleuthera"
+        },
+        {
+          "id": "f193f4a5ff73",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/15bfd91bf36530c8d8fc064aeeb9bf826cde842a-1600x1308.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/15bfd91bf36530c8d8fc064aeeb9bf826cde842a-1600x1308.jpg?w=800&fit=max&auto=format",
+          "name": "Schoolmaster snapper",
+          "scientific": "Lutjanus apodus",
+          "note": "Known to cause ciguatera poisoning."
+        },
+        {
+          "id": "6ac849fb321b",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/6992a7e7a72e0c6c39b025a5218c82817241dd0a-1600x1420.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/6992a7e7a72e0c6c39b025a5218c82817241dd0a-1600x1420.jpg?w=800&fit=max&auto=format",
+          "name": "Spanish hogfish and schoolmaster snapper",
+          "scientific": "Bodianus rufus, Lutjanus apodus",
+          "place": "Great Inagua"
+        },
+        {
+          "id": "08ddc7e02fd2",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/66ae99b69a77a059e45e6e1e56884e72fbb099f9-1600x1202.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/66ae99b69a77a059e45e6e1e56884e72fbb099f9-1600x1202.jpg?w=800&fit=max&auto=format",
+          "name": "Striped parrotfish",
+          "scientific": "Scarus croicensis",
+          "place": "Great Inagua",
+          "note": "Either a female or a juvenile."
+        },
+        {
+          "id": "37d4134a5f9e",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/5c77d853fec29954ea2db362edf73c9eaf0306dc-1600x835.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/5c77d853fec29954ea2db362edf73c9eaf0306dc-1600x835.jpg?w=800&fit=max&auto=format",
+          "name": "Stoplight parrotfish",
+          "scientific": "Sparisoma viride",
+          "place": "Ragged Islands"
+        },
+        {
+          "id": "157e189b3478",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/946077c5ed5dfc5f4b031d84fd98098e86c0ff08-1600x1018.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/946077c5ed5dfc5f4b031d84fd98098e86c0ff08-1600x1018.jpg?w=800&fit=max&auto=format",
+          "name": "Hogfish",
+          "scientific": "Lachnolaimus maximus"
+        },
+        {
+          "id": "fac70d1e4394",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/406c237a2f6f9f6708eb438008b7dfeac575d3ac-1600x900.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/406c237a2f6f9f6708eb438008b7dfeac575d3ac-1600x900.jpg?w=800&fit=max&auto=format",
+          "name": "Hogfish over the reef",
+          "scientific": "Lachnolaimus maximus"
+        },
+        {
+          "id": "8cf6ece79e04",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/a1ba4e7fa99d5ff8f98ae1a09871f4d9c03d980c-1600x1397.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/a1ba4e7fa99d5ff8f98ae1a09871f4d9c03d980c-1600x1397.jpg?w=800&fit=max&auto=format",
+          "name": "Spanish hogfish, juvenile",
+          "scientific": "Bodianus rufus"
+        },
+        {
+          "id": "773363fdd0da",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/bbf5005a30716cf6297986c61cd71bd62866ecbc-1600x1505.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/bbf5005a30716cf6297986c61cd71bd62866ecbc-1600x1505.jpg?w=800&fit=max&auto=format",
+          "name": "Spanish hogfish",
+          "scientific": "Bodianus rufus"
+        },
+        {
+          "id": "9e9dfaf2d5c6",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/0a9dd6f96c19a229f639c84e64ea80db89426e54-1600x1361.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/0a9dd6f96c19a229f639c84e64ea80db89426e54-1600x1361.jpg?w=800&fit=max&auto=format",
+          "name": "Spanish hogfish, black durgon and male bluehead wrasse",
+          "scientific": "Bodianus rufus, Melichthys niger, Thalassoma bifasciatum",
+          "place": "Great Inagua"
+        },
+        {
+          "id": "5c118c8776ec",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/d1052f7f91074d7dafb7fdd0b89a1867db4ffd77-1600x1147.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/d1052f7f91074d7dafb7fdd0b89a1867db4ffd77-1600x1147.jpg?w=800&fit=max&auto=format",
+          "name": "Lemon shark",
+          "scientific": "Negaprion brevirostris",
+          "place": "Conception Island"
+        },
+        {
+          "id": "0cb80c6063e5",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/17f71a9fa61770f817aa092d1676caabf7ab6476-1600x1095.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/17f71a9fa61770f817aa092d1676caabf7ab6476-1600x1095.jpg?w=800&fit=max&auto=format",
+          "name": "Lemon shark",
+          "scientific": "Negaprion brevirostris",
+          "place": "Conception Island"
+        },
+        {
+          "id": "fc72fcf69550",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/f9200d1e67e47b38063c1020361624404acc2e9b-1600x1041.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/f9200d1e67e47b38063c1020361624404acc2e9b-1600x1041.jpg?w=800&fit=max&auto=format",
+          "name": "Lemon shark",
+          "scientific": "Negaprion brevirostris",
+          "place": "Conception Island"
+        },
+        {
+          "id": "802b846d8477",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/b99f3cf67a50c2027b7156b67489d476da42815e-1600x1178.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/b99f3cf67a50c2027b7156b67489d476da42815e-1600x1178.jpg?w=800&fit=max&auto=format",
+          "name": "Lemon shark",
+          "scientific": "Negaprion brevirostris",
+          "place": "Conception Island"
+        },
+        {
+          "id": "1f3fe7f6a94f",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/6df6af3ec84b01d3522cc376923ebd745ebfeec0-1600x927.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/6df6af3ec84b01d3522cc376923ebd745ebfeec0-1600x927.jpg?w=800&fit=max&auto=format",
+          "name": "Trumpetfish",
+          "scientific": "Aulostomus maculatus"
+        },
+        {
+          "id": "0d5ba2044431",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/4e7bb5412555d064b6d66caa2523b3391f1e0134-1600x900.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/4e7bb5412555d064b6d66caa2523b3391f1e0134-1600x900.jpg?w=800&fit=max&auto=format",
+          "name": "Stingray, unknown species, very large",
+          "place": "Black Point Settlement, Exumas"
+        },
+        {
+          "id": "d6bffe5a9f4e",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/c59b798ee5c3c65214c9fc332cf570e19e90bdfb-1600x1242.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/c59b798ee5c3c65214c9fc332cf570e19e90bdfb-1600x1242.jpg?w=800&fit=max&auto=format",
+          "name": "Longfin damselfish, with a great barracuda in the upper right",
+          "scientific": "Pomacentrus diencaeus, Sphyraena barracuda",
+          "place": "Conception Island"
+        },
+        {
+          "id": "e943876d64bd",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/b46c1ded326ea1e56d0b54afda4255977908a0e0-1600x1237.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/b46c1ded326ea1e56d0b54afda4255977908a0e0-1600x1237.jpg?w=800&fit=max&auto=format",
+          "name": "Queen parrotfish, female",
+          "scientific": "Scarus vetula"
+        },
+        {
+          "id": "79d205ec2d66",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/a81a0bb059ae27c7d25eacc4b158ac3073ebbafe-1600x1000.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/a81a0bb059ae27c7d25eacc4b158ac3073ebbafe-1600x1000.jpg?w=800&fit=max&auto=format",
+          "name": "Royal gramma (left) and juvenile Spanish hogfish (right)",
+          "scientific": "Gramma loreto, Bodianus rufus"
+        },
+        {
+          "id": "93eb32db870c",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/c2af7e6c46306b2228294cb530f58880101a7cb3-1600x1319.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/c2af7e6c46306b2228294cb530f58880101a7cb3-1600x1319.jpg?w=800&fit=max&auto=format",
+          "name": "Cocoa damselfish, juvenile",
+          "scientific": "Pomacentrus variabilis",
+          "place": "Cat Island"
+        },
+        {
+          "id": "e105550c9b0e",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/7c1d8eb78431288510d443c237c0ab709e99243a-1600x1049.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/7c1d8eb78431288510d443c237c0ab709e99243a-1600x1049.jpg?w=800&fit=max&auto=format",
+          "name": "Blue tang",
+          "scientific": "Acanthurus coeruleus",
+          "place": "Cat Island"
+        },
+        {
+          "id": "1824c44aed44",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/f5c81a712306adfd76d8d4e0fdfdf45df6205986-1600x1450.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/f5c81a712306adfd76d8d4e0fdfdf45df6205986-1600x1450.jpg?w=800&fit=max&auto=format",
+          "name": "Bluestriped grunt",
+          "scientific": "Haemulon sciurus"
+        }
+      ]
+    },
+    {
+      "id": "coral",
+      "eyebrow": "02 · Coral",
+      "title": "Coral and the reef",
+      "photos": [
+        {
+          "id": "4a392b6898b9",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/dee6ed2d7c86b90369c27dabf27466d8cd6471b0-1600x1200.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/dee6ed2d7c86b90369c27dabf27466d8cd6471b0-1600x1200.jpg?w=800&fit=max&auto=format",
+          "name": "Lobed star coral with Christmas tree worms",
+          "place": "Gaulin Cay South, Exumas"
+        },
+        {
+          "id": "2a7911b26056",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/6de053f8fb70aa3045226d9c29bdbc9d221e78db-1600x1200.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/6de053f8fb70aa3045226d9c29bdbc9d221e78db-1600x1200.jpg?w=800&fit=max&auto=format",
+          "name": "Finger coral, mountainous star coral and mustard hill coral (left to right)",
+          "place": "Gaulin Cay South, Exumas"
+        },
+        {
+          "id": "e0d38f99fddb",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/c55f324148aff96c3868cc7e74fefa38888cff89-1600x1200.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/c55f324148aff96c3868cc7e74fefa38888cff89-1600x1200.jpg?w=800&fit=max&auto=format",
+          "name": "Finger coral in front, blue chromis above, lobed star coral behind, French grunt on the right",
+          "scientific": "Porites sp."
+        },
+        {
+          "id": "e67d21572559",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/d2139f1689a7aad593a49293afca22a3f7576caa-1600x900.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/d2139f1689a7aad593a49293afca22a3f7576caa-1600x900.jpg?w=800&fit=max&auto=format",
+          "name": "Pillar coral",
+          "scientific": "Dendrogyra cylindrus",
+          "place": "Conception Island"
+        },
+        {
+          "id": "999d4cc39227",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/7a4c5f35069c69c410c0e1f35e27003b2d8e70a6-1600x1316.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/7a4c5f35069c69c410c0e1f35e27003b2d8e70a6-1600x1316.jpg?w=800&fit=max&auto=format",
+          "name": "Grooved brain coral",
+          "scientific": "Diploria labyrinthiformis",
+          "place": "Big Galliot Cay, Exumas"
+        },
+        {
+          "id": "2f36b7759929",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/15f9235523dbacbe4fb7fed3d08b54c6d4890601-1600x702.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/15f9235523dbacbe4fb7fed3d08b54c6d4890601-1600x702.jpg?w=800&fit=max&auto=format",
+          "name": "Brain coral"
+        },
+        {
+          "id": "850edc728b2a",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/7d84b1163eb11e81c74bab958d3aed792533d74f-1600x1202.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/7d84b1163eb11e81c74bab958d3aed792533d74f-1600x1202.jpg?w=800&fit=max&auto=format",
+          "name": "Brain coral with fan worms and an ocean surgeon on the right",
+          "place": "Clarence Town, Long Island",
+          "note": "This coral is growing on an old cable."
+        },
+        {
+          "id": "4572ef6a0f9d",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/34d229b583cf794bb808c4bcd10a92ad528fb32a-1600x1093.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/34d229b583cf794bb808c4bcd10a92ad528fb32a-1600x1093.jpg?w=800&fit=max&auto=format",
+          "name": "Grooved brain coral (left) and symmetrical brain coral (right)"
+        },
+        {
+          "id": "3327fb93511e",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/4f5ac4608f77604894450568b9de12af377da82f-1600x900.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/4f5ac4608f77604894450568b9de12af377da82f-1600x900.jpg?w=800&fit=max&auto=format",
+          "name": "Spiny lobster under lobed star coral"
+        },
+        {
+          "id": "340ae5692dba",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/ae9eda974de782268cbc0b84b532a4b4ef7a7153-1600x1267.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/ae9eda974de782268cbc0b84b532a4b4ef7a7153-1600x1267.jpg?w=800&fit=max&auto=format",
+          "name": "Mountainous star coral"
+        },
+        {
+          "id": "4e81b4af7016",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/bce7b47d932256f0bc03863ff6fd3ba51de41bfb-1600x1084.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/bce7b47d932256f0bc03863ff6fd3ba51de41bfb-1600x1084.jpg?w=800&fit=max&auto=format",
+          "name": "Elkhorn coral",
+          "scientific": "Acropora palmata"
+        },
+        {
+          "id": "da9f8a8048b9",
+          "src": "https://cdn.sanity.io/images/biyvlawh/production/884770860a9e753038d9659382eeb6817a67ac31-1600x1162.jpg?w=1600&fit=max&auto=format",
+          "srcSm": "https://cdn.sanity.io/images/biyvlawh/production/884770860a9e753038d9659382eeb6817a67ac31-1600x1162.jpg?w=800&fit=max&auto=format",
+          "name": "Stromatolites",
+          "place": "Warderick Wells, Exumas"
+        }
+      ]
+    }
+  ]
+}

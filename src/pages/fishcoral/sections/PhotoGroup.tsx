@@ -18,7 +18,7 @@ export function PhotoGroup({ group, tone, onOpen }: PhotoGroupProps) {
         <SectionHeader eyebrow={group.eyebrow} title={group.title} intro={`${group.photos.length} photos. Tap one to see it larger.`} />
         <ul className={styles.grid}>
           {group.photos.map((p, i) => (
-            <li key={p.file}>
+            <li key={p.id}>
               <figure className={styles.figure}>
                 <button type="button" className={styles.thumb} onClick={() => onOpen(i)} aria-label={`View larger: ${p.name}`}>
                   <img src={photoSrc(p, 'sm')} alt={photoAlt(p)} loading="lazy" decoding="async" width={720} height={540} />

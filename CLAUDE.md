@@ -16,7 +16,7 @@ Project notes for Claude Code.
   `<SmartLink to=…>` for links: both use a router `<Link>` for paths starting with `/`, otherwise an `<a>`
   (external `http(s)` links open in a new tab).
 - In-page anchors use `/#section-id`; `ScrollManager` scrolls to the hash after navigation.
-- Paul edits books, short stories & timeline, the Windflower page, the Bio page, interviews and podcast sponsors
+- Paul edits books, short stories & timeline, the Windflower page, the Bahamas Fish & Coral page, the Bio page, interviews and podcast sponsors
   himself in Sanity (Studio in `studio/`, live at https://paultrammell.sanity.studio, project `biyvlawh`).
   `npm run content` (`scripts/fetch-content.mjs`) writes `src/data/cms/*.json` (generated, don't hand-edit); the
   matching `src/data/*.ts` files only add types. Change that content in the Studio, not in code. See README "Paul's editor".

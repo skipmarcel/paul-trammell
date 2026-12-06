@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
 import { fishCoralIntro, reefGroups } from '@/data/fishCoral';
-import { asset } from '@/lib/asset';
 import { Container } from '@/components/ui/Container';
 import { Eyebrow } from '@/components/ui/SectionHeader';
 import { ArrowLeftIcon } from '@/components/ui/icons';
@@ -10,7 +9,7 @@ export function FishCoralHero() {
   return (
     <section className={styles.hero} aria-labelledby="fish-coral-title">
       <img
-        src={asset(`/images/fish-coral/${fishCoralIntro.heroFile}.jpg`)}
+        src={fishCoralIntro.heroSrc}
         alt={fishCoralIntro.heroAlt}
         className={styles.image}
       />

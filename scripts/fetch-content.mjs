@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Pulls Paul's editable content from Sanity (books, stories, Windflower, bio, interviews, sponsors) and writes
+ * Pulls Paul's editable content from Sanity (books, stories, Windflower, Fish & Coral, bio, interviews, sponsors) and writes
  * src/data/cms/*.json in the shapes the site's data files export. Runs before every build (`npm run content`).
  *
  * Reads the public "production" dataset, so no token is needed; only published changes are included.
@@ -220,9 +220,37 @@ async function sponsors() {
   });
 }
 
+async function fishCoral() {
+  const f = await query(`*[_id == "fishCoral"][0]{
+    lead, hero{"src": asset->url, alt},
+    sections[]{label, title, photos[]{_key, "src": asset->url, name, scientific, place, note}}
+  }`);
+  return clean({
+    lead: f.lead,
+    hero: { src: img(f.hero?.src, 2000), alt: f.hero?.alt ?? '' },
+    groups: f.sections.map((sec, i) => ({
+      // The first word of the heading, e.g. "fish" or "coral", for the jump links (/fish-and-coral-of-the-bahamas#fish).
+      id: slugify(sec.title.split(/[\s,]/)[0]),
+      eyebrow: `${String(i + 1).padStart(2, '0')} · ${sec.label}`,
+      title: sec.title,
+      photos: (sec.photos ?? [])
+        .filter((p) => p.src)
+        .map((p) => ({
+          id: p._key,
+          src: img(p.src, 1600),
+          srcSm: img(p.src, 800),
+          name: p.name ?? '',
+          scientific: p.scientific,
+          place: p.place,
+          note: p.note,
+        })),
+    })),
+  });
+}
+
 // ---- run ------------------------------------------------------------------------------------------------
 
-const SECTIONS = { books, stories, windflower, bio, interviews, sponsors };
+const SECTIONS = { books, stories, windflower, fishCoral, bio, interviews, sponsors };
 
 await mkdir(OUT, { recursive: true });
 let failed = 0;
