@@ -16,7 +16,9 @@ const OUT = resolve(dirname(fileURLToPath(import.meta.url)), '../src/data/cms');
 
 async function query(groq) {
   const { projectId, dataset, apiVersion } = SANITY;
-  const url = `https://${projectId}.apicdn.sanity.io/v${apiVersion}/data/query/${dataset}?perspective=published&query=${encodeURIComponent(groq)}`;
+  // api.sanity.io, not the apicdn cache: the webhook starts a build seconds after Paul publishes, and the
+  // cache can still hold the previous version then. A build makes only a few requests.
+  const url = `https://${projectId}.api.sanity.io/v${apiVersion}/data/query/${dataset}?perspective=published&query=${encodeURIComponent(groq)}`;
   const res = await fetch(url, { signal: AbortSignal.timeout(20_000) });
   if (!res.ok) throw new Error(`Sanity ${res.status}: ${await res.text()}`);
   return (await res.json()).result;
