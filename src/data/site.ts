@@ -7,6 +7,8 @@ export const site = {
   bookshop: 'https://bookshop.org/shop/PaulTrammell',
   amazonAuthor: 'https://www.amazon.com/Paul-Trammell/e/B07F5M72XB',
   patreon: 'http://patreon.com/paultrammell',
+  /** Footer credit for the site's designer. */
+  credit: { label: 'Website design and build by Tyler Adams', href: 'https://www.tracmachine.com/' },
   social: {
     youtube: 'https://www.youtube.com/channel/UCmeR3_HToyYxshN9lc3Jq4A',
     instagram: 'https://www.instagram.com/trammell.paul/',

@@ -31,7 +31,12 @@ export function SiteFooter() {
             </SmartLink>
           ))}
         </nav>
-        <p className={styles.signoff}>Written &amp; recorded aboard S/V Windflower</p>
+        <div className={styles.signoff}>
+          <p>Written &amp; recorded aboard S/V Windflower</p>
+          <SmartLink to={site.credit.href} className={styles.credit}>
+            {site.credit.label}
+          </SmartLink>
+        </div>
       </Container>
     </footer>
   );
