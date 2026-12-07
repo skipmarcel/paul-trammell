@@ -24,8 +24,9 @@ const filters: TopicFilter[] = [
     match:
       /panama|bahamas|caribbean|pacific|chile|patagonia|tierra del fuego|alaska|newfoundland|iceland|norway|croatia|greece|canar(y|ies)|mexico|south africa|new zealand|australia/i,
   },
-  { id: 'ggr', label: 'GGR Interviews', heading: 'Golden Globe Race interviews', match: /golden globe|\bggr\b/i },
   { id: 'books', label: 'Books', match: /\bbooks?\b|\bauthor|novel|memoir/i },
+  // Last, and on its own row on phones: it also opens the older GGR episodes.
+  { id: 'ggr', label: 'GGR Interviews', heading: 'Golden Globe Race interviews', match: /golden globe|\bggr\b/i, ownRow: true },
 ];
 
 /**

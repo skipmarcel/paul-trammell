@@ -116,7 +116,7 @@ export function EpisodeList({ show }: EpisodeListProps) {
 
       <SegmentedControl
         label="Filter by topic"
-        options={show.filters.map((f) => ({ value: f.id, label: f.label }))}
+        options={show.filters.map((f) => ({ value: f.id, label: f.label, ownRow: f.ownRow }))}
         value={topic}
         onChange={setTopic}
       />

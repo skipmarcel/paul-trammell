@@ -34,26 +34,43 @@
 }
 
 .intro {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 32px;
+  /* Artwork beside the text, its top level with the title (the eyebrow sits above both). */
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 32px;
+  row-gap: 16px;
+  align-items: start;
 }
 
 .artwork {
-  flex: 0 0 auto;
+  grid-column: 1;
+  grid-row: 2 / span 3;
   width: 184px;
   height: 184px;
   object-fit: cover;
   border-radius: var(--radius-lg);
 }
 
+/* Its children (eyebrow, title, description, links) join the .intro grid in the second column. */
 .copy {
-  flex: 1 1 300px;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
+  display: contents;
+}
+
+.copy > * {
+  grid-column: 2;
+}
+
+.copy > :nth-child(1) {
+  grid-row: 1;
+}
+.copy > :nth-child(2) {
+  grid-row: 2;
+}
+.copy > :nth-child(3) {
+  grid-row: 3;
+}
+.copy > :nth-child(4) {
+  grid-row: 4;
 }
 
 .title {
@@ -156,6 +173,20 @@
 }
 
 @media (max-width: 640px) {
+  /* Phones: artwork on top, then the text, as before. */
+  .intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .copy {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
   .artwork {
     width: 120px;
     height: 120px;

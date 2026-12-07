@@ -27,3 +27,47 @@
   background: var(--color-navy);
   color: #fff;
 }
+
+/* Starts a new row on phones (see `ownRow`); nothing on wider screens. */
+.rowBreak {
+  display: none;
+}
+
+/*
+ * Phones: the options wrap onto several rows, where one shared pill turns into a lumpy blob. Each option
+ * becomes its own outlined chip instead, with full 44px tap targets.
+ */
+@media (max-width: 640px) {
+  .group {
+    justify-content: center;
+    gap: 8px;
+    padding: 0;
+    background: none;
+  }
+
+  /* A full-width, zero-height item forces a line break; the negative margin cancels the extra row gap. */
+  .rowBreak {
+    display: block;
+    flex-basis: 100%;
+    height: 0;
+    margin-top: -8px;
+  }
+
+  .option {
+    min-height: 44px;
+    border: 1px solid var(--color-line-strong);
+    background: var(--color-surface);
+  }
+
+  .option:hover {
+    background: var(--color-paper);
+  }
+
+  /* Selected stays navy even while "hovered": a tap leaves a phone's button in its hover state. */
+  .option[aria-pressed='true'],
+  .option[aria-pressed='true']:hover {
+    border-color: var(--color-navy);
+    background: var(--color-navy);
+    color: #fff;
+  }
+}

@@ -61,6 +61,8 @@ export interface TopicFilter {
   heading?: string;
   /** Auto-tags feed episodes whose title, teaser or topics match (hand-written tags win). */
   match?: RegExp;
+  /** On phones, put this button on its own row below the others. */
+  ownRow?: boolean;
 }
 
 export interface ShowConfig {
