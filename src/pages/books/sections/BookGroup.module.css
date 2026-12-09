@@ -151,12 +151,13 @@
   }
 }
 
+/* Phones: one column, led by the cover at full width; title, text and buttons follow beneath it. */
 @media (max-width: 640px) {
   .book,
   .hasVideo {
-    grid-template-columns: 110px minmax(0, 1fr);
-    gap: 18px;
-    padding-block: 28px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    padding-block: 32px;
   }
 
   .video {
