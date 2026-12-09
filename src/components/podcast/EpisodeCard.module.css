@@ -12,6 +12,54 @@
   padding: 24px 26px 20px;
 }
 
+/* Episode artwork (usually the guest) on the left of the Libsyn player, as on Paul's Libsyn page. */
+.player {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.artwork {
+  flex: 0 0 auto;
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  background: #f2f5f6;
+}
+
+.playerFrame {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.artworkSmall {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .artwork {
+    display: none;
+  }
+
+  .artworkSmall {
+    display: block;
+    flex: 0 0 auto;
+    width: 64px;
+    height: 64px;
+    margin-top: 4px;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    background: #f2f5f6;
+  }
+}
+
 .meta {
   display: flex;
   flex-wrap: wrap;

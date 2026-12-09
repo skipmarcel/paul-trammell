@@ -1,7 +1,66 @@
 {
-  "fetchedAt": "2026-12-05T17:43:50.236Z",
-  "total": 332,
+  "fetchedAt": "2026-12-09T15:43:01.586Z",
+  "total": 333,
   "episodes": [
+    {
+      "number": 333,
+      "season": 7,
+      "date": "Dec 7, 2026",
+      "title": "Peter Gibbons-Neff, the Mini Transat Race, US Patriot Sailing",
+      "teaser": "Peter Gibbons-Neff competed in the 2023 Mini Transat Race and recentlty built a new foiling boat for the 2027 race.",
+      "notes": "Peter Gibbons-Neff competed in the 2023 Mini Transat Race and recentlty built a new foiling boat for the 2027 race. He's also a veteranand sails to support US Patriot Sailing , which helps veterans through sailing with other vets. Peter's website is PGN Ocean Racing .\n\nSail with Sailing Resolution\n\nShop tankless dive systems from BLU3\n\nSail with Tapio Lehtinen",
+      "topics": [
+        "Peter's Atlantic Campaign",
+        "Rudder Trouble in the Mini Transat",
+        "The Mental Challenge of Solo Racing",
+        "Sailing a Mini Together",
+        "Finishing the Race and Finding Flow",
+        "Designing a Foiling Mini",
+        "Trimming and Handling a Foiling Boat",
+        "Sleep and Collision Risk at High Speed",
+        "Paper Charts and Mini-Class Navigation",
+        "Dreams of Racing Around the World",
+        "The New Course to Brazil",
+        "Life Exposed to the Elements",
+        "Sailing for Veterans",
+        "Peter's Path to Patriot Sailing",
+        "Growing a Volunteer Sailing Program"
+      ],
+      "links": [
+        {
+          "label": "US Patriot Sailing",
+          "url": "https://uspatriotsailing.org/"
+        },
+        {
+          "label": "PGN Ocean Racing",
+          "url": "https://www.pgnoceanracing.com/"
+        },
+        {
+          "label": "Sailing Resolution",
+          "url": "https://sailingresolution.com/"
+        },
+        {
+          "label": "BLU3",
+          "url": "https://www.diveblu3.com/"
+        },
+        {
+          "label": "Tapio Lehtinen",
+          "url": "https://www.tapiolehtinensailing.fi/ocean-training-passages"
+        }
+      ],
+      "photos": [
+        {
+          "src": "https://assets.libsyn.com/show/283658/PGN2.webp"
+        },
+        {
+          "src": "https://assets.libsyn.com/show/283658/4E30CBA4-A686-4CD6-B65E-05B017D677BE_1_201_a.jpeg"
+        }
+      ],
+      "artwork": "https://static.libsyn.com/p/assets/d/b/a/2/dba24655715c29dca04421dee9605cbd/59F8C5A0-B644-49E9-A911-2AA98984E277_1_201_a.jpeg",
+      "libsynId": "44004264",
+      "url": "https://paultrammell.libsyn.com/peter-gibbons-neff-the-mini-transat-race-us-patriot-sailing",
+      "hasTranscript": true
+    },
     {
       "number": 332,
       "season": 7,
@@ -45,6 +104,7 @@
           "src": "https://assets.libsyn.com/show/283658/MQ2.jpg"
         }
       ],
+      "artwork": "https://static.libsyn.com/p/assets/0/3/8/0/0380be30ae138b81a04421dee9605cbd/38113D84-216E-4DE5-A86E-2EF5E0F24244_1_201_a.jpeg",
       "libsynId": "43797884",
       "url": "https://paultrammell.libsyn.com/marcello-quierolo-global-solo-challenge-entrant",
       "hasTranscript": true
@@ -115,6 +175,7 @@
           "src": "https://assets.libsyn.com/show/283658/K1.jpg"
         }
       ],
+      "artwork": "https://static.libsyn.com/p/assets/5/6/0/f/560f4eaceebccaac5f2e77a3093c12a1/986994BA-E3F0-4C4C-B161-A81166573230_1_201_a.jpeg",
       "libsynId": "43785899",
       "url": "https://paultrammell.libsyn.com/captain-ky-the-seaglass-guy-is-back"
     },
@@ -182,6 +243,7 @@
           "src": "https://assets.libsyn.com/show/283658/grgg.avif"
         }
       ],
+      "artwork": "https://static.libsyn.com/p/assets/8/f/3/5/8f35dc5b77f50a43a04421dee9605cbd/55C993A1-FC93-4476-B9D5-C1392FA663B2_4_5005_c.jpeg",
       "libsynId": "43760474",
       "url": "https://paultrammell.libsyn.com/stay-real-stay-gone-rick-page"
     },
@@ -249,6 +311,7 @@
           "src": "https://assets.libsyn.com/show/283658/EVDB4.jpg"
         }
       ],
+      "artwork": "https://static.libsyn.com/p/assets/1/2/8/2/128266ff4346fce95f2e77a3093c12a1/340CB6E0-7305-4582-8091-48CB9F916D7F_1_201_a.jpeg",
       "libsynId": "43681834",
       "url": "https://paultrammell.libsyn.com/eli-van-den-broek-fiberglass-epoxy-and-technical-details-about-sailboat-repair"
     },
@@ -313,6 +376,7 @@
           "src": "https://assets.libsyn.com/show/283658/WhatsApp_Image_2026-10-30_at_12.54.33.jpeg"
         }
       ],
+      "artwork": "https://static.libsyn.com/p/assets/d/7/5/6/d7566398754cc3165f2e77a3093c12a1/1B9DD8BA-6ED1-4834-AB03-802385417FFF_1_201_a.jpeg",
       "libsynId": "43567339",
       "url": "https://paultrammell.libsyn.com/tierra-del-fuego-via-the-panama-canal-peru-and-chile-eli-westervelt-and-hayden-childs"
     },
@@ -367,6 +431,7 @@
         }
       ],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/f/4/9/a/f49a73c85b11bd715f2e77a3093c12a1/582296A3-D677-464E-8AD0-2766BCCA685F_1_201_a.jpeg",
       "libsynId": "43434524",
       "url": "https://paultrammell.libsyn.com/sailing-solo-on-a-swan-40-duarte-champalimaud"
     },
@@ -413,6 +478,7 @@
         }
       ],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/4/d/a/4/4da4b1a94277fa605f2e77a3093c12a1/166FAA6D-4C33-4254-A857-C84BEBD99A7C_1_201_a.jpeg",
       "libsynId": "43340509",
       "url": "https://paultrammell.libsyn.com/bouncing-back-from-losing-a-boat-dave-and-beth-mortell-sailing-life-warriors"
     },
@@ -472,6 +538,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/1/9/e/8/19e8b072cd7c4467e5bbc093207a2619/666B64F5-B0EE-4A77-9D49-68729768E612_1_201_a.jpeg",
       "libsynId": "43207293",
       "url": "https://paultrammell.libsyn.com/colm-walker-pacific-mexico-to-france-the-mental-components-of-sailing-offshore"
     },
@@ -539,6 +606,7 @@
         }
       ],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/d/b/9/9/db99f5d30e9b2b1ce5bbc093207a2619/84035C02-3BAF-45B9-BC31-3233E8D34EC3_1_201_a.jpeg",
       "libsynId": "43043948",
       "url": "https://paultrammell.libsyn.com/ambre-hasson-sailing-solo-across-the-atlantic-in-the-2025-mini-transat-and-returning-in-a-class-40"
     },
@@ -583,6 +651,7 @@
         }
       ],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/b/6/0/c/b60c4c63c95af40088c4a68c3ddbc4f2/Tim.jpeg",
       "libsynId": "42960768",
       "url": "https://paultrammell.libsyn.com/tim-skillmanlooped-sailing-in-search-of-a-mid-life-awakening"
     },
@@ -633,6 +702,7 @@
         }
       ],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/6/9/d/f/69df49b6d87d9bced959afa2a1bf1c87/B463F103-832C-43A2-8DBC-6FF963D96C8C_1_201_a.jpeg",
       "libsynId": "42891085",
       "url": "https://paultrammell.libsyn.com/sailing-around-new-york-city-maintenance-licensing-and-operating-an-offshore-charter-business-capt-ryan-rayfield-sail-libra"
     },
@@ -672,6 +742,7 @@
         }
       ],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/4/e/f/5/4ef576017c59c82b16c3140a3186d450/3B457106-9B79-4614-9429-7024B00A3636_1_201_a.jpeg",
       "libsynId": "42791660",
       "url": "https://paultrammell.libsyn.com/pure-yachts-jan-von-der-bank-top-shelf-high-performance-aluminum-cruising-yachts"
     },
@@ -698,63 +769,9 @@
         }
       ],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/f/f/2/8/ff289a19a6d05ce416c3140a3186d450/17D5C96F-E315-496D-8AA4-FDAB5BE29208_1_201_a.jpeg",
       "libsynId": "42603010",
       "url": "https://paultrammell.libsyn.com/richard-and-judith-crigan-spain-the-balearics-sailing-naturally-in-the-mediterranean"
-    },
-    {
-      "number": 293,
-      "season": 7,
-      "date": "Aug 24, 2026",
-      "title": "Olivia Wyatt, Namibia, the Skeleton Coast, and Seven Years of Bliss on a Panda 34",
-      "teaser": "You might remember Olivia Wyatt from two previous episodes .",
-      "notes": "You might remember Olivia Wyatt from two previous episodes . She sails a Robert Perry Panda 34 solo and has been sailing around the world visiting remote places and documenting indigenous people in her instagram posts .\n\nSail in New England / Canada with Sailing Resolution\n\nSail California / Hawaii with Shearwater Sailing",
-      "topics": [
-        "Namibia and why she loves it",
-        "The magical landscape",
-        "The wildlife",
-        "Walvis Bay",
-        "Language",
-        "Clearing in to various countries",
-        "A roller-furling problem and how she dealt with it",
-        "Foul weather in the Indian Ocean",
-        "Locking the wheel while using the Hydrovane",
-        "A spirit that lives in her boat",
-        "Guiding voices",
-        "Freediving",
-        "Nitrogen narcosis",
-        "The lemurs of madagascar",
-        "Sailing solo and when a second person would be ideal",
-        "The Golden Globe Race and her alternate plan",
-        "The indigenous people of Namibia",
-        "A proposition from a chief",
-        "The friendliest people",
-        "The places she would live if she had to pick from places she has been",
-        "Modifications and additions she has made to her boat",
-        "Her Hydrovane",
-        "A UFO sighting",
-        "Alien abductions",
-        "Finding adventure every day",
-        "Why she chose to back out of the GGR",
-        "Seven years of bliss",
-        "Cold water"
-      ],
-      "links": [
-        {
-          "label": "instagram posts",
-          "url": "https://www.instagram.com/wildernessofwaves/"
-        },
-        {
-          "label": "Sailing Resolution",
-          "url": "https://sailingresolution.com/"
-        },
-        {
-          "label": "Shearwater Sailing",
-          "url": "https://www.shearwatersailing.net/"
-        }
-      ],
-      "photos": [],
-      "libsynId": "42522715",
-      "url": "https://paultrammell.libsyn.com/olivia-wyatt-namibia-the-skeleton-coast-and-seven-years-of-bliss-on-a-panda-34"
     }
   ]
 }

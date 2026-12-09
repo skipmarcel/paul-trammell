@@ -13,10 +13,18 @@ interface EpisodeCardProps {
   tagLabels: Record<string, string>;
   defaultOpen?: boolean;
   fallbackUrl: string;
+  /** The show's cover, beside the player when an episode has no artwork of its own. */
+  showArtwork?: string;
 }
 
 /** One episode: header, player and teaser; show notes, links and photos expand below. */
-export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallbackUrl }: EpisodeCardProps) {
+export function EpisodeCard({
+  episode: ep,
+  tagLabels,
+  defaultOpen = false,
+  fallbackUrl,
+  showArtwork,
+}: EpisodeCardProps) {
   const [open, setOpen] = useState(defaultOpen);
   const panelId = useId();
   const guestLine = [ep.guest, ep.subtitle].filter(Boolean).join(' · ');
@@ -38,6 +46,13 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
         })),
     [ep.photos, ep.title, guestLine],
   );
+  // The episode's artwork (or the show cover): beside the player on wider screens, beside the title on phones,
+  // so the player keeps its full width there. Lazy images that are display:none aren't downloaded.
+  const artSrc = ep.artwork ?? showArtwork;
+  const artwork = (className: string) =>
+    artSrc ? (
+      <img src={artSrc} alt="" aria-hidden="true" className={className} loading="lazy" decoding="async" />
+    ) : null;
   const hasDetails =
     Boolean(ep.notes || ep.transcript || ep.hasTranscript) ||
     ep.topics.length > 0 ||
@@ -52,13 +67,21 @@ export function EpisodeCard({ episode: ep, tagLabels, defaultOpen = false, fallb
           {ep.date && <span>{ep.date}</span>}
           <span className={styles.tags}>{ep.tags.map((t) => tagLabels[t] ?? t).join(' · ')}</span>
         </div>
-        <div>
-          <h3 id={`${panelId}-title`} className={styles.title}>
-            {ep.title}
-          </h3>
-          {guestLine && <p className={styles.guest}>{guestLine}</p>}
+        <div className={styles.heading}>
+          {artwork(styles.artworkSmall)}
+          <div>
+            <h3 id={`${panelId}-title`} className={styles.title}>
+              {ep.title}
+            </h3>
+            {guestLine && <p className={styles.guest}>{guestLine}</p>}
+          </div>
         </div>
-        <LibsynPlayer id={ep.libsynId} title={ep.title} fallbackUrl={ep.url ?? fallbackUrl} />
+        <div className={styles.player}>
+          {artwork(styles.artwork)}
+          <div className={styles.playerFrame}>
+            <LibsynPlayer id={ep.libsynId} title={ep.title} fallbackUrl={ep.url ?? fallbackUrl} />
+          </div>
+        </div>
         <p className={styles.teaser}>{ep.teaser}</p>
       </div>
 

@@ -1,14 +1,14 @@
 {
   "storySamples": [
     {
-      "genre": "Science fiction",
-      "libsynId": "42843785",
-      "title": "Robot Gardener"
-    },
-    {
       "genre": "Sci-fi thriller",
       "libsynId": "42420960",
       "title": "Alexa"
+    },
+    {
+      "genre": "science fiction",
+      "libsynId": "41128055",
+      "title": "Cornucopia"
     }
   ],
   "storyArchive": {

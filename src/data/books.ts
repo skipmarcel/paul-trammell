@@ -7,7 +7,7 @@ import cms from './cms/books.json';
 /** Free sample chapters: a PDF uploaded in the Studio. */
 export interface BookSample {
   label: string;
-  /** Fits under a cover on the home-page shelf. */
+  /** Fits under a cover on the home-page shelf, and on the sample buttons on phones. */
   shortLabel: string;
   file: string;
 }

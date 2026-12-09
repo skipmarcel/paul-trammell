@@ -1,6 +1,7 @@
 import type { Book } from '@/data/books';
 import { site } from '@/data/site';
 import { Container } from '@/components/ui/Container';
+import { SampleLabel } from '@/components/ui/SampleLabel';
 import { Button } from '@/components/ui/Button';
 import { DownloadIcon } from '@/components/ui/icons';
 import { YouTubePlayer } from '@/components/ui/YouTubePlayer';
@@ -54,7 +55,7 @@ export function BookGroup({ id, eyebrow, title, books, tone }: BookGroupProps) {
                   {book.sample && (
                     <Button to={book.sample.file} variant="outline" size="sm" download>
                       <DownloadIcon size={16} aria-hidden="true" />
-                      {book.sample.label} (PDF)
+                      <SampleLabel sample={book.sample} />
                     </Button>
                   )}
                   {book.audiobook && (

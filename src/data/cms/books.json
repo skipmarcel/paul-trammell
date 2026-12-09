@@ -75,32 +75,6 @@
       "blurb": "A group of friends has left their lives behind to seek adventure and stardom on the road. Along the way, they find unbridled musical expression, a motorcycle gang, violence, drugs, freedom, and a new world."
     },
     {
-      "id": "last-voyage-of-asteria",
-      "title": "The Last Voyage of Asteria",
-      "byline": "Tapio Lehtinen and Paul Trammell",
-      "category": "sailing",
-      "cover": "https://cdn.sanity.io/images/biyvlawh/production/c30f2357fc8f4476f4a8ea5bffe9664b9d5e854d-891x1331.jpg?w=600&fit=max&auto=format",
-      "url": "https://www.amazon.com/dp/B0F32BQ8C9"
-    },
-    {
-      "id": "pole-star-and-albatross",
-      "title": "Pole Star and Albatross",
-      "subtitle": "Circumnavigating aboard Galiana WithSecure in the 2023 Ocean Globe Race",
-      "byline": "Tapio Lehtinen, Paul Trammell and Ari Pusa",
-      "category": "sailing",
-      "cover": "https://cdn.sanity.io/images/biyvlawh/production/6da72948fe358091696b92ed8b3c6b2e4ef7a08e-878x1331.jpg?w=600&fit=max&auto=format",
-      "url": "https://www.amazon.com/dp/B0FFB4HY5D"
-    },
-    {
-      "id": "on-a-belt-of-foaming-seas",
-      "title": "On a Belt of Foaming Seas",
-      "subtitle": "Sailing solo around the world via the three great capes in the 2018 Golden Globe Race",
-      "byline": "Tapio Lehtinen, with Ari Pusa, Paul Trammell and Barry Pickthall",
-      "category": "sailing",
-      "cover": "https://cdn.sanity.io/images/biyvlawh/production/4c1cdaada3b5ca9edb26c1e11bee94953766e4df-600x900.jpg?w=600&fit=max&auto=format",
-      "url": "https://www.amazon.com/dp/B0B8PDMY5J"
-    },
-    {
       "id": "sailing-to-newfoundland",
       "title": "Sailing to Newfoundland",
       "subtitle": "A solo exploration of the south coast fjords",
@@ -171,6 +145,32 @@
       "category": "sobriety",
       "cover": "https://cdn.sanity.io/images/biyvlawh/production/e0068d8b5f424ade053c3ebf0859bb11c63249ac-600x900.jpg?w=600&fit=max&auto=format",
       "url": "https://www.amazon.com/dp/B09FS4T9V6"
+    },
+    {
+      "id": "on-a-belt-of-foaming-seas",
+      "title": "On a Belt of Foaming Seas",
+      "subtitle": "Sailing solo around the world via the three great capes in the 2018 Golden Globe Race",
+      "byline": "Tapio Lehtinen, with Ari Pusa, Paul Trammell and Barry Pickthall",
+      "category": "sailing",
+      "cover": "https://cdn.sanity.io/images/biyvlawh/production/4c1cdaada3b5ca9edb26c1e11bee94953766e4df-600x900.jpg?w=600&fit=max&auto=format",
+      "url": "https://www.amazon.com/dp/B0B8PDMY5J"
+    },
+    {
+      "id": "last-voyage-of-asteria",
+      "title": "The Last Voyage of Asteria",
+      "byline": "Tapio Lehtinen and Paul Trammell",
+      "category": "sailing",
+      "cover": "https://cdn.sanity.io/images/biyvlawh/production/c30f2357fc8f4476f4a8ea5bffe9664b9d5e854d-891x1331.jpg?w=600&fit=max&auto=format",
+      "url": "https://www.amazon.com/dp/B0F32BQ8C9"
+    },
+    {
+      "id": "pole-star-and-albatross",
+      "title": "Pole Star and Albatross",
+      "subtitle": "Circumnavigating aboard Galiana WithSecure in the 2023 Ocean Globe Race",
+      "byline": "Tapio Lehtinen, Paul Trammell and Ari Pusa",
+      "category": "sailing",
+      "cover": "https://cdn.sanity.io/images/biyvlawh/production/6da72948fe358091696b92ed8b3c6b2e4ef7a08e-878x1331.jpg?w=600&fit=max&auto=format",
+      "url": "https://www.amazon.com/dp/B0FFB4HY5D"
     }
   ],
   "homeShelfIds": [

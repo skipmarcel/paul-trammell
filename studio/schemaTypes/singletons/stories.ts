@@ -22,10 +22,10 @@ export const stories = defineType({
             defineField({name: 'genre', type: 'string', description: 'e.g. "Science fiction".'}),
             defineField({
               name: 'libsynId',
-              title: 'Libsyn episode number',
+              title: 'Episode number',
               type: 'string',
               description:
-                'The episode’s ID in Libsyn: in Libsyn, open the episode and copy the number from the page address (e.g. 42843785).',
+                'The Dream Chasers episode number (e.g. 144). The long Libsyn ID from the episode’s page address (e.g. 41128055) works too.',
               validation: (rule) => rule.required().regex(/^\d+$/, {name: 'number'}),
             }),
           ],

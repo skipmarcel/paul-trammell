@@ -126,6 +126,8 @@ function parseItem(item) {
     topics,
     links: [...new Map(links.map((l) => [l.url, l])).values()],
     photos: [...new Set(photos)].map((src) => ({ src })),
+    // The episode's own artwork in Libsyn (usually a photo of the guest), shown beside the player.
+    artwork: item.match(/<itunes:image\b[^>]*\bhref\s*=\s*"([^"]+)"/)?.[1]?.trim() || undefined,
     libsynId: itemId(item),
     url: tag(item, 'link') || undefined,
   };
@@ -136,6 +138,10 @@ function dropRepeatedPhotos(episodes) {
   const uses = new Map();
   for (const ep of episodes) for (const p of ep.photos) uses.set(p.src, (uses.get(p.src) ?? 0) + 1);
   for (const ep of episodes) ep.photos = ep.photos.filter((p) => uses.get(p.src) < 3);
+  // Same for artwork: one used by many episodes is the show logo, and the site falls back to the show's cover.
+  const art = new Map();
+  for (const ep of episodes) if (ep.artwork) art.set(ep.artwork, (art.get(ep.artwork) ?? 0) + 1);
+  for (const ep of episodes) if (ep.artwork && art.get(ep.artwork) >= 3) delete ep.artwork;
 }
 
 function write(name, data) {

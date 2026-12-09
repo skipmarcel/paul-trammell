@@ -43,6 +43,8 @@ export interface ShowEpisode {
    * e.g. { 'MQ5.jpg': { caption: 'Under sail' } }.
    */
   photoNotes?: Record<string, { caption?: string; kind?: 'book' }>;
+  /** The episode's artwork from the Libsyn feed (usually the guest's photo), shown beside the player. Set by the feed. */
+  artwork?: string;
   /** Libsyn episode id — when set, the real Libsyn HTML5 player is embedded. */
   libsynId?: string;
   /** Libsyn episode page, used as a fallback "listen" link. */

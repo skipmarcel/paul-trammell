@@ -1,5 +1,6 @@
 import { bookCategories, featuredBook } from '@/data/books';
 import { Container } from '@/components/ui/Container';
+import { SampleLabel } from '@/components/ui/SampleLabel';
 import { Button } from '@/components/ui/Button';
 import { DownloadIcon } from '@/components/ui/icons';
 import { Eyebrow } from '@/components/ui/SectionHeader';
@@ -63,7 +64,7 @@ export function BooksHero() {
               {featuredBook.sample && (
                 <Button to={featuredBook.sample.file} variant="outlineOnDark" download>
                   <DownloadIcon aria-hidden="true" />
-                  {featuredBook.sample.label} (PDF)
+                  <SampleLabel sample={featuredBook.sample} />
                 </Button>
               )}
             </div>

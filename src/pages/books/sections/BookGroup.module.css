@@ -163,10 +163,4 @@
     grid-column: 1 / -1;
     max-width: none;
   }
-
-  /* Long labels ("Read the first four chapters free (PDF)") wrap instead of widening the page. */
-  .actions > a {
-    white-space: normal;
-    text-align: left;
-  }
 }

@@ -10,6 +10,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { SHOWS, episodeItems, itemId } from './feeds.config.mjs';
 
 export const SANITY = { projectId: 'biyvlawh', dataset: 'production', apiVersion: '2025-02-19' };
 const OUT = resolve(dirname(fileURLToPath(import.meta.url)), '../src/data/cms');
@@ -157,7 +158,38 @@ async function books() {
 
 async function stories() {
   const s = await query(`*[_id == "stories"][0]{samples[]{title, genre, libsynId}, archive, timeline[]{year, text, highlight}}`);
-  return clean({ storySamples: s.samples, storyArchive: s.archive, lifeTimeline: s.timeline });
+  const samples = await withLibsynIds(s.samples ?? []);
+  return clean({ storySamples: samples, storyArchive: s.archive, lifeTimeline: s.timeline });
+}
+
+/**
+ * Paul may type a story's episode number (e.g. 144) instead of Libsyn's item id (e.g. 41128055), which the player
+ * needs. Item ids are 7+ digits; anything shorter is looked up as an episode number in Dream Chasers (where the
+ * stories run), then Offshore. A number that matches no episode is left out, with a warning, rather than
+ * showing a broken player.
+ */
+async function withLibsynIds(samples) {
+  if (!samples.some((x) => /^\d{1,6}$/.test(x.libsynId ?? ''))) return samples;
+  const byNumber = new Map();
+  for (const key of ['dreamChasers', 'offshore']) {
+    const show = SHOWS.find((sh) => sh.key === key);
+    const res = await fetch(show.feed, {
+      headers: { 'user-agent': 'paul-trammell-site content sync' },
+      signal: AbortSignal.timeout(20_000),
+    });
+    if (!res.ok) throw new Error(`${key} feed: HTTP ${res.status}`);
+    for (const item of episodeItems(await res.text())) {
+      const n = item.match(/<itunes:episode>\s*(\d+)\s*</)?.[1];
+      if (n && !byNumber.has(n)) byNumber.set(n, itemId(item));
+    }
+  }
+  return samples.flatMap((x) => {
+    if (!/^\d{1,6}$/.test(x.libsynId ?? '')) return [x];
+    const id = byNumber.get(String(Number(x.libsynId)));
+    if (id) return [{ ...x, libsynId: id }];
+    console.warn(`stories: no episode ${x.libsynId} for "${x.title}" in the feeds; leaving it out.`);
+    return [];
+  });
 }
 
 async function windflower() {

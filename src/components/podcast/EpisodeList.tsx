@@ -135,6 +135,7 @@ export function EpisodeList({ show }: EpisodeListProps) {
             episode={ep}
             tagLabels={tagLabels}
             fallbackUrl={show.archiveUrl}
+            showArtwork={show.artwork}
           />
         ))
       )}

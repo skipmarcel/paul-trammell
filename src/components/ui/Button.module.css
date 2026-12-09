@@ -68,3 +68,12 @@
   border-color: #fff;
   color: #fff;
 }
+
+/* Phones: a long label (e.g. "Read the first five chapters free (PDF)") wraps inside the pill instead of running off the screen. */
+@media (max-width: 640px) {
+  .button {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+}

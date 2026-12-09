@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T17:43:50.240Z",
+  "fetchedAt": "2026-12-09T15:43:01.593Z",
   "episodes": [
     {
       "number": 312,
@@ -32,6 +32,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/8/3/c/a/83cac2c3b502e3bbd959afa2a1bf1c87/GS.jpg",
       "libsynId": "42043605",
       "url": "https://paultrammell.libsyn.com/gaurav-shinde-lake-ontario-india-and-a-life-changing-shoulder-injury"
     },
@@ -66,6 +67,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/8/5/6/b/856b788e9cf76556d959afa2a1bf1c87/9888EA99-7D17-46BF-AFA0-A4B477B52B44_1_201_a.jpeg",
       "libsynId": "41548065",
       "url": "https://paultrammell.libsyn.com/ertan-beskardes-ggr-and-mgr-competitor"
     },
@@ -103,6 +105,7 @@
         }
       ],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/f/2/b/e/f2befddbf2e64155d959afa2a1bf1c87/0307E6C0-F15F-4867-B691-BAFD91DB36DD_1_201_a.jpeg",
       "libsynId": "40990110",
       "url": "https://paultrammell.libsyn.com/colm-walker"
     },
@@ -136,6 +139,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/0/1/8/3/018365889ddbdb0316c3140a3186d450/5E0A39BA-71F3-4C13-8F27-BFB10BF4783A_1_201_a.jpeg",
       "libsynId": "40568895",
       "url": "https://paultrammell.libsyn.com/guy-deboer-ggr-tactics"
     },
@@ -170,6 +174,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/3/2/3/3/323354eaf167593416c3140a3186d450/2C24D9D6-6306-45C4-AF40-E5679EAD6EFA_1_201_a.jpeg",
       "libsynId": "40465630",
       "url": "https://paultrammell.libsyn.com/mara-lovenskiold-kveseth-ggr-2026-entrant"
     },
@@ -202,6 +207,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/2/a/d/a/2adabd7e080fcdca16c3140a3186d450/F7F188E1-67D6-438A-89D7-66580C169243_1_201_a.jpeg",
       "libsynId": "38993630",
       "url": "https://paultrammell.libsyn.com/guido-cantini-2026-golden-globe-race-entrant"
     },
@@ -215,6 +221,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/8/c/b/9/8cb9a214fe85d072d959afa2a1bf1c87/EBB71E5F-2F69-4605-B1D1-BF1D7D70B0E2_1_201_a.jpeg",
       "libsynId": "38549300",
       "url": "https://paultrammell.libsyn.com/tapio-lehtinen-sailing-his-1972-swan-55-yawl-galiana"
     },
@@ -247,6 +254,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/c/a/0/e/ca0ea6ef5111048ad959afa2a1bf1c87/3C38B988-943C-40F5-A4C8-533117721621_1_201_a.jpeg",
       "libsynId": "38207770",
       "url": "https://paultrammell.libsyn.com/etienne-messikommer-golden-globe-2026-entrant"
     },
@@ -283,6 +291,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/d/c/6/1/dc619f1d82de1c2b16c3140a3186d450/382AB65A-7017-4949-8615-2C41618EDE18_1_201_a.jpeg",
       "libsynId": "38117810",
       "url": "https://paultrammell.libsyn.com/captain-coconut-aka-mark-sinclair-following-the-mini-globe-race"
     },
@@ -296,6 +305,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/d/8/8/e/d88e84c0e040a33fd959afa2a1bf1c87/3BBACC00-0010-4191-ADA1-B29C0D41454D_1_201_a.jpeg",
       "libsynId": "38034095",
       "url": "https://paultrammell.libsyn.com/gunnar-christensen-offshore-racing-vs-offshore-cruising"
     },
@@ -309,6 +319,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/1/6/2/2/1622bcc4062d8520d959afa2a1bf1c87/GDB1.jpg",
       "libsynId": "37852435",
       "url": "https://paultrammell.libsyn.com/guy-deboer-offshore-racing-ggr-2026"
     },
@@ -349,6 +360,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/a/c/5/5/ac55e5b2da5acb9ad959afa2a1bf1c87/325B2C43-B160-4088-B877-EF7623B5B0B5_1_201_a.jpeg",
       "libsynId": "36801330",
       "url": "https://paultrammell.libsyn.com/matt-woodside-golden-globe-race-2026-entrant"
     },
@@ -378,6 +390,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/6/9/9/3/6993629a2e066e5816c3140a3186d450/2F150E52-163A-48D2-BE50-0EAD7A3C1B81_4_5005_c.jpeg",
       "libsynId": "36230300",
       "url": "https://paultrammell.libsyn.com/istvan-kopar-westbound-solo-around-the-world"
     },
@@ -405,6 +418,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/7/e/d/5/7ed55c8b6aeef9a616c3140a3186d450/BAD67201-1024-493E-8EE3-EEDF075985C4_1_201_a.jpeg",
       "libsynId": "35100535",
       "url": "https://paultrammell.libsyn.com/mark-sinclair-aka-captain-coconut-long-passages-and-solo-sailing"
     },
@@ -428,6 +442,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/5/e/4/c/5e4cc3c2fabcb04f16c3140a3186d450/0ECB1019-A3D9-4238-9B68-4E4C63992F08_1_201_a-20250118-yqwc6xd4df.jpeg",
       "libsynId": "34905560",
       "url": "https://paultrammell.libsyn.com/helga-marie-lovenskiold-kveseth-2026-ggr"
     },
@@ -461,6 +476,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/2/3/b/0/23b048dcf9bd25b016c3140a3186d450/PL4.jpg",
       "libsynId": "34563720",
       "url": "https://paultrammell.libsyn.com/pat-lawless-in-the-canary-islands"
     },
@@ -483,6 +499,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/d/0/9/6/d0967d0a6eb659f3e55e3c100dce7605/AC0ABBC7-E928-4778-9A35-4906B9A6C90D_1_201_a.jpeg",
       "libsynId": "33880812",
       "url": "https://paultrammell.libsyn.com/erden-eruc-preparing-for-the-2026-golden-globe-race"
     },
@@ -552,6 +569,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/0/4/c/f/04cf801a0e0f305fbafc7308ab683e82/Simon_Curwen_profile_5_2022-20240615-gnobuynf6l.jpeg",
       "libsynId": "31756565",
       "url": "https://paultrammell.libsyn.com/simon-curwen-ocean-globe-race-aboard-translated-9"
     },
@@ -565,6 +583,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/a/1/3/f/a13f9248a969bbea27a2322813b393ee/998C52D9-DA99-451B-9A56-DD0541C30553_1_201_a.jpeg",
       "libsynId": "31559582",
       "url": "https://paultrammell.libsyn.com/gunnar-christensen-preparing-for-the-2026-golden-globe-race"
     },
@@ -596,6 +615,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/7/3/8/5/73856fe3215801ab27a2322813b393ee/Kirsten_Neuschafer_aux_Sables_dOlonne_le_29-04-2023_par_Laetitia_Dosson.jpeg",
       "libsynId": "31246027",
       "url": "https://paultrammell.libsyn.com/kirsten-neuschafer-winner-of-the-2022-ggr"
     },
@@ -625,6 +645,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/4/0/e/9/40e9060bbde7160a88c4a68c3ddbc4f2/683BBEA7-C723-4C4A-A789-DBF498C54834_1_201_a.jpeg",
       "libsynId": "30901473",
       "url": "https://paultrammell.libsyn.com/lutz-kohne-and-the-golden-globe-race"
     },
@@ -648,6 +669,7 @@
       ],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/e/5/e/e/e5eec526a7c2d218e5bbc093207a2619/CD0467BC-7E44-468C-9601-6DC42BCB5D67_1_201_a-20240302-l430bek8pp.jpeg",
       "libsynId": "30199768",
       "url": "https://paultrammell.libsyn.com/tapio-lehtinen-from-the-last-stop-of-the-ocean-globe-race"
     },
@@ -661,6 +683,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/5/9/7/6/5976272034a1d76ee5bbc093207a2619/GDB.jpeg",
       "libsynId": "29376398",
       "url": "https://paultrammell.libsyn.com/unfinished-business-with-guy-deboer"
     },
@@ -674,6 +697,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/6/0/9/e/609e42835dd50e52e5bbc093207a2619/4F9FA065-EB7B-4C40-99A2-B4A8DEB82037_1_105_c.jpeg",
       "libsynId": "29273708",
       "url": "https://paultrammell.libsyn.com/tapio-lehtinen-in-the-ocean-globe-race"
     },
@@ -687,6 +711,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/e/8/0/9/e8093121b6a1d30688c4a68c3ddbc4f2/DFF7B6D1-CEA9-463B-A2FA-94FC229A5897_1_201_a.jpeg",
       "libsynId": "28866688",
       "url": "https://paultrammell.libsyn.com/guy-waites-ggr-2022"
     },
@@ -700,6 +725,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/d/8/f/9/d8f937bcc02a582ee5bbc093207a2619/5BBE19F3-00A5-4BAF-922B-B84A71B2FE38_1_201_a-20231126-8uk7gfqcvc.jpeg",
       "libsynId": "28786993",
       "url": "https://paultrammell.libsyn.com/jeremy-bagshaw-ggr-2022"
     },
@@ -713,6 +739,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/b/6/7/3/b6736d0abab8527dbafc7308ab683e82/6B6BE0F7-0CCF-4CD7-9B61-C21CCB72E583_1_201_a.jpeg",
       "libsynId": "28515059",
       "url": "https://paultrammell.libsyn.com/josh-axler-ggr-2026"
     },
@@ -726,6 +753,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/1/3/8/7/1387dd62f99efcd240be95ea3302a6a1/Simon_Curwen_profile_5_2022.jpg",
       "libsynId": "26875788",
       "url": "https://paultrammell.libsyn.com/simon-curwen-line-honors-in-the-ggr"
     },
@@ -739,6 +767,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/f/e/b/1/feb18131bd16e89ee55e3c100dce7605/4F9FA065-EB7B-4C40-99A2-B4A8DEB82037_1_201_a.jpeg",
       "libsynId": "26129922",
       "url": "https://paultrammell.libsyn.com/tapio-lehtinen-the-sinking-of-asteria"
     },
@@ -765,6 +794,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/6/7/3/5/67353638aa90885088c4a68c3ddbc4f2/67F1FAB5-4F48-46C6-9B2F-FF36A29358E9_1_201_a.jpeg",
       "libsynId": "25772691",
       "url": "https://paultrammell.libsyn.com/pat-lawless-post-ggr"
     },
@@ -778,6 +808,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/5/0/b/b/50bb7b04acef9d9ed959afa2a1bf1c87/uY3yAE3TQx6qr4yXbj97rA_thumb_2372.jpg",
       "libsynId": "25209627",
       "url": "https://paultrammell.libsyn.com/shipwrecked-in-the-canaries-guy-deboer"
     },
@@ -791,6 +822,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/8/5/0/1/8501efc662514e6dbafc7308ab683e82/fullsizeoutput_1600.jpeg",
       "libsynId": "24246105",
       "url": "https://paultrammell.libsyn.com/elliot-smith-golden-globe-race"
     },
@@ -804,6 +836,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/e/0/5/f/e05fa24d367d6491e55e3c100dce7605/fullsizeoutput_1573.jpeg",
       "libsynId": "23978010",
       "url": "https://paultrammell.libsyn.com/tapio-lehtinen-ggr-2022"
     },
@@ -817,6 +850,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/7/a/7/b/7a7b9906bf0006dc88c4a68c3ddbc4f2/fullsizeoutput_13b7.jpeg",
       "libsynId": "23261444",
       "url": "https://paultrammell.libsyn.com/guy-deboer-3"
     },
@@ -830,6 +864,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/6/5/4/9/65490c16632b56c2bafc7308ab683e82/fullsizeoutput_134d.jpeg",
       "libsynId": "22331411",
       "url": "https://paultrammell.libsyn.com/robin-davie-ggr-competitor"
     },
@@ -843,6 +878,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/5/5/2/1/55216ae35dd0a7b640be95ea3302a6a1/fullsizeoutput_1329.jpeg",
       "libsynId": "22171391",
       "url": "https://paultrammell.libsyn.com/kirsten-neuschafer-part-2-pei-to-cape-town"
     },
@@ -856,6 +892,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/c/4/4/1/c441f12b85431441a04421dee9605cbd/fullsizeoutput_1329.jpeg",
       "libsynId": "22169777",
       "url": "https://paultrammell.libsyn.com/kirsten-neuschafer-2-pei-to-cape-town-part-1"
     },
@@ -869,6 +906,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/6/e/6/b/6e6b616c0e5ec297d959afa2a1bf1c87/fullsizeoutput_131e.jpeg",
       "libsynId": "22111685",
       "url": "https://paultrammell.libsyn.com/guy-waites-preparing-for-the-ggr"
     },
@@ -882,6 +920,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/0/8/e/2/08e2e9bed6812711a04421dee9605cbd/fullsizeoutput_1208.jpeg",
       "libsynId": "21087386",
       "url": "https://paultrammell.libsyn.com/simon-curwen-ggr-2022-entrant"
     },
@@ -895,6 +934,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/3/9/b/2/39b203affbcec0f527a2322813b393ee/fullsizeoutput_11d0.jpeg",
       "libsynId": "21027455",
       "url": "https://paultrammell.libsyn.com/guy-deboer-2-preparing-for-the-ggr"
     },
@@ -908,6 +948,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/3/3/a/b/33ab1a4a9e887e17e55e3c100dce7605/Gaurav24.png",
       "libsynId": "20999999",
       "url": "https://paultrammell.libsyn.com/200-days-of-fun-gaurav-shide-2"
     },
@@ -921,6 +962,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/6/9/6/7/6967cd131d2882e9e5bbc093207a2619/fullsizeoutput_115c.jpeg",
       "libsynId": "20299910",
       "url": "https://paultrammell.libsyn.com/pat-lawless-2-preparing-for-the-ggr"
     },
@@ -934,6 +976,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/b/5/4/f/b54f6dd293e6c9c8a04421dee9605cbd/fullsizeoutput_102a.jpeg",
       "libsynId": "19619033",
       "url": "https://paultrammell.libsyn.com/michael-date-golden-globe-racer"
     },
@@ -947,6 +990,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/b/d/d/c/bddcbc973b5d5531a04421dee9605cbd/fullsizeoutput_fcb.jpeg",
       "libsynId": "19450871",
       "url": "https://paultrammell.libsyn.com/kirsten-neuschafer-ggr-competitor-pelagic-skipper"
     },
@@ -959,6 +1003,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/e/4/1/0/e4104e8548791d8b/fullsizeoutput_dfe.jpeg",
       "libsynId": "17015621",
       "url": "https://paultrammell.libsyn.com/elliott-smith-2-the-right-moment-is-always-in-front-of-you"
     },
@@ -972,6 +1017,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/a/2/0/4/a204a702b99a20a8/PatLawless.jpg",
       "libsynId": "16873847",
       "url": "https://paultrammell.libsyn.com/irish-fisherman-enters-the-race-pat-lawless-ggr-entrant"
     },
@@ -985,6 +1031,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/b/5/8/0/b580b892b717049b/Screenshot_2020-11-14_THE_SKIPPER.png",
       "libsynId": "16811588",
       "url": "https://paultrammell.libsyn.com/looking-forward-to-the-fear-guy-deboer-golden-globe-race-2022-entrant"
     },
@@ -998,6 +1045,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/7/0/0/f/700fb2969a684cc3/Screenshot_2020-11-10_GGR_Skipper_Gaurav_Shinde.png",
       "libsynId": "16758089",
       "url": "https://paultrammell.libsyn.com/failure-is-not-an-option-gaurav-shinde-ggr-2022-entrant"
     },
@@ -1011,6 +1059,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/7/2/f/c/72fc725c5d1e5d11/fullsizeoutput_dc6.jpeg",
       "libsynId": "15719642",
       "url": "https://paultrammell.libsyn.com/elliot-smith-letting-go-of-fear-and-simply-going-for-it"
     },
@@ -1024,6 +1073,7 @@
       "topics": [],
       "links": [],
       "photos": [],
+      "artwork": "https://static.libsyn.com/p/assets/1/1/1/a/111ad451e8c0dc00/Tapio.jpg",
       "libsynId": "15291245",
       "url": "https://paultrammell.libsyn.com/tapio-lehtinen-golden-globe-racer"
     }

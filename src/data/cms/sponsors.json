@@ -6,6 +6,16 @@
       "logo": "https://cdn.sanity.io/images/biyvlawh/production/67d2e2ee6dd3bd6afc27661c5ac3eaad6f440041-323x144.jpg?w=480&fit=max&auto=format"
     },
     {
+      "label": "Sailing Resolution",
+      "url": "https://sailingresolution.com/",
+      "logo": "https://cdn.sanity.io/images/biyvlawh/production/a55b79a90a7b8ae6e95d305c4e655da64787d780-364x216.png?w=480&fit=max&auto=format"
+    },
+    {
+      "label": "Shearwater Sailing",
+      "url": "https://www.shearwatersailing.net/",
+      "logo": "https://cdn.sanity.io/images/biyvlawh/production/86470128582eba1c0e3d474261dac0ef04ba80e3-894x415.png?w=480&fit=max&auto=format"
+    },
+    {
       "label": "Meridian Marine Electrical",
       "url": "https://www.meridian-marine-electrical.com/",
       "logo": "https://cdn.sanity.io/images/biyvlawh/production/5cc16d5bac3824afe3c77081813c664ed18ba4cc-218x70.jpg?w=480&fit=max&auto=format",
@@ -15,14 +25,9 @@
       }
     },
     {
-      "label": "Shearwater Sailing",
-      "url": "https://www.shearwatersailing.net/",
-      "logo": "https://cdn.sanity.io/images/biyvlawh/production/86470128582eba1c0e3d474261dac0ef04ba80e3-894x415.png?w=480&fit=max&auto=format"
-    },
-    {
-      "label": "Sailing Resolution",
-      "url": "https://sailingresolution.com/",
-      "logo": "https://cdn.sanity.io/images/biyvlawh/production/a55b79a90a7b8ae6e95d305c4e655da64787d780-364x216.png?w=480&fit=max&auto=format"
+      "label": "Blu3",
+      "url": "https://www.diveblu3.com/",
+      "logo": "https://cdn.sanity.io/images/biyvlawh/production/8901909d158db552ccfd410c370ca090364bf377-211x213.jpg?w=480&fit=max&auto=format"
     },
     {
       "label": "Sail Libra",
@@ -33,11 +38,6 @@
       "label": "Tapio Lehtinen Sailing",
       "url": "https://www.tapiolehtinensailing.fi/",
       "logo": "https://cdn.sanity.io/images/biyvlawh/production/b22aac2d5c70e491554f2cac8ad42cf7f9841bb1-274x142.jpg?w=480&fit=max&auto=format"
-    },
-    {
-      "label": "Blu3",
-      "url": "https://www.diveblu3.com/",
-      "logo": "https://cdn.sanity.io/images/biyvlawh/production/8901909d158db552ccfd410c370ca090364bf377-211x213.jpg?w=480&fit=max&auto=format"
     },
     {
       "label": "Signalmate",
