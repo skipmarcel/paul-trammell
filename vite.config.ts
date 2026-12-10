@@ -29,6 +29,16 @@ const linkPreviews = [
     height: 1200,
     imageAlt: 'Offshore Sailing and Cruising with Paul Trammell podcast cover',
   },
+  {
+    path: '/podcasts/dream-chasers-and-eccentrics',
+    title: 'Dream Chasers and Eccentrics',
+    description:
+      'Interviews with extraordinary people who make their own rules, chase their own dreams, live life by their own design, and achieve things the rest of us would never attempt.',
+    image: '/images/podcasts/dream-chasers-share.jpg',
+    width: 1167,
+    height: 1167,
+    imageAlt: 'Dream Chasers and Eccentrics podcast cover',
+  },
 ];
 
 function linkPreviewPages(): Plugin {
